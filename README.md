@@ -60,9 +60,9 @@ Mburoja e logos së vogël është rivizatuar në SVG, që të jetë e mprehtë 
 
 ## 🚀 Publikimi me GitHub Pages
 
-1. Krijo repon `cyberilly` te GitHub (publike) dhe ngarko këta skedarë.
+1. Repoja është `NikuCyber26/Cyberilly` (publike).
 2. Te repoja: **Settings → Pages → Build and deployment → Deploy from a branch**, zgjidh `main` dhe `/ (root)`, pastaj **Save**.
-3. Pas 1–2 minutash faqja hapet te `https://nikucyber26.github.io/cyberilly/`.
+3. Pas 1–2 minutash faqja hapet te `https://nikucyber26.github.io/Cyberilly/`.
 
 ## 🌐 Lidhja me domenin cyberilly.al (më vonë)
 
@@ -73,7 +73,7 @@ Kur të regjistrohet domeni:
    - `A` për `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` për `www` → `nikucyber26.github.io`
 3. Te **Settings → Pages** shkruaj `cyberilly.al` te *Custom domain* dhe aktivizo **Enforce HTTPS** kur të lejohet.
-4. Te `404.html` ndrysho `/cyberilly/` në `/` (tri vende), sepse faqja do të jetë në rrënjë të domenit.
+4. Te `404.html` ndrysho `/Cyberilly/` në `/` (dy vende), sepse faqja do të jetë në rrënjë të domenit.
 
 > Mos e shto `CNAME` para se domeni të jetë regjistruar: faqja te `github.io` do të ridrejtohej në një adresë që ende nuk punon.
 
