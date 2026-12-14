@@ -95,11 +95,18 @@
             agjentet = Array.from({ length: sasia }, krijoAgjent);
         }
 
+        // ngjyrat merren nga tema në CSS (--c1 dhe --c3), që sfondi të ndjekë logon
+        const stili = getComputedStyle(document.documentElement);
+        const lexo = (v) => stili.getPropertyValue(v).split(",").map(Number);
+        const C1 = lexo("--c1"), C3 = lexo("--c3");
+        const NYJA = `rgb(${C3.join(",")})`;
+        const KOKA = stili.getPropertyValue("--koka-qarkut").trim() || "#c9ffe0";
+
         function ngjyra(x) {
-            // nga jeshilja (majtas) te bluja (djathtas), si gradienti i logos
+            // nga theksi i parë (majtas) te i treti (djathtas), si gradienti i logos
             const t = Math.max(0, Math.min(1, x / w));
-            const r = 0, g = Math.round(232 - (232 - 118) * t), b = Math.round(94 + (233 - 94) * t);
-            return `rgb(${r},${g},${b})`;
+            const c = C1.map((v, i) => Math.round(v + (C3[i] - v) * t));
+            return `rgb(${c.join(",")})`;
         }
 
         function krijoAgjent() {
@@ -142,7 +149,7 @@
                 ctx.globalAlpha = 1;
 
                 // koka që shkëlqen
-                ctx.fillStyle = "#c9ffe0"; ctx.shadowColor = c; ctx.shadowBlur = 10;
+                ctx.fillStyle = KOKA; ctx.shadowColor = c; ctx.shadowBlur = 10;
                 ctx.beginPath(); ctx.arc(nx, ny, 1.6, 0, Math.PI * 2); ctx.fill();
                 ctx.shadowBlur = 0;
 
@@ -155,7 +162,7 @@
                     const jashte = a.x < -HAPI || a.y < -HAPI || a.x > w + HAPI || a.y > h + HAPI;
                     if (a.hapa <= 0 || jashte) {
                         // nyja në fund të gjurmës, si pikat blu të logos
-                        ctx.fillStyle = "#0076e9"; ctx.strokeStyle = ngjyra(a.x); ctx.lineWidth = 1.5;
+                        ctx.fillStyle = NYJA; ctx.strokeStyle = ngjyra(a.x); ctx.lineWidth = 1.5;
                         ctx.beginPath(); ctx.arc(a.x, a.y, 4.5, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
                         Object.assign(a, krijoAgjent());
                     }
@@ -372,7 +379,7 @@
             const [, niveli, emri] = NIVELET.find(([kufiri]) => bit < kufiri);
             matesi.dataset.niveli = niveli;
             forca.textContent = emri;
-            forca.style.color = ["", "#ff4d6d", "#ff7b47", "#ffb020", "#00a5af", "#00e85e"][niveli];
+            forca.style.color = ["", "#ff4d6d", "#ff7b47", "#ffb020", "#22b8b0", "#00e85e"][niveli];
             kohaEl.textContent = kohaPerBit(bit);
             entropiaEl.textContent = Math.round(bit) + " bit";
 
@@ -510,7 +517,7 @@
             let ngjyra, teksti;
             if (piket < 38) { ngjyra = "#ff4d6d"; teksti = "Rrezik i lartë"; }
             else if (piket < 63) { ngjyra = "#ffb020"; teksti = "Mbrojtje mesatare"; }
-            else if (piket < 100) { ngjyra = "#00a5af"; teksti = "Mbrojtje e mirë"; }
+            else if (piket < 100) { ngjyra = "#22b8b0"; teksti = "Mbrojtje e mirë"; }
             else { ngjyra = "#00e85e"; teksti = "Shkëlqyeshëm!"; }
             rrethi.style.stroke = ngjyra;
             rrethi.style.color = ngjyra;
