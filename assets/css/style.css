@@ -716,3 +716,24 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
 }
 .ilustrimi-hero .skaneri { left: 10%; right: 10%; }
 .fundi-moto-dore { font-family: "Great Vibes", cursive; font-size: 1.9rem; letter-spacing: 0; color: var(--teksti); }
+
+
+/* =========================================================
+   TEMA HIBRIDE: forma e ilustrimit me kube + ngjyrat e logos jeshile-blu
+   E kuqja mbetet vetëm për rreziqet. Aktivizohet me <html data-tema="hibride">
+   ========================================================= */
+[data-tema="hibride"] {
+    --sfondi: #0a1733;              /* blu e ilustrimit, pak më e errët */
+    --sfondi-2: #153059;
+    --sfondi-3: #1b3a6b;
+    --karta-1: rgba(21, 48, 89, .72);
+    --shkronja-markes: "Graduate", "Chakra Petch", serif;
+}
+[data-tema="hibride"] body {
+    background:
+        radial-gradient(1100px 650px at 85% -10%, rgba(0, 118, 233, .22), transparent 60%),
+        radial-gradient(900px 600px at -10% 30%, rgba(0, 232, 94, .12), transparent 60%),
+        var(--sfondi);
+}
+[data-tema="hibride"] .marka-emri { letter-spacing: .06em; font-size: 1.35rem; }
+[data-tema="hibride"] .ilustrimi-hero img { filter: drop-shadow(0 0 40px rgba(0, 232, 94, .25)) saturate(1.1); }
