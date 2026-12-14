@@ -1,0 +1,92 @@
+<div align="center">
+
+<img src="assets/img/logo-cyberilly.png" width="160" alt="Logoja e Cyberilly">
+
+# Cyberilly
+
+**Shtëpia juaj e sigurisë kibernetike**
+
+*Faqe web për teknologjinë dhe sigurinë kibernetike: udhëzime të thjeshta për familjet dhe bizneset e vogla, mjete që provohen menjëherë dhe ndihmë kur pajisjet ose llogaritë kanë probleme.*
+
+`2024 – Aktualisht · në ndërtim`
+
+</div>
+
+---
+
+## 📌 Çfarë ka faqja
+
+| Seksioni | Çfarë bën |
+|---|---|
+| **Hero** | Mburoja e logos me radar, qarqe që lëvizin në sfond dhe një terminal që “skanon” shtëpinë. |
+| **Misioni** | Tri gjërat që bën Cyberilly: ndërtimi i faqes, udhëzimet, ndihma. |
+| **Laboratori** | Analizues fjalëkalimi (forca, koha për ta thyer, entropia), gjenerator frazash të sigurta dhe test 60-sekondësh “Sa e sigurt është shtëpia jote digjitale?”. |
+| **Kuizi** | 6 mesazhe (SMS, email, WhatsApp, thirrje): i sigurt apo mashtrim? Pas çdo përgjigjeje shpjegohen shenjat. |
+| **Udhëzimet** | Këshilla për familjet dhe për bizneset e vogla. Udhëzimet e plota shënohen “së shpejti”. |
+| **Ndihmë** | Protokolli i urgjencës kur hakohet një llogari dhe kanalet e kontaktit. |
+
+**Privatësia:** mjetet punojnë vetëm në shfletues. Asgjë nuk dërgohet në internet dhe faqja nuk ka gjurmues ose cookies.
+
+## 🗂️ Struktura
+
+```
+cyberilly/
+├── index.html            ← faqja kryesore
+├── 404.html              ← faqja “nuk u gjet”
+├── robots.txt
+├── .nojekyll             ← GitHub Pages i shërben skedarët siç janë
+└── assets/
+    ├── css/style.css     ← ngjyrat, shkronjat dhe gjithë dizajni
+    ├── js/main.js        ← sfondi, terminali, laboratori, kuizi, skedat
+    └── img/              ← logoja, ikona (favicon) dhe imazhi për rrjetet sociale
+```
+
+## 🎨 Dizajni
+
+Ngjyrat janë marrë direkt nga logoja:
+
+| Ngjyra | Kodi | Ku përdoret |
+|---|---|---|
+| Blu e errët | `#00194c` / `#000d29` | sfondi |
+| Jeshile neon | `#00e85e` | theksi kryesor, maja e mburojës |
+| Gardh-blu | `#00a5af` | mesi i gradientit, etiketat e kodit |
+| Blu | `#0076e9` | pikat e qarkut, fundi i gradientit |
+
+Shkronjat: **Chakra Petch** (tituj), **Montserrat** (tekst, si te logoja) dhe **JetBrains Mono** (kodi).
+Mburoja është rivizatuar në SVG, që të jetë e mprehtë në çdo madhësi. Faqja respekton `prefers-reduced-motion` për ata që nuk duan animacione.
+
+## 🚀 Publikimi me GitHub Pages
+
+1. Krijo repon `cyberilly` te GitHub (publike) dhe ngarko këta skedarë.
+2. Te repoja: **Settings → Pages → Build and deployment → Deploy from a branch**, zgjidh `main` dhe `/ (root)`, pastaj **Save**.
+3. Pas 1–2 minutash faqja hapet te `https://nikucyber26.github.io/cyberilly/`.
+
+## 🌐 Lidhja me domenin cyberilly.al (më vonë)
+
+Kur të regjistrohet domeni:
+
+1. Krijo skedarin `CNAME` në rrënjë të repos, me një rresht të vetëm: `cyberilly.al`
+2. Te regjistruesi i domenit shto këto rekorde DNS:
+   - `A` për `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `CNAME` për `www` → `nikucyber26.github.io`
+3. Te **Settings → Pages** shkruaj `cyberilly.al` te *Custom domain* dhe aktivizo **Enforce HTTPS** kur të lejohet.
+4. Te `404.html` ndrysho `/cyberilly/` në `/` (tri vende), sepse faqja do të jetë në rrënjë të domenit.
+
+> Mos e shto `CNAME` para se domeni të jetë regjistruar: faqja te `github.io` do të ridrejtohej në një adresë që ende nuk punon.
+
+## 🛠️ Si ta shohësh në kompjuter
+
+Hape `index.html` në shfletues, ose për rezultat më të saktë:
+
+```bash
+python3 -m http.server 8000
+# pastaj hap http://localhost:8000
+```
+
+---
+
+<div align="center">
+
+Ndërtuar dhe mirëmbajtur nga <a href="https://nikucyber26.github.io/Projekti/">Kreshnik Kamolli</a>
+
+</div>

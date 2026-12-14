@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cyberilly | Shtëpia juaj e sigurisë kibernetike</title>
+    <meta name="description" content="Cyberilly: udhëzime të thjeshta për sigurinë online për familjet dhe bizneset e vogla, mjete praktike dhe ndihmë kur pajisjet ose llogaritë kanë probleme.">
+    <meta name="theme-color" content="#000d29">
+    <meta name="color-scheme" content="dark">
+
+    <!-- Kartat kur ndahet lidhja në rrjete sociale -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sq_AL">
+    <meta property="og:site_name" content="Cyberilly">
+    <meta property="og:title" content="Cyberilly | Shtëpia juaj e sigurisë kibernetike">
+    <meta property="og:description" content="Udhëzime të thjeshta për sigurinë online, mjete praktike dhe ndihmë për familjet dhe bizneset e vogla.">
+    <meta property="og:image" content="assets/img/og-cyberilly.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- Shkronjat: Chakra Petch (tituj), Montserrat (tekst), JetBrains Mono (kod) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="kalo" href="#kryesore">Kalo te përmbajtja</a>
+
+    <!-- Sfondi: qarqe elektronike që lëvizin (vizatohen nga assets/js/main.js) -->
+    <canvas id="qarqet" aria-hidden="true"></canvas>
+    <div class="rrjeta" aria-hidden="true"></div>
+    <div class="drita-kursorit" aria-hidden="true"></div>
+
+    <!-- Mburoja e logos si simbol SVG që përdoret disa herë në faqe -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <linearGradient id="gradient-logo" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#00e85e"/>
+                <stop offset=".5" stop-color="#00a5af"/>
+                <stop offset="1" stop-color="#0076e9"/>
+            </linearGradient>
+            <mask id="maska-mburoja">
+                <path fill="#fff" d="M468 22C340 195 200 245 40 254 18 256 0 272 0 292c0 468 210 738 500 888 290-150 500-420 500-888 0-20-18-36-40-38-160-9-300-59-428-232-16-22-48-22-64 0Z"/>
+                <g fill="none" stroke="#000" stroke-width="44" stroke-linecap="square">
+                    <path d="M569 275v183l183 183v171l90 90"/>
+                    <path d="M288 432l339 339v109l150 150"/>
+                    <path d="M364 683l139 139v150l130 130"/>
+                </g>
+                <g fill="#000"><circle cx="569" cy="275" r="50"/><circle cx="288" cy="432" r="50"/><circle cx="364" cy="683" r="50"/></g>
+            </mask>
+            <symbol id="mburoja" viewBox="0 0 1000 1200">
+                <rect width="1000" height="1200" fill="url(#gradient-logo)" mask="url(#maska-mburoja)"/>
+                <g fill="#0076e9"><circle cx="569" cy="275" r="25"/><circle cx="288" cy="432" r="25"/><circle cx="364" cy="683" r="25"/></g>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- ===================== MENUJA ===================== -->
+    <header class="koka" id="koka">
+        <div class="enve koka-brenda">
+            <a class="marka" href="#fillimi" aria-label="Cyberilly, kthehu në fillim">
+                <svg class="marka-ikona" aria-hidden="true"><use href="#mburoja"/></svg>
+                <span class="marka-emri">CYBERILLY</span>
+            </a>
+            <nav class="menuja" id="menuja" aria-label="Menuja kryesore">
+                <a href="#misioni">Misioni</a>
+                <a href="#laboratori">Laboratori</a>
+                <a href="#kuizi">Kuizi</a>
+                <a href="#udhezimet">Udhëzimet</a>
+                <a href="#ndihme" class="menuja-cta">Kërko ndihmë</a>
+            </nav>
+            <button class="butoni-menuse" id="butoni-menuse" aria-expanded="false" aria-controls="menuja" aria-label="Hap menunë">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="kryesore">
+
+        <!-- ===================== HERO ===================== -->
+        <section class="hero" id="fillimi">
+            <div class="enve hero-rrjeta">
+                <div class="hero-teksti">
+                    <p class="statusi"><span class="pika-live"></span> 2024 – Aktualisht · <strong>në ndërtim</strong></p>
+                    <p class="kod-etikete">// sistemi_i_mbrojtjes: <span class="jeshile">AKTIV</span></p>
+                    <h1 class="hero-titulli">
+                        <span class="glitch" data-text="Shtëpia juaj">Shtëpia juaj</span>
+                        <span class="gradient-teksti">e sigurisë kibernetike</span>
+                    </h1>
+                    <p class="hero-hyrja">Udhëzime të shkruara thjesht për <strong>familjet</strong> dhe <strong>bizneset e vogla</strong>, mjete që i provon menjëherë dhe ndihmë kur pajisjet ose llogaritë tuaja kanë probleme.</p>
+                    <div class="hero-butonat">
+                        <a class="btn btn-neon" href="#laboratori">Provo laboratorin <span aria-hidden="true">→</span></a>
+                        <a class="btn btn-skeleti" href="#ndihme">Kam një problem sigurie</a>
+                    </div>
+                    <ul class="hero-shenjat" aria-label="Parimet">
+                        <li><span aria-hidden="true">◆</span> Në shqip, pa zhargon</li>
+                        <li><span aria-hidden="true">◆</span> Asgjë nuk largohet nga shfletuesi yt</li>
+                        <li><span aria-hidden="true">◆</span> Ndihmë reale nga njeri</li>
+                    </ul>
+                </div>
+
+                <!-- Mburoja e madhe me radar dhe etiketa HUD -->
+                <div class="hero-vizuali" aria-hidden="true">
+                    <div class="radar">
+                        <div class="radar-unaza u1"></div>
+                        <div class="radar-unaza u2"></div>
+                        <div class="radar-unaza u3"></div>
+                        <div class="radar-fshesa"></div>
+                        <div class="mburoja-e-madhe">
+                            <svg viewBox="0 0 1000 1200" class="mburoja-svg">
+                                <use href="#mburoja"/>
+                                <!-- Pulset e të dhënave që rrjedhin nëpër qarqe -->
+                                <g class="pulset" fill="none" stroke-width="14" stroke-linecap="round">
+                                    <path class="puls p1" pathLength="100" d="M569 275v183l183 183v171l90 90"/>
+                                    <path class="puls p2" pathLength="100" d="M288 432l339 339v109l150 150"/>
+                                    <path class="puls p3" pathLength="100" d="M364 683l139 139v150l130 130"/>
+                                </g>
+                            </svg>
+                            <div class="skaneri"></div>
+                        </div>
+                        <span class="hud hud-1"><i class="ok"></i>2FA · aktiv</span>
+                        <span class="hud hud-2"><i class="ok"></i>Backup · sot 09:00</span>
+                        <span class="hud hud-3"><i class="rrezik"></i>Phishing · u bllokua</span>
+                        <span class="hud hud-4"><i class="ok"></i>Përditësime · OK</span>
+                    </div>
+                    <p class="koordinatat">41.33°N · 19.82°E · TIRANË</p>
+                </div>
+            </div>
+
+            <!-- Terminali që shkruan vetë -->
+            <div class="enve">
+                <div class="terminali" role="img" aria-label="Shembull: skanimi i sigurisë së shtëpisë tregon fjalëkalime të forta, verifikim me dy hapa aktiv dhe një router me fjalëkalim të paracaktuar.">
+                    <div class="terminali-koka">
+                        <span></span><span></span><span></span>
+                        <p>cyberilly@shtepia:~</p>
+                    </div>
+                    <pre class="terminali-trupi" id="terminali" aria-hidden="true"></pre>
+                </div>
+            </div>
+
+            <!-- Shirit që rrëshqet -->
+            <div class="shiriti" aria-hidden="true">
+                <div class="shiriti-brenda">
+                    <span>Fjalëkalime të forta</span><span>Verifikimi me dy hapa</span><span>Përditësime</span><span>Kopje rezervë</span><span>Phishing</span><span>Wi-Fi i sigurt</span><span>Privatësia</span><span>Fëmijët online</span>
+                    <span>Fjalëkalime të forta</span><span>Verifikimi me dy hapa</span><span>Përditësime</span><span>Kopje rezervë</span><span>Phishing</span><span>Wi-Fi i sigurt</span><span>Privatësia</span><span>Fëmijët online</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== MISIONI ===================== -->
+        <section class="seksion" id="misioni">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// 01 · misioni</p>
+                    <h2>Siguria kibernetike, <span class="gradient-teksti">e thjeshtë për të gjithë</span></h2>
+                    <p class="seksion-hyrja">Cyberilly është faqe web për teknologjinë dhe sigurinë kibernetike. Qëllimi është i thjeshtë: që çdo familje dhe çdo biznes i vogël të dijë si të mbrohet online.</p>
+                </header>
+
+                <div class="kartat-3">
+                    <article class="karta karta-misioni shfaq">
+                        <span class="karta-nr">01</span>
+                        <div class="karta-ikona" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 5h16v11H4zM8 20h8M12 16v4"/><path d="m9 9-2 2 2 2M15 9l2 2-2 2"/></svg>
+                        </div>
+                        <h3>Ndërtim dhe mirëmbajtje</h3>
+                        <p>Po e ndërtoj faqen dhe e mirëmbaj vetë, nga kodi te përmbajtja, që të jetë e shpejtë, e sigurt dhe e lehtë për t'u lexuar.</p>
+                    </article>
+                    <article class="karta karta-misioni shfaq">
+                        <span class="karta-nr">02</span>
+                        <div class="karta-ikona" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h5"/></svg>
+                        </div>
+                        <h3>Udhëzime të thjeshta</h3>
+                        <p>Po përgatis udhëzime për sigurinë online, të shkruara thjesht për <strong>familjet</strong> dhe <strong>bizneset e vogla</strong>, hap pas hapi dhe pa fjalë të vështira.</p>
+                    </article>
+                    <article class="karta karta-misioni shfaq">
+                        <span class="karta-nr">03</span>
+                        <div class="karta-ikona" aria-hidden="true">
+                            <svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.5 7 10 4-1.5 7-5.5 7-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+                        </div>
+                        <h3>Ndihmë kur ka problem</h3>
+                        <p>Ndihmoj njerëzit kur kanë probleme me sigurinë e pajisjeve dhe të llogarive të tyre: llogari të hakuara, mesazhe të dyshimta, telefona të ngadaltë.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== LABORATORI ===================== -->
+        <section class="seksion seksion-i-erret" id="laboratori">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// 02 · laboratori i sigurisë</p>
+                    <h2>Provoje <span class="gradient-teksti">vetë, tani</span></h2>
+                    <p class="seksion-hyrja">Dy mjete të vogla që punojnë plotësisht në shfletuesin tënd. <strong>Asgjë nuk dërgohet</strong> në internet dhe asgjë nuk ruhet diku tjetër.</p>
+                </header>
+
+                <div class="laboratori-rrjeta">
+                    <!-- Mjeti 1: analizuesi i fjalëkalimit -->
+                    <article class="karta mjeti shfaq" aria-labelledby="titulli-fjalekalimi">
+                        <div class="mjeti-koka">
+                            <span class="kod-etikete">MJETI_01</span>
+                            <span class="etiketa-lokale"><span class="pika-live"></span> lokal · offline</span>
+                        </div>
+                        <h3 id="titulli-fjalekalimi">Sa i fortë është fjalëkalimi?</h3>
+                        <p class="mjeti-pershkrim">Shkruaj një fjalëkalim shembull (mos përdor fjalëkalimin tënd të vërtetë) dhe shiko sa kohë do t'i duhej një sulmuesi për ta gjetur.</p>
+
+                        <div class="fusha-fjalekalimit">
+                            <label for="fjalekalimi" class="sr-only">Fjalëkalimi për t'u kontrolluar</label>
+                            <input id="fjalekalimi" type="password" autocomplete="off" spellcheck="false" placeholder="p.sh. Tirana2024!">
+                            <button type="button" id="shfaq-fjalekalimin" class="butoni-syri" aria-label="Shfaq fjalëkalimin" aria-pressed="false">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                            </button>
+                        </div>
+
+                        <div class="matesi" aria-hidden="true">
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+
+                        <div class="rezultati-fjalekalimit" aria-live="polite">
+                            <div class="statistika">
+                                <span class="statistika-etikete">Forca</span>
+                                <strong id="forca">—</strong>
+                            </div>
+                            <div class="statistika">
+                                <span class="statistika-etikete">Koha për ta thyer</span>
+                                <strong id="koha-thyerjes">—</strong>
+                            </div>
+                            <div class="statistika">
+                                <span class="statistika-etikete">Entropia</span>
+                                <strong id="entropia">—</strong>
+                            </div>
+                        </div>
+
+                        <ul class="kontrollet" id="kontrollet">
+                            <li data-kontroll="gjatesia">Të paktën 12 shenja</li>
+                            <li data-kontroll="shkronja">Shkronja të mëdha dhe të vogla</li>
+                            <li data-kontroll="numra">Përmban numra</li>
+                            <li data-kontroll="simbole">Përmban simbole (!?#…)</li>
+                            <li data-kontroll="modele">Pa modele të njohura (123, qwerty, vite)</li>
+                        </ul>
+                        <p class="keshilla" id="keshilla" aria-live="polite"></p>
+
+                        <div class="gjeneratori">
+                            <div class="gjeneratori-koka">
+                                <span class="kod-etikete">gjenero_te_sigurt()</span>
+                                <div class="zgjedhesi" role="group" aria-label="Lloji i fjalëkalimit">
+                                    <button type="button" class="aktiv" data-lloji="fraze" aria-pressed="true">Frazë</button>
+                                    <button type="button" data-lloji="rastesor" aria-pressed="false">Rastësor</button>
+                                </div>
+                            </div>
+                            <div class="gjeneratori-rezultati">
+                                <output id="gjeneruar" aria-live="polite">—</output>
+                                <button type="button" class="btn-vogel" id="gjenero">Gjenero</button>
+                                <button type="button" class="btn-vogel" id="kopjo" disabled>Kopjo</button>
+                            </div>
+                            <p class="shenim gjeneruar-info" id="gjeneruar-info" aria-live="polite"></p>
+                            <p class="shenim">Frazat me 6 fjalë mbahen mend lehtë dhe janë të forta. Gjenerohen me <code>crypto.getRandomValues</code> të shfletuesit.</p>
+                        </div>
+                    </article>
+
+                    <!-- Mjeti 2: pikët e sigurisë -->
+                    <article class="karta mjeti shfaq" aria-labelledby="titulli-piket">
+                        <div class="mjeti-koka">
+                            <span class="kod-etikete">MJETI_02</span>
+                            <span class="etiketa-lokale"><span class="pika-live"></span> 60 sekonda</span>
+                        </div>
+                        <h3 id="titulli-piket">Sa e sigurt është shtëpia jote digjitale?</h3>
+                        <p class="mjeti-pershkrim">Shëno çfarë bën tashmë. Pikët llogariten menjëherë dhe të tregojnë hapin e radhës.</p>
+
+                        <div class="piket-rrjeta">
+                            <div class="matesi-rrethor" role="img" aria-labelledby="piket-teksti">
+                                <svg viewBox="0 0 120 120" aria-hidden="true">
+                                    <circle class="rrethi-sfond" cx="60" cy="60" r="52"/>
+                                    <circle class="rrethi-vlera" id="rrethi-vlera" cx="60" cy="60" r="52"/>
+                                </svg>
+                                <div class="matesi-qendra">
+                                    <strong id="piket-numri">0</strong><span>/100</span>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="niveli" id="piket-teksti">Rrezik i lartë</p>
+                                <p class="hapi-radhes" id="hapi-radhes">Fillo me hapin e parë në listë.</p>
+                            </div>
+                        </div>
+
+                        <ul class="lista-piket" id="lista-piket">
+                            <li><label><input type="checkbox" data-hapi="Përdor një fjalëkalim të ndryshëm për çdo llogari, sidomos për email-in."><span class="kutia" aria-hidden="true"></span>Përdor fjalëkalime të ndryshme për çdo llogari</label></li>
+                            <li><label><input type="checkbox" data-hapi="Aktivizo verifikimin me dy hapa te email-i: është mbrojtja më e fortë që mund të shtosh sot."><span class="kutia" aria-hidden="true"></span>Kam aktivizuar verifikimin me dy hapa (2FA) te email-i</label></li>
+                            <li><label><input type="checkbox" data-hapi="Ndiz përditësimet automatike në telefon dhe kompjuter."><span class="kutia" aria-hidden="true"></span>Telefoni dhe kompjuteri përditësohen automatikisht</label></li>
+                            <li><label><input type="checkbox" data-hapi="Bëj një kopje rezervë të fotove dhe dokumenteve, në re ose në disk të jashtëm."><span class="kutia" aria-hidden="true"></span>Kam kopje rezervë të fotove dhe dokumenteve</label></li>
+                            <li><label><input type="checkbox" data-hapi="Vendos kod ose gjurmë gishti që telefoni të mos hapet nga kushdo."><span class="kutia" aria-hidden="true"></span>Telefoni hapet vetëm me kod ose gjurmë gishti</label></li>
+                            <li><label><input type="checkbox" data-hapi="Ndrysho fjalëkalimin e paracaktuar të router-it Wi-Fi (ai që shkruhet poshtë pajisjes)."><span class="kutia" aria-hidden="true"></span>Kam ndryshuar fjalëkalimin e paracaktuar të router-it</label></li>
+                            <li><label><input type="checkbox" data-hapi="Mos kliko lidhje nga mesazhe të papritura: hape faqen vetë nga shfletuesi."><span class="kutia" aria-hidden="true"></span>Nuk klikoj lidhje nga mesazhe të papritura</label></li>
+                            <li><label><input type="checkbox" data-hapi="Përdor një menaxher fjalëkalimesh, që të mos i mbash mend të gjitha vetë."><span class="kutia" aria-hidden="true"></span>Përdor menaxher fjalëkalimesh</label></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== KUIZI ===================== -->
+        <section class="seksion" id="kuizi">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// 03 · kuizi anti-mashtrim</p>
+                    <h2>I sigurt apo <span class="teksti-rrezik">mashtrim?</span></h2>
+                    <p class="seksion-hyrja">Mashtruesit nuk thyejnë kompjuterë, ata mashtrojnë njerëz. Shiko 6 mesazhe si ato që vijnë çdo ditë dhe vendos. Pas çdo përgjigjeje shpjegoj shenjat.</p>
+                </header>
+
+                <div class="kuizi shfaq">
+                    <div class="kuizi-koka">
+                        <div class="kuizi-progresi" aria-hidden="true"><span id="kuizi-shiriti"></span></div>
+                        <p class="kod-etikete"><span id="kuizi-nr">1</span>/<span id="kuizi-gjithsej">6</span> · pikë: <span id="kuizi-piket">0</span></p>
+                    </div>
+
+                    <div class="kuizi-trupi" id="kuizi-trupi">
+                        <div class="telefoni">
+                            <div class="telefoni-koka">
+                                <span class="telefoni-kanali" id="mesazhi-kanali">SMS</span>
+                                <strong id="mesazhi-dergues">—</strong>
+                            </div>
+                            <div class="flluska" id="mesazhi-teksti">—</div>
+                        </div>
+
+                        <div class="kuizi-panel">
+                            <p class="kuizi-pyetja">Çfarë do bëje me këtë mesazh?</p>
+                            <div class="kuizi-butonat">
+                                <button type="button" class="btn btn-sigurt" data-pergjigja="sigurt">✓ Është i sigurt</button>
+                                <button type="button" class="btn btn-rrezik" data-pergjigja="mashtrim">⚠ Është mashtrim</button>
+                            </div>
+                            <div class="shpjegimi" id="shpjegimi" aria-live="polite" hidden>
+                                <p class="shpjegimi-titulli" id="shpjegimi-titulli"></p>
+                                <ul id="shpjegimi-shenjat"></ul>
+                                <button type="button" class="btn btn-neon" id="kuizi-tjetri">Mesazhi tjetër →</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kuizi-fundi" id="kuizi-fundi" hidden>
+                        <p class="kod-etikete">// rezultati</p>
+                        <p class="kuizi-rezultati"><strong id="rezultati-final">0/6</strong></p>
+                        <p id="rezultati-mesazhi"></p>
+                        <button type="button" class="btn btn-skeleti" id="kuizi-perseri">Provo përsëri</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== UDHËZIMET ===================== -->
+        <section class="seksion seksion-i-erret" id="udhezimet">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// 04 · udhëzimet</p>
+                    <h2>Udhëzime që <span class="gradient-teksti">kuptohen</span></h2>
+                    <p class="seksion-hyrja">Këshillat kryesore janë këtu tani. Udhëzimet e plota, hap pas hapi dhe me foto, po përgatiten.</p>
+                </header>
+
+                <div class="skedat shfaq" role="tablist" aria-label="Për kë janë udhëzimet">
+                    <button type="button" role="tab" id="skeda-familje" aria-selected="true" aria-controls="paneli-familje">Për familjet</button>
+                    <button type="button" role="tab" id="skeda-biznes" aria-selected="false" aria-controls="paneli-biznes" tabindex="-1">Për bizneset e vogla</button>
+                    <span class="skedat-treguesi" aria-hidden="true"></span>
+                </div>
+
+                <div class="paneli" role="tabpanel" id="paneli-familje" aria-labelledby="skeda-familje">
+                    <div class="kartat-udhezimeve">
+                        <article class="karta udhezimi shfaq">
+                            <p class="udhezimi-tag">FJALËKALIMET</p>
+                            <h3>Një llogari, një fjalëkalim</h3>
+                            <p>Nëse një faqe vidhet, sulmuesit provojnë të njëjtin fjalëkalim kudo. Përdor fraza të gjata dhe një menaxher fjalëkalimesh.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi shfaq">
+                            <p class="udhezimi-tag">2FA</p>
+                            <h3>Verifikimi me dy hapa</h3>
+                            <p>Edhe kur dikush ta merr fjalëkalimin, pa kodin nga telefoni yt nuk hyn dot. Fillo me email-in dhe rrjetet sociale.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi shfaq">
+                            <p class="udhezimi-tag">PËRDITËSIMET</p>
+                            <h3>“Më vonë” është rrezik</h3>
+                            <p>Shumica e përditësimeve mbyllin vrima sigurie që sulmuesit i njohin tashmë. Ndiz përditësimet automatike.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi shfaq">
+                            <p class="udhezimi-tag">FËMIJËT ONLINE</p>
+                            <h3>Bisedë, jo vetëm kontroll</h3>
+                            <p>Kontrollet prindërore ndihmojnë, por më shumë ndihmon një fëmijë që të tregon kur diçka nuk shkon. Flisni për të huajt dhe për fotot.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi shfaq">
+                            <p class="udhezimi-tag">WI-FI</p>
+                            <h3>Router-i i shtëpisë</h3>
+                            <p>Ndrysho fjalëkalimin e paracaktuar, përdor WPA2 ose WPA3 dhe krijo një rrjet të veçantë për mysafirët.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi shfaq">
+                            <p class="udhezimi-tag">MASHTRIMET</p>
+                            <h3>Urgjenca është kurthi</h3>
+                            <p>“Paguaj tani”, “llogaria mbyllet sot”, “mos i trego askujt”: kur një mesazh të nxiton, ndalo dhe verifiko nga një rrugë tjetër.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="paneli" role="tabpanel" id="paneli-biznes" aria-labelledby="skeda-biznes" hidden>
+                    <div class="kartat-udhezimeve">
+                        <article class="karta udhezimi">
+                            <p class="udhezimi-tag">KOPJET REZERVË</p>
+                            <h3>Rregulli 3-2-1</h3>
+                            <p>3 kopje të të dhënave, në 2 lloje pajisjesh, 1 jashtë zyrës. Provo herë pas here që kopja hapet vërtet.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi">
+                            <p class="udhezimi-tag">QASJA</p>
+                            <h3>Llogaritë e punonjësve</h3>
+                            <p>Secili me llogarinë e vet, vetëm me qasjen që i duhet. Kur dikush largohet, mbyllja e llogarive bëhet po atë ditë.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi">
+                            <p class="udhezimi-tag">FATURAT E RREME</p>
+                            <h3>“Kemi ndryshuar llogarinë bankare”</h3>
+                            <p>Para çdo pagese në një IBAN të ri, telefono furnitorin në numrin që e njeh, jo në atë që shkruhet te email-i.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi">
+                            <p class="udhezimi-tag">PAJISJET</p>
+                            <h3>Laptopët dhe telefonat e punës</h3>
+                            <p>Enkriptim i diskut, ekran që kyçet vetë, përditësime automatike dhe mundësi për t'i fshirë nga larg nëse humbasin.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi">
+                            <p class="udhezimi-tag">FAQJA WEB</p>
+                            <h3>Vitrina juaj online</h3>
+                            <p>HTTPS, përditësime të rregullta, shtojca vetëm nga burime të besuara dhe fjalëkalime të forta për panelin e administrimit.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                        <article class="karta udhezimi">
+                            <p class="udhezimi-tag">INCIDENTI</p>
+                            <h3>Plani para problemit</h3>
+                            <p>Kush njoftohet, cilat llogari mbyllen, ku janë kopjet rezervë. Një faqe e shkruar sot kursen orë paniku nesër.</p>
+                            <span class="se-shpejti">Udhëzimi i plotë · së shpejti</span>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== NDIHMË ===================== -->
+        <section class="seksion" id="ndihme">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// 05 · ndihmë</p>
+                    <h2>Keni një <span class="gradient-teksti">problem sigurie?</span></h2>
+                    <p class="seksion-hyrja">Llogari e hakuar, mesazh i dyshimtë, telefon që sillet çuditshëm? Fillo me hapat e urgjencës, pastaj më shkruaj.</p>
+                </header>
+
+                <div class="ndihme-rrjeta">
+                    <article class="karta urgjenca shfaq">
+                        <div class="mjeti-koka">
+                            <span class="kod-etikete teksti-rrezik">PROTOKOLLI_I_URGJENCËS</span>
+                        </div>
+                        <h3>Llogaria u hakua? Bëj këto tani:</h3>
+                        <ol class="hapat">
+                            <li><strong>Ndrysho fjalëkalimin</strong> nga një pajisje që e di që është e sigurt.</li>
+                            <li><strong>Dil nga të gjitha pajisjet</strong> te cilësimet e sigurisë së llogarisë.</li>
+                            <li><strong>Aktivizo verifikimin me dy hapa</strong>, që i njëjti problem të mos përsëritet.</li>
+                            <li><strong>Kontrollo email-in dhe numrin e rikuperimit</strong>: sulmuesit shpesh i ndryshojnë.</li>
+                            <li><strong>Paralajmëro kontaktet</strong> që të mos klikojnë mesazhe që duken sikur vijnë nga ti.</li>
+                            <li><strong>Nëse janë në mes para</strong>, telefono bankën menjëherë në numrin zyrtar.</li>
+                        </ol>
+                    </article>
+
+                    <article class="karta kontakti shfaq">
+                        <div class="mjeti-koka">
+                            <span class="kod-etikete">KANALI_I_SIGURT</span>
+                            <span class="etiketa-lokale"><span class="pika-live"></span> online</span>
+                        </div>
+                        <h3>Më shkruaj</h3>
+                        <p>Më trego çfarë po ndodh, në cilën pajisje dhe çfarë ke provuar. Mos më dërgo kurrë fjalëkalime ose kode verifikimi: nuk m'u duhen për të të ndihmuar.</p>
+                        <div class="kontakti-butonat">
+                            <a class="kanali" href="https://wa.me/355692868686?text=P%C3%ABrsh%C3%ABndetje%2C%20ju%20shkruaj%20nga%20Cyberilly%20p%C3%ABr%20nj%C3%AB%20problem%20sigurie." target="_blank" rel="noopener">
+                                <span class="kanali-ikona" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 .8-.4 1.6c-4 .5-7.8-3.3-7.3-7.3l1.6-.4.8 2z"/></svg></span>
+                                <span><strong>WhatsApp</strong><small>+355 69 286 8686</small></span>
+                            </a>
+                            <a class="kanali" href="mailto:kreshnik.kamolli@proton.me?subject=Cyberilly%20-%20problem%20sigurie">
+                                <span class="kanali-ikona" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg></span>
+                                <span><strong>Email</strong><small>kreshnik.kamolli@proton.me</small></span>
+                            </a>
+                            <a class="kanali" href="https://t.me/+355692868686" target="_blank" rel="noopener">
+                                <span class="kanali-ikona" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/><path d="m9 13 8-6"/></svg></span>
+                                <span><strong>Telegram</strong><small>+355 69 286 8686</small></span>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================== FUNDI ===================== -->
+    <footer class="fundi">
+        <div class="enve fundi-brenda">
+            <a class="marka" href="#fillimi" aria-label="Cyberilly, kthehu në fillim">
+                <svg class="marka-ikona" aria-hidden="true"><use href="#mburoja"/></svg>
+                <span class="marka-emri">CYBERILLY</span>
+            </a>
+            <p class="fundi-moto">Shtëpia juaj e sigurisë kibernetike</p>
+            <p class="fundi-autori">Ndërtuar dhe mirëmbajtur nga <a href="https://nikucyber26.github.io/Projekti/" target="_blank" rel="noopener">Kreshnik Kamolli</a> · © <span id="viti">2026</span> Cyberilly</p>
+            <p class="kod-etikete fundi-kodi">// pa gjurmues · pa cookies · kod i hapur në GitHub</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

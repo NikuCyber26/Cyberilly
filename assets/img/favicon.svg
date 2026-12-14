@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -30 1080 1260">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00e85e"/>
+      <stop offset=".5" stop-color="#00a5af"/>
+      <stop offset="1" stop-color="#0076e9"/>
+    </linearGradient>
+    <mask id="m">
+      <path fill="#fff" d="M468 22C340 195 200 245 40 254 18 256 0 272 0 292c0 468 210 738 500 888 290-150 500-420 500-888 0-20-18-36-40-38-160-9-300-59-428-232-16-22-48-22-64 0Z"/>
+      <g fill="none" stroke="#000" stroke-width="44" stroke-linecap="square">
+        <path d="M569 275v183l183 183v171l90 90"/>
+        <path d="M288 432l339 339v109l150 150"/>
+        <path d="M364 683l139 139v150l130 130"/>
+      </g>
+      <g fill="#000"><circle cx="569" cy="275" r="50"/><circle cx="288" cy="432" r="50"/><circle cx="364" cy="683" r="50"/></g>
+    </mask>
+  </defs>
+  <rect x="-40" y="-30" width="1080" height="1260" rx="200" fill="#00194c"/>
+  <rect width="1000" height="1200" fill="url(#g)" mask="url(#m)"/>
+  <g fill="#0076e9"><circle cx="569" cy="275" r="25"/><circle cx="288" cy="432" r="25"/><circle cx="364" cy="683" r="25"/></g>
+</svg>
