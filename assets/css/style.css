@@ -727,7 +727,6 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
     --sfondi-2: #153059;
     --sfondi-3: #1b3a6b;
     --karta-1: rgba(21, 48, 89, .72);
-    --shkronja-markes: "Graduate", "Chakra Petch", serif;
 }
 [data-tema="hibride"] body {
     background:
@@ -735,5 +734,4 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
         radial-gradient(900px 600px at -10% 30%, rgba(0, 232, 94, .12), transparent 60%),
         var(--sfondi);
 }
-[data-tema="hibride"] .marka-emri { letter-spacing: .06em; font-size: 1.35rem; }
 [data-tema="hibride"] .ilustrimi-hero img { filter: drop-shadow(0 0 40px rgba(0, 232, 94, .25)) saturate(1.1); }

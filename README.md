@@ -43,19 +43,20 @@ cyberilly/
 
 ## 🎨 Dizajni
 
-Ky version përdor **logon e kuqe** (ilustrimi me kube dhe mburojë). Ngjyrat janë marrë direkt prej saj:
+Logoja është ilustrimi me kube dhe mburojë, i ringjyrosur me ngjyrat e logos jeshile-blu:
 
 | Ngjyra | Kodi | Ku përdoret |
 |---|---|---|
-| Blu e errët | `#153059` / `#0a1733` | sfondi |
-| E kuqe | `#ec1034` / `#ff3b5c` | theksi kryesor, mburoja |
-| Korali | `#ff6b5a` | mesi i gradientit |
-| Ari | `#e0ba78` | vija e mburojës, kornizat |
+| Blu e errët | `#0a1733` / `#153059` | sfondi (bluja e ilustrimit) |
+| Jeshile neon | `#00e85e` | theksi kryesor, kubet |
+| Gardh-blu | `#00a5af` | mesi i gradientit, mburoja |
+| Blu | `#0076e9` | fundi i gradientit |
+| E kuqe | `#ff4d6d` | **vetëm** për rreziqet dhe paralajmërimet |
 
-Tema aktivizohet me `<html data-tema="kuqe">`. Ngjyrat “i sigurt” (jeshile) dhe “rrezik” mbeten me kuptimin e tyre.
+Tema aktivizohet me `<html data-tema="hibride">`. Te `style.css` ka edhe një temë të kuqe (`data-tema="kuqe"`) për krahasim.
 
-Shkronjat: **Graduate** (emri, si te logoja), **Great Vibes** (motoja), **Chakra Petch** (tituj), **Montserrat** (tekst, si te logoja) dhe **JetBrains Mono** (kodi).
-Mburoja e kuqe është rivizatuar në SVG, që të jetë e mprehtë në çdo madhësi. Faqja respekton `prefers-reduced-motion` për ata që nuk duan animacione.
+Shkronjat: **Chakra Petch** (tituj), **Montserrat** (tekst, si te logoja) dhe **JetBrains Mono** (kodi).
+Mburoja e logos së vogël është rivizatuar në SVG, që të jetë e mprehtë në çdo madhësi. Faqja respekton `prefers-reduced-motion` për ata që nuk duan animacione.
 
 ## 🚀 Publikimi me GitHub Pages
 
