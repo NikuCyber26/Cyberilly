@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="sq" data-tema="kuqe">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Cyberilly | Shtëpia juaj e sigurisë kibernetike</title>
     <meta name="description" content="Cyberilly: udhëzime të thjeshta për sigurinë online për familjet dhe bizneset e vogla, mjete praktike dhe ndihmë kur pajisjet ose llogaritë kanë probleme.">
-    <meta name="theme-color" content="#000d29">
+    <meta name="theme-color" content="#0a1733">
     <meta name="color-scheme" content="dark">
 
     <!-- Kartat kur ndahet lidhja në rrjete sociale -->
@@ -20,10 +20,10 @@
     <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-    <!-- Shkronjat: Chakra Petch (tituj), Montserrat (tekst), JetBrains Mono (kod) -->
+    <!-- Shkronjat: Graduate (emri, si te logoja), Great Vibes (motoja), Chakra Petch (tituj), Montserrat (tekst), JetBrains Mono (kod) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Graduate&family=Great+Vibes&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -35,26 +35,25 @@
     <div class="rrjeta" aria-hidden="true"></div>
     <div class="drita-kursorit" aria-hidden="true"></div>
 
-    <!-- Mburoja e logos si simbol SVG që përdoret disa herë në faqe -->
+    <!-- Mburoja e kuqe (nga ilustrimi) si simbol SVG që përdoret disa herë në faqe -->
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <defs>
-            <linearGradient id="gradient-logo" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stop-color="#00e85e"/>
-                <stop offset=".5" stop-color="#00a5af"/>
-                <stop offset="1" stop-color="#0076e9"/>
+            <linearGradient id="kuqe-jashte" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ff4d68"/>
+                <stop offset=".55" stop-color="#ec1034"/>
+                <stop offset="1" stop-color="#b30a28"/>
             </linearGradient>
-            <mask id="maska-mburoja">
-                <path fill="#fff" d="M468 22C340 195 200 245 40 254 18 256 0 272 0 292c0 468 210 738 500 888 290-150 500-420 500-888 0-20-18-36-40-38-160-9-300-59-428-232-16-22-48-22-64 0Z"/>
-                <g fill="none" stroke="#000" stroke-width="44" stroke-linecap="square">
-                    <path d="M569 275v183l183 183v171l90 90"/>
-                    <path d="M288 432l339 339v109l150 150"/>
-                    <path d="M364 683l139 139v150l130 130"/>
-                </g>
-                <g fill="#000"><circle cx="569" cy="275" r="50"/><circle cx="288" cy="432" r="50"/><circle cx="364" cy="683" r="50"/></g>
-            </mask>
+            <linearGradient id="kuqe-lazer" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#ffe6b8"/>
+                <stop offset="1" stop-color="#e0ba78" stop-opacity="0"/>
+            </linearGradient>
             <symbol id="mburoja" viewBox="0 0 1000 1200">
-                <rect width="1000" height="1200" fill="url(#gradient-logo)" mask="url(#maska-mburoja)"/>
-                <g fill="#0076e9"><circle cx="569" cy="275" r="25"/><circle cx="288" cy="432" r="25"/><circle cx="364" cy="683" r="25"/></g>
+                <polygon points="440,70 860,240 860,740 440,1200 20,740 20,240" fill="#7d0a22"/>
+                <polygon points="500,30 920,200 920,700 500,1160 80,700 80,200" fill="url(#kuqe-jashte)"/>
+                <polygon points="500,135 815,262 815,660 500,1020 185,660 185,262" fill="#0a1b31"/>
+                <polygon points="500,215 740,312 740,628 500,905 260,628 260,312" fill="#533642" fill-opacity=".92" stroke="#e0ba78" stroke-width="14" stroke-linejoin="round"/>
+                <path d="M500 560 L1000 800" stroke="url(#kuqe-lazer)" stroke-width="16" stroke-linecap="round"/>
+                <circle cx="500" cy="560" r="20" fill="#ffe6b8"/>
             </symbol>
         </defs>
     </svg>
@@ -110,16 +109,8 @@
                         <div class="radar-unaza u2"></div>
                         <div class="radar-unaza u3"></div>
                         <div class="radar-fshesa"></div>
-                        <div class="mburoja-e-madhe">
-                            <svg viewBox="0 0 1000 1200" class="mburoja-svg">
-                                <use href="#mburoja"/>
-                                <!-- Pulset e të dhënave që rrjedhin nëpër qarqe -->
-                                <g class="pulset" fill="none" stroke-width="14" stroke-linecap="round">
-                                    <path class="puls p1" pathLength="100" d="M569 275v183l183 183v171l90 90"/>
-                                    <path class="puls p2" pathLength="100" d="M288 432l339 339v109l150 150"/>
-                                    <path class="puls p3" pathLength="100" d="M364 683l139 139v150l130 130"/>
-                                </g>
-                            </svg>
+                        <div class="ilustrimi-hero">
+                            <img src="assets/img/ilustrimi-kuq.png" alt="" width="520" height="470">
                             <div class="skaneri"></div>
                         </div>
                         <span class="hud hud-1"><i class="ok"></i>2FA · aktiv</span>
@@ -508,7 +499,7 @@
                 <svg class="marka-ikona" aria-hidden="true"><use href="#mburoja"/></svg>
                 <span class="marka-emri">CYBERILLY</span>
             </a>
-            <p class="fundi-moto">Shtëpia juaj e sigurisë kibernetike</p>
+            <p class="fundi-moto fundi-moto-dore">Shtëpia juaj e sigurisë kibernetike</p>
             <p class="fundi-autori">Ndërtuar dhe mirëmbajtur nga <a href="https://nikucyber26.github.io/Projekti/" target="_blank" rel="noopener">Kreshnik Kamolli</a> · © <span id="viti">2026</span> Cyberilly</p>
             <p class="kod-etikete fundi-kodi">// pa gjurmues · pa cookies · kod i hapur në GitHub</p>
         </div>

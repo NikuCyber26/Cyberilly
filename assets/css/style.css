@@ -676,3 +676,43 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
     .shfaq { opacity: 1; transform: none; }
     .puls, .skaneri, .radar-fshesa { display: none; }
 }
+
+
+/* =========================================================
+   TEMA E KUQE (nga ilustrimi i kuq: blu #153059, e kuqe #ec1034, ari #e0ba78)
+   Aktivizohet me <html data-tema="kuqe">
+   ========================================================= */
+[data-tema="kuqe"] {
+    --c1: 255, 59, 92;              /* e kuqja e mburojës */
+    --c2: 255, 122, 96;             /* korali */
+    --c3: 224, 186, 120;            /* ari i vijës */
+    --gradient: linear-gradient(135deg, #ff3b5c 0%, #ff6b5a 50%, #f0c27a 100%);
+    --gradient-titulli: linear-gradient(100deg, #ff3b5c 0%, #ff7a60 55%, #f2c46d 100%);
+    --sfondi: #0a1733;
+    --sfondi-2: #153059;
+    --sfondi-3: #1b3a6b;
+    --karta-1: rgba(21, 48, 89, .72);
+    --teksti-mbi-gradient: #1a0712;
+    --koka-qarkut: #ffe6b8;
+    --shkronja-markes: "Graduate", "Chakra Petch", serif;
+    --rrezik: #ff6b8b;
+}
+[data-tema="kuqe"] body {
+    background:
+        radial-gradient(1100px 650px at 85% -10%, rgba(224, 186, 120, .16), transparent 60%),
+        radial-gradient(900px 600px at -10% 30%, rgba(255, 59, 92, .14), transparent 60%),
+        var(--sfondi);
+}
+[data-tema="kuqe"] .marka-emri { letter-spacing: .06em; font-size: 1.35rem; }
+[data-tema="kuqe"] .marka-ikona { filter: drop-shadow(0 0 10px rgba(255, 59, 92, .5)); }
+[data-tema="kuqe"] .radar-fshesa { background: conic-gradient(from 0deg, rgba(255, 59, 92, .26), transparent 22%); }
+
+.ilustrimi-hero { position: relative; width: 88%; animation: notim 6s ease-in-out infinite; }
+.ilustrimi-hero img {
+    width: 100%; height: auto;
+    mask-image: radial-gradient(circle at 50% 48%, #000 52%, transparent 71%);
+    -webkit-mask-image: radial-gradient(circle at 50% 48%, #000 52%, transparent 71%);
+    filter: drop-shadow(0 0 40px rgba(255, 59, 92, .35)) saturate(1.1);
+}
+.ilustrimi-hero .skaneri { left: 10%; right: 10%; }
+.fundi-moto-dore { font-family: "Great Vibes", cursive; font-size: 1.9rem; letter-spacing: 0; color: var(--teksti); }
