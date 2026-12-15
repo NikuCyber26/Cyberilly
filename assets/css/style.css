@@ -738,3 +738,34 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
         var(--sfondi);
 }
 [data-tema="hibride"] .ilustrimi-hero img { filter: drop-shadow(0 0 40px rgba(0, 232, 94, .25)) saturate(1.1); }
+
+/* ---------- Forma e kontaktit ---------- */
+.forma-kontaktit { margin-top: 1.5rem; }
+.forma-shenim { color: var(--teksti-zbehte); margin: .4rem 0 0; }
+.forma-rrjeta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 1.2rem; margin-top: 1.4rem; }
+.fusha { display: grid; gap: .4rem; font-weight: 600; font-size: .92rem; }
+.fusha small { font-weight: 400; color: var(--teksti-zbehte); }
+.fusha-gjere { grid-column: 1 / -1; }
+.fusha input, .fusha select, .fusha textarea {
+    width: 100%; font: inherit; font-weight: 400; font-size: 1rem; color: var(--teksti);
+    background: rgba(0, 8, 26, .6); border: 1px solid rgba(var(--c3), .3); border-radius: 12px; padding: .75rem .9rem;
+}
+.fusha select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--teksti-zbehte) 50%), linear-gradient(135deg, var(--teksti-zbehte) 50%, transparent 50%); background-position: calc(100% - 18px) 55%, calc(100% - 13px) 55%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 2.2rem; }
+.fusha select option { background: #0a1733; color: var(--teksti); }
+.fusha textarea { resize: vertical; min-height: 8rem; line-height: 1.55; }
+.fusha input::placeholder, .fusha textarea::placeholder { color: #5a6d93; }
+.fusha input:focus, .fusha select:focus, .fusha textarea:focus { outline: none; border-color: var(--theksi); box-shadow: 0 0 0 4px rgba(var(--c1), .12); }
+.forma-paralajmerim { font-size: .88rem; color: var(--paralajmerim); margin: 1.1rem 0 0; }
+.forma-gabim { font-size: .9rem; color: var(--rrezik); margin: .6rem 0 0; }
+.forma-butonat { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.2rem; }
+@media (max-width: 600px) {
+    .forma-rrjeta { grid-template-columns: 1fr; }
+    .forma-butonat .btn { width: 100%; justify-content: center; }
+}
+.fshehur { position: absolute !important; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.forma-privatesia { font-size: .82rem; margin-top: .9rem; }
+.forma-rezerva { margin-top: 1.2rem; padding: 1rem 1.1rem; border-radius: 12px; border: 1px solid rgba(255, 77, 109, .4); background: rgba(255, 77, 109, .06); }
+.forma-rezerva p { margin: 0; }
+.forma-sukses { margin-top: 1.5rem; border-color: rgba(var(--ok-rgb), .45); }
+.forma-sukses:focus { outline: none; }
+.karta[hidden], form[hidden] { display: none !important; }

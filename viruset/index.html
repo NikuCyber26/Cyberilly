@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="sq" data-tema="hibride">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Njihni viruset: llojet, si përhapen dhe si i hiqni | Cyberilly</title>
+    <meta name="description" content="Virusi, krimbi, kali i Trojës, ransomware, spyware, stalkerware dhe të tjerë: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni. Shpjeguar thjesht në shqip.">
+    <meta name="theme-color" content="#0a1733">
+    <meta name="color-scheme" content="dark">
+    <link rel="canonical" href="https://nikucyber26.github.io/Cyberilly/viruset/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sq_AL">
+    <meta property="og:site_name" content="Cyberilly">
+    <meta property="og:title" content="Njihni viruset: llojet, si përhapen dhe si i hiqni">
+    <meta property="og:description" content="Virusi, krimbi, kali i Trojës, ransomware, spyware, stalkerware dhe të tjerë: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni. Shpjeguar thjesht në shqip.">
+    <meta property="og:url" content="https://nikucyber26.github.io/Cyberilly/viruset/">
+    <meta property="og:image" content="https://nikucyber26.github.io/Cyberilly/assets/img/og-cyberilly.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/lajme.css">
+</head>
+<body class="faqe-lajmesh">
+    <a class="kalo" href="#kryesore">Kalo te përmbajtja</a>
+
+    <div class="progresi-leximit" id="progresi-leximit" aria-hidden="true"></div>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <linearGradient id="mburoja-jashte" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#00e85e"/>
+                <stop offset=".55" stop-color="#00a5af"/>
+                <stop offset="1" stop-color="#0076e9"/>
+            </linearGradient>
+            <linearGradient id="mburoja-lazer" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#c9ffe0"/>
+                <stop offset="1" stop-color="#5ff5b0" stop-opacity="0"/>
+            </linearGradient>
+            <symbol id="mburoja" viewBox="0 0 1000 1200">
+                <polygon points="440,70 860,240 860,740 440,1200 20,740 20,240" fill="#00456e"/>
+                <polygon points="500,30 920,200 920,700 500,1160 80,700 80,200" fill="url(#mburoja-jashte)"/>
+                <polygon points="500,135 815,262 815,660 500,1020 185,660 185,262" fill="#0a1b31"/>
+                <polygon points="500,215 740,312 740,628 500,905 260,628 260,312" fill="#1f3f4a" fill-opacity=".92" stroke="#5ff5b0" stroke-width="14" stroke-linejoin="round"/>
+                <path d="M500 560 L1000 800" stroke="url(#mburoja-lazer)" stroke-width="16" stroke-linecap="round"/>
+                <circle cx="500" cy="560" r="20" fill="#c9ffe0"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <header class="koka" id="koka">
+        <div class="enve koka-brenda">
+            <a class="marka" href="../" aria-label="Cyberilly, kthehu në kreu">
+                <svg class="marka-ikona" aria-hidden="true"><use href="#mburoja"/></svg>
+                <span class="marka-emri">CYBERILLY</span>
+            </a>
+            <nav class="menuja" id="menuja" aria-label="Menuja kryesore">
+                <a href="../#misioni">Misioni</a>
+                <a href="../#laboratori">Laboratori</a>
+                <a href="../#kuizi">Kuizi</a>
+                <a href="../#udhezimet">Udhëzimet</a>
+                <a href="../lajme/">Lajme</a>
+                <a href="../#ndihme" class="menuja-cta">Kërkoni ndihmë</a>
+            </nav>
+            <button class="butoni-menuse" id="butoni-menuse" aria-expanded="false" aria-controls="menuja" aria-label="Hap menunë">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="kryesore">
+        <article class="artikulli">
+            <header class="artikulli-koka">
+                <p class="shtegu"><a href="../">Kreu</a> / Viruset</p>
+                <p class="lajmi-meta"><span class="etiketa">VIRUSET</span><span>përditësuar më 15 dhjetor 2026</span></p>
+                <h1>Njihni <span class="gradient-teksti">viruset</span></h1>
+                <p class="hyrja">Çfarë është në të vërtetë një virus, si ndryshon nga një krimb apo nga një kalë i Trojës, dhe çfarë të bëni kur dyshoni se pajisja juaj është infektuar.</p>
+            </header>
+            <nav class="permbajtja" aria-label="Përmbajtja">
+                <a href="#virusi">Virusi</a>
+                <a href="#krimbi">Krimbi</a>
+                <a href="#trojani">Kali i Trojës</a>
+                <a href="#ransomware">Ransomware</a>
+                <a href="#spyware">Spyware dhe keylogger</a>
+                <a href="#infostealer">Vjedhësit e të dhënave</a>
+                <a href="#stalkerware">Stalkerware</a>
+                <a href="#adware">Adware</a>
+                <a href="#botnet">Botnet</a>
+                <a href="#rootkit">Rootkit</a>
+                <a href="#pastrimi">Si e skanoni pajisjen</a>
+            </nav>
+            <div class="artikulli-teksti">
+<p>Në gjuhën e përditshme, çdo program i keq quhet «virus». Specialistët i thonë <strong>malware</strong> (program dashakeq), dhe viruset janë vetëm një nga llojet e tij. Ja dhjetë më të zakonshmit: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni.</p>
+<section class="njohuri" id="virusi">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="6.5"/><path d="M16 9.5V4M16 28v-5.5M9.5 16H4M28 16h-5.5M11.4 11.4 7.5 7.5M24.5 24.5l-3.9-3.9M11.4 20.6l-3.9 3.9M24.5 7.5l-3.9 3.9"/><circle cx="14" cy="14.5" r="1"/><circle cx="18" cy="17.5" r="1.3"/></svg></span><div><h2>Virusi</h2><small>virus</small></div></div>
+    <p>Ngjitet pas një skedari ose programi të vërtetë dhe hyn në punë kur ju e hapni atë. Pastaj kopjon veten në skedarë të tjerë, ashtu si një virus biologjik.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Programe të shkarkuara nga faqe jozyrtare, USB të huazuara, bashkëngjitje në email.</dd>
+        <dt>Si e dalloni</dt><dd>Programe që mbyllen vetë, skedarë që nuk hapen më, kompjuter që ngadalësohet pa arsye.</dd>
+        <dt>Si e hiqni</dt><dd>Bëni një skanim të plotë me antivirusin (në Windows mjafton Microsoft Defender, që e keni falas). Fshini programin nga erdhi.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="krimbi">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="6" cy="23" r="3"/><circle cx="12.5" cy="18" r="3"/><circle cx="19" cy="14.5" r="3"/><circle cx="25.5" cy="9" r="3.4"/><path d="M27 5.5l1.5-2M24 5.5 23 3"/></svg></span><div><h2>Krimbi</h2><small>worm</small></div></div>
+    <p>Ndryshe nga virusi, krimbi nuk ka nevojë që ju të hapni diçka. Kalon vetë nga një pajisje te tjetra nëpër rrjet, duke shfrytëzuar dobësi në sisteme që nuk janë përditësuar.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Rrjeti i shtëpisë ose i zyrës, sisteme pa përditësime, pajisje «smart» me fjalëkalim fabrike.</dd>
+        <dt>Si e dalloni</dt><dd>Rrjeti dhe pajisjet ngadalësohen papritur; disa kompjuterë në të njëjtin rrjet kanë të njëjtin problem njëherësh.</dd>
+        <dt>Si e hiqni</dt><dd>Shkëputeni pajisjen nga interneti, instaloni të gjitha përditësimet dhe skanoni. Në zyrë, kontrolloni çdo kompjuter të rrjetit.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="trojani">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="6" y="14" width="20" height="13" rx="1.5"/><path d="M4.5 9.5h23v4.5h-23zM16 9.5V27M16 9.5c-2-4-7-5-7-1.5 0 2 4 1.5 7 1.5zM16 9.5c2-4 7-5 7-1.5 0 2-4 1.5-7 1.5z"/></svg></span><div><h2>Kali i Trojës</h2><small>trojan</small></div></div>
+    <p>Si në legjendë: duket si dhuratë, por brenda ka armikun. Paraqitet si program i dobishëm (lojë falas, «përditësim», aplikacion «i krisur») dhe pasi e instaloni, hap derën për sulmuesit.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Programe e aplikacione «falas» nga faqe jozyrtare, reklama që thonë «telefoni juaj ka virus», APK të dërguara në WhatsApp.</dd>
+        <dt>Si e dalloni</dt><dd>Pas instalimit të një programi të ri shfaqen dritare të çuditshme, lejet e aplikacioneve ndryshojnë, bateria mbaron shpejt.</dd>
+        <dt>Si e hiqni</dt><dd>Çinstaloni programin. Nëse nuk çinstalohet, kërkoni ndihmë. Ndryshoni fjalëkalimet nga një pajisje tjetër e pastër.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="ransomware">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="7" y="14" width="18" height="13" rx="2"/><path d="M11 14v-3.5a5 5 0 0 1 10 0V14"/><circle cx="16" cy="19.5" r="1.8"/><path d="M16 21.3V24"/></svg></span><div><h2>Ransomware</h2><small>kodim me shpërblim</small></div></div>
+    <p>Kodon (enkripton) fotot, dokumentet dhe skedarët tuaj, pastaj kërkon para, zakonisht në kriptovaluta, për t'jua kthyer. Pagesa nuk garanton asgjë: shumë viktima paguajnë dhe nuk i marrin skedarët.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Email me bashkëngjitje ose lidhje, programe të «krisura», server-a dhe kompjuterë pa përditësime.</dd>
+        <dt>Si e dalloni</dt><dd>Skedarët nuk hapen dhe kanë një mbaresë të re të çuditshme; në ekran ose në çdo dosje del një mesazh me kërkesë për para.</dd>
+        <dt>Si e hiqni</dt><dd>Shkëputeni menjëherë kompjuterin nga rrjeti, mos paguani dhe kërkoni ndihmë. Mbrojtja e vërtetë është kopja rezervë e skedarëve, e mbajtur jashtë kompjuterit.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="spyware">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3 16s4.8-8 13-8 13 8 13 8-4.8 8-13 8S3 16 3 16z"/><circle cx="16" cy="16" r="4"/><circle cx="16" cy="16" r="1.2"/></svg></span><div><h2>Spyware dhe keylogger</h2><small>spiunim</small></div></div>
+    <p>Spiunojnë në heshtje: çfarë shkruani, cilat faqe hapni, çfarë thoni. Keylogger-i regjistron çdo tast që shtypni, pra edhe fjalëkalimet dhe të dhënat e kartës.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Aplikacione jashtë dyqaneve zyrtare, lidhje në mesazhe, programe «falas» me shumë leje.</dd>
+        <dt>Si e dalloni</dt><dd>Bateria dhe interneti harxhohen më shumë se zakonisht; një aplikacion ka leje që nuk i duhen (mikrofon, SMS, ekran).</dd>
+        <dt>Si e hiqni</dt><dd>Kontrolloni lejet e aplikacioneve dhe fshini ato që nuk i njihni. Skanoni pajisjen. Ndryshoni fjalëkalimet nga një pajisje tjetër.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="infostealer">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="10" cy="16" r="5"/><circle cx="10" cy="16" r="1.5"/><path d="M15 16h13M24 16v4M28 16v3"/></svg></span><div><h2>Vjedhësit e të dhënave</h2><small>infostealer</small></div></div>
+    <p>Sot janë ndër më të përhapurit. Në pak sekonda mbledhin fjalëkalimet e ruajtura në shfletues, sesionet e hapura të llogarive, kuletat e kriptovalutave, dhe ia dërgojnë sulmuesit. Shpesh fshihen vetë pas punës.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Programe «të krisura», «cheat»-e për lojëra, reklama të rreme në kërkim që të çojnë te faqe false shkarkimi.</dd>
+        <dt>Si e dalloni</dt><dd>Papritur dilni nga llogaritë, ose ju vijnë njoftime hyrjeje nga vende ku nuk keni qenë.</dd>
+        <dt>Si e hiqni</dt><dd>Pastroni kompjuterin, pastaj nga një pajisje e pastër ndryshoni të gjitha fjalëkalimet dhe dilni nga të gjitha sesionet (email, rrjete sociale, bankë).</dd>
+    </dl>
+</section>
+<section class="njohuri" id="stalkerware">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 28.5s-8.5-8.2-8.5-14.5a8.5 8.5 0 0 1 17 0c0 6.3-8.5 14.5-8.5 14.5z"/><circle cx="16" cy="14" r="3"/></svg></span><div><h2>Stalkerware</h2><small>përgjim i fshehtë</small></div></div>
+    <p>Aplikacion përgjimi që zakonisht ia instalon fshehurazi dikush që e ka pasur telefonin në dorë, shpesh një partner ose ish-partner. I tregon atij vendndodhjen, mesazhet, fotot dhe thirrjet tuaja.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Dikush ka pasur qasje fizike në telefonin tuaj, ose e di kodin e tij.</dd>
+        <dt>Si e dalloni</dt><dd>Personi di gjëra që nuk ia keni thënë; cilësimet e telefonit kanë ndryshuar; bateria mbaron shpejt; ka një aplikacion me emër të çuditshëm ose pa ikonë.</dd>
+        <dt>Si e hiqni</dt><dd>Kujdes: nëse e fshini menjëherë, personi mund ta kuptojë. Nëse ndiheni në rrezik, flisni fillimisht me dikë që e besoni ose me policinë, nga një telefon tjetër. Në iPhone, Safety Check ju ndihmon të shihni kush ka qasje.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="adware">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 13v6h4.5L20 25V7L9.5 13z"/><path d="M24 12.5a5 5 0 0 1 0 7M27 9.5a9 9 0 0 1 0 13"/></svg></span><div><h2>Adware</h2><small>reklama</small></div></div>
+    <p>Mbush pajisjen me reklama: dritare që hapen vetë, faqja kryesore e shfletuesit që ndryshon, kërkimet që ju çojnë diku tjetër. Shpesh nuk është i rrezikshëm vetë, por ju çon te faqe mashtruese.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Programe falas që instalojnë «edhe diçka tjetër», shtojca shfletuesi, aplikacione me reklama.</dd>
+        <dt>Si e dalloni</dt><dd>Reklama edhe kur aplikacioni është i mbyllur; njoftime nga faqe që nuk i keni hapur kurrë.</dd>
+        <dt>Si e hiqni</dt><dd>Fshini shtojcat e panjohura të shfletuesit dhe hiqni lejen e njoftimeve për faqet e panjohura. Çinstaloni aplikacionin e fundit që keni shtuar para se të fillonte problemi.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="botnet">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="6.5" r="3"/><circle cx="6.5" cy="24.5" r="3"/><circle cx="25.5" cy="24.5" r="3"/><circle cx="16" cy="18" r="3.2"/><path d="M16 9.5v5.3M9 22.8l4.4-3M23 22.8l-4.4-3M9.5 24.5h13"/></svg></span><div><h2>Botnet</h2><small>ushtri pajisjesh</small></div></div>
+    <p>Pajisja juaj bëhet «ushtar» në një ushtri me mijëra pajisje të tjera të infektuara, që sulmuesi i drejton nga larg për të rrëzuar faqe, për të dërguar spam ose për të fshehur gjurmët e tij.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Router-a, kamera dhe pajisje «smart» me fjalëkalim fabrike ose pa përditësime.</dd>
+        <dt>Si e dalloni</dt><dd>Shpesh nuk vërehet fare. Ndonjëherë interneti ngadalësohet ose operatori ju njofton për trafik të dyshimtë.</dd>
+        <dt>Si e hiqni</dt><dd>Rindizni pajisjen, ndryshoni fjalëkalimin e fabrikës dhe përditësoni firmware-in. Pajisjet shumë të vjetra që nuk marrin më përditësime, zëvendësojini.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="rootkit">
+    <div class="njohuri-koka"><span class="ikona-njohurie rrezik" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4.5 4 10.5l12 6 12-6zM4 16l12 6 12-6M4 21.5l12 6 12-6"/></svg></span><div><h2>Rootkit</h2><small>i fshehur thellë</small></div></div>
+    <p>Fshihet thellë në sistem, aty ku antivirusët e zakonshëm nuk shohin, dhe shpesh fsheh edhe programe të tjera të këqija. Është më i rrallë, por nga më të vështirët për t'u hequr.</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>Zakonisht vjen bashkë me një trojan ose përmes një dobësie të sistemit.</dd>
+        <dt>Si e dalloni</dt><dd>Antivirusi fiket vetë ose nuk përditësohet; sistemi sillet çuditshëm edhe pas pastrimit.</dd>
+        <dt>Si e hiqni</dt><dd>Në Windows, përdorni skanimin «offline» të Microsoft Defender. Nëse problemi mbetet, zgjidhja më e sigurt është rikthimi i sistemit në gjendjen e fabrikës, pasi të keni ruajtur skedarët.</dd>
+    </dl>
+</section>
+<section class="njohuri" id="pastrimi">
+    <div class="njohuri-koka"><span class="ikona-njohurie" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="6.5"/><path d="M16 9.5V4M16 28v-5.5M9.5 16H4M28 16h-5.5M11.4 11.4 7.5 7.5M24.5 24.5l-3.9-3.9M11.4 20.6l-3.9 3.9M24.5 7.5l-3.9 3.9"/><circle cx="14" cy="14.5" r="1"/><circle cx="18" cy="17.5" r="1.3"/></svg></span><div><h2>Si e skanoni pajisjen</h2><small>hap pas hapi</small></div></div>
+    <p><strong>Windows:</strong> hapni <span class="shtegu-menuse">Windows Security › Virus &amp; threat protection › Scan options</span>, zgjidhni <em>Full scan</em> (skanim i plotë). Nëse dyshoni për diçka të fshehur thellë, zgjidhni <em>Microsoft Defender Antivirus (offline scan)</em>: kompjuteri rindizet dhe skanohet para se të nisë Windows-i.</p>
+    <p><strong>Android:</strong> hapni Google Play, shtypni ikonën e profilit, pastaj <span class="shtegu-menuse">Play Protect › Skano</span>. Aplikacionin që nuk fshihet dot, provoni ta çinstaloni në «Safe mode» (mënyra e sigurt), që zakonisht hapet duke mbajtur shtypur «Fik» në ekran.</p>
+    <p><strong>iPhone:</strong> përditësoni iOS-in te <span class="shtegu-menuse">Settings › General › Software Update</span>. Te <span class="shtegu-menuse">Settings › General › VPN &amp; Device Management</span> nuk duhet të ketë profile që nuk i njihni, përveç nëse telefoni është i punës.</p>
+    <p><strong>Pas pastrimit:</strong> ndryshoni fjalëkalimet e rëndësishme nga një pajisje tjetër e pastër, duke filluar nga email-i dhe banka. Nëse asgjë nuk ndihmon, rikthimi në gjendjen e fabrikës është zgjidhja më e sigurt, por ruani më parë fotot dhe dokumentet.</p>
+</section>
+<section class="kutia-veprimit"><h2>Pesë rregulla që ndalojnë shumicën e tyre</h2><ol><li>Përditësoni sistemin dhe aplikacionet sapo ju del njoftimi.</li><li>Shkarkoni programe vetëm nga faqet zyrtare ose nga dyqanet zyrtare të aplikacioneve.</li><li>Mos hapni bashkëngjitje dhe lidhje që nuk i prisnit, edhe kur vijnë nga dikush që e njihni.</li><li>Mbani kopje rezervë të fotove dhe dokumenteve jashtë pajisjes.</li><li>Ndryshoni fjalëkalimin e fabrikës te router-i dhe te çdo pajisje «smart».</li></ol></section>
+            </div>
+        </article>
+    </main>
+
+    <footer class="fundi">
+        <div class="enve fundi-brenda">
+            <a class="marka" href="../" aria-label="Cyberilly, kthehu në kreu">
+                <svg class="marka-ikona" aria-hidden="true"><use href="#mburoja"/></svg>
+                <span class="marka-emri">CYBERILLY</span>
+            </a>
+            <p class="fundi-moto">Shtëpia juaj e sigurisë kibernetike</p>
+            <p class="fundi-autori">Themeluar nga <a href="https://nikucyber26.github.io/Projekti/" target="_blank" rel="noopener">Kreshnik Kamolli</a> · © <span id="viti">2026</span> Cyberilly</p>
+            <p class="kod-etikete fundi-kodi">// pa gjurmues · pa cookies · kod i hapur në GitHub</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js" defer></script>
+    <script>
+        /* Shiriti që tregon sa keni lexuar */
+        (function () {
+            var s = document.getElementById("progresi-leximit"), a = document.querySelector(".artikulli-teksti");
+            if (!s || !a) return;
+            function p() {
+                var r = a.getBoundingClientRect(), h = r.height - window.innerHeight * 0.6;
+                s.style.transform = "scaleX(" + Math.min(1, Math.max(0, -r.top / Math.max(h, 1))) + ")";
+            }
+            window.addEventListener("scroll", p, { passive: true }); p();
+        })();
+    </script>
+</body>
+</html>

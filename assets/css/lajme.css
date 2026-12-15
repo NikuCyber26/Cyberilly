@@ -109,3 +109,60 @@
     .artikulli-foto img { border-radius: 10px; }
     .lista-lajmeve { grid-template-columns: 1fr; }
 }
+
+/* ---------- Faqet e njohurive: kuriozitete, viruset, kod i hapur, konfigurimi ---------- */
+.permbajtja { max-width: var(--kolona); margin: 2rem auto 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.permbajtja a {
+    font-family: var(--shkronja); font-size: .84rem; font-weight: 600; text-decoration: none;
+    color: var(--teksti-zbehte); border: 1px solid rgba(var(--c3), .3); border-radius: 999px; padding: .35rem .85rem;
+}
+.permbajtja a:hover { color: var(--theksi); border-color: rgba(var(--c1), .5); }
+.njohuri { scroll-margin-top: 6rem; margin-top: 3rem; }
+.njohuri:first-child { margin-top: 0; }
+.njohuri-koka { display: flex; align-items: center; gap: 1rem; margin-bottom: .9rem; }
+.artikulli-teksti .njohuri-koka h2 { margin: 0; }
+.njohuri-koka small { display: block; font-family: var(--shkronja-kodi); font-size: .72rem; color: var(--teksti-zbehte); letter-spacing: .06em; margin-top: .2rem; }
+.ikona-njohurie {
+    flex: none; width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center;
+    background: rgba(var(--c1), .07); border: 1px solid rgba(var(--c1), .3);
+}
+.ikona-njohurie svg { width: 34px; height: 34px; fill: none; stroke: var(--theksi); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ikona-njohurie.rrezik { background: rgba(255, 77, 109, .08); border-color: rgba(255, 77, 109, .35); }
+.ikona-njohurie.rrezik svg { stroke: #ff6b85; }
+.fakte { margin: 0; }
+.fakte dt { font-family: var(--shkronja-kodi); font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--theksi); margin-top: 1rem; }
+.fakte dd { margin: .2rem 0 0; }
+.karta-mjeti {
+    margin-top: 1.6rem; padding: 1.3rem 1.4rem 1.1rem; border-radius: 14px;
+    border: 1px solid rgba(var(--c3), .28); background: rgba(255, 255, 255, .025); scroll-margin-top: 6rem;
+}
+.artikulli-teksti .karta-mjeti h3 { font-family: var(--shkronja-titujsh); font-size: 1.25rem; color: #fff; margin: 0 0 .15rem; }
+.karta-mjeti .mjeti-lloji { font-family: var(--shkronja-kodi); font-size: .72rem; color: var(--teksti-zbehte); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 .7rem; }
+.karta-mjeti p { margin: 0 0 .6em; font-size: 1.08rem; }
+.karta-mjeti .mjeti-te-dhena { font-family: var(--shkronja); font-size: .9rem; line-height: 1.6; color: var(--teksti-zbehte); }
+.karta-mjeti .mjeti-te-dhena strong { color: var(--teksti); }
+.butoni-shkarkimit {
+    display: inline-block; margin-top: .4rem; font-family: var(--shkronja); font-size: .9rem; font-weight: 700;
+    text-decoration: none !important; color: var(--teksti-mbi-gradient) !important; background: var(--gradient);
+    padding: .5rem 1rem; border-radius: 10px;
+}
+.kuriozitet { display: grid; grid-template-columns: 4.2rem 1fr; gap: 0 1.1rem; margin-top: 2.6rem; }
+.kuriozitet-viti {
+    font-family: var(--shkronja-titujsh); font-weight: 700; font-size: 1.15rem; line-height: 1.2; padding-top: .35rem;
+    background: var(--gradient-titulli); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.artikulli-teksti .kuriozitet h2 { margin: 0 0 .5rem; font-size: 1.3rem; }
+.kuriozitet .burimi-faktit { font-family: var(--shkronja); font-size: .82rem; color: var(--teksti-zbehte); margin-top: -.6em; }
+.kuriozitet .burimi-faktit a { color: var(--teksti-zbehte); }
+.hapat-udhezimi { counter-reset: hapi-u; list-style: none; padding-left: 0 !important; }
+.artikulli-teksti .hapat-udhezimi li { counter-increment: hapi-u; position: relative; padding-left: 2.6rem; margin-bottom: .9em; }
+.hapat-udhezimi li::before {
+    content: counter(hapi-u); position: absolute; left: 0; top: .15em; width: 1.8rem; height: 1.8rem; border-radius: 50%;
+    display: grid; place-items: center; font-family: var(--shkronja-kodi); font-size: .8rem; font-weight: 600;
+    color: var(--theksi); border: 1px solid rgba(var(--c1), .45);
+}
+.shtegu-menuse { font-family: var(--shkronja-kodi); font-size: .86em; color: #fff; background: rgba(var(--c3), .14); padding: .05em .4em; border-radius: 5px; white-space: normal; }
+@media (max-width: 600px) {
+    .kuriozitet { grid-template-columns: 1fr; }
+    .kuriozitet-viti { padding-top: 0; margin-bottom: .2rem; }
+}

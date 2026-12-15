@@ -24,7 +24,12 @@
 | **Kuizi** | 6 mesazhe (SMS, email, WhatsApp, thirrje): i sigurt apo mashtrim? Pas çdo përgjigjeje shpjegohen shenjat. |
 | **Udhëzimet** | Këshilla për familjet dhe për bizneset e vogla. Udhëzimet e plota shënohen “së shpejti”. |
 | **Lajme** | Lajmet e sigurisë kibernetike nga bota, të shpjeguara shkurt në shqip, secili me foto dhe me burimin e tij. Lista e plotë është te `lajme/`. |
-| **Çfarë po vjen** | Lajme në shqip, kanali në YouTube (videot me AI shënohen qartë), trendet, viruset, mjetet me kod të hapur dhe udhëzimet e konfigurimit. |
+| **Kuriozitete** | Histori të vërteta nga bota e sigurisë, secila me burimin. Te `kuriozitete/`. |
+| **Viruset** | Dhjetë llojet më të zakonshme të programeve të këqija: si përhapen, si dallohen, si hiqen. Te `viruset/`. |
+| **Kod i hapur** | Dhjetë mjete falas me kod të hapur, me lidhjen zyrtare të shkarkimit. Te `kod-i-hapur/`. |
+| **Konfigurimi** | Udhëzime hap pas hapi për Android, iPhone, Windows, router-in, WhatsApp, Google dhe Facebook. Te `konfigurimi/`. |
+| **Rubrikat** | Çfarë është gati dhe çfarë po vjen: kanali në YouTube (videot me AI shënohen qartë) dhe trendet. |
+| **Forma e kontaktit** | Mesazhet vijnë në email përmes Web3Forms; nëse shërbimi nuk përgjigjet, mesazhi hapet gati në email ose WhatsApp. |
 | **Ndihmë** | Protokolli i urgjencës kur hakohet një llogari dhe kanalet e kontaktit. |
 
 **Privatësia:** mjetet punojnë vetëm në shfletues. Asgjë nuk dërgohet në internet dhe faqja nuk ka gjurmues ose cookies.
@@ -36,6 +41,8 @@ cyberilly/
 ├── index.html            ← faqja kryesore
 ├── 404.html              ← faqja “nuk u gjet”
 ├── lajme/                ← lista e lajmeve (index.html) dhe një faqe për çdo lajm
+├── kuriozitete/, viruset/, kod-i-hapur/, konfigurimi/  ← faqet e njohurive
+├── sitemap.xml           ← lista e faqeve për motorët e kërkimit
 ├── robots.txt
 ├── .nojekyll             ← GitHub Pages i shërben skedarët siç janë
 └── assets/

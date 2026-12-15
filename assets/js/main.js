@@ -550,7 +550,7 @@
         if (!trupi) return;
 
         // Shembuj të krijuar për mësim, me emra të përgjithshëm (jo kompani të vërteta).
-        const PYETJET = [
+        const TE_GJITHA = [
             {
                 kanali: "SMS", dergues: "POSTA-INFO",
                 teksti: 'Pakoja juaj nuk u dorëzua për shkak të adresës së paplotë. Paguani 1,99 € për ridërgim brenda 24 orëve: <span class="lidhja">posta-dergesa-al.info/pagesa</span>',
@@ -611,8 +611,196 @@
                     "Programi “për ndihmë nga larg” u jep mashtruesve kontroll të plotë mbi pajisjen tuaj.",
                     "Mbyllni telefonin. Nëse keni dyshime, kërkoni ndihmë nga dikush që e njihni."
                 ]
+            },
+            {
+                kanali: "EMAIL", dergues: "Rimbursimet <refund@fluturime-kthim.com>",
+                teksti: 'Fluturimi juaj u anulua. Keni të drejtë për një rimbursim prej 186 €. Plotësoni të dhënat e kartës brenda 48 orëve: <span class="lidhja">fluturime-kthim.com/rimbursim</span>',
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Linjat ajrore e kthejnë rimbursimin në kartën me të cilën paguat, pa ju kërkuar të dhënat e saj me email.",
+                    "Pas çdo rrjedhjeje të dhënash nga një kompani, mashtruesit dërgojnë pikërisht mesazhe të tilla.",
+                    "Kontrolloni vetë në aplikacionin ose faqen zyrtare të linjës ajrore."
+                ]
+            },
+            {
+                kanali: "WHATSAPP", dergues: "Ana (kontakt)",
+                teksti: "Hej, më fal, të erdhi gabimisht një kod 6-shifror me SMS. E prisja unë, ma dërgon pak? 🙏",
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Kodi që ju vjen me SMS është për llogarinë TUAJ. Kush e merr, ju merr WhatsApp-in.",
+                    "Llogaria e Anës ka shumë mundësi të jetë hakuar dhe tani mashtruesi po provon me kontaktet e saj.",
+                    "Telefonojeni Anën në numrin që e njihni dhe aktivizoni verifikimin me dy hapa."
+                ]
+            },
+            {
+                kanali: "SMS", dergues: "BANKA",
+                teksti: 'Karta juaj u përdor për një pagesë prej 749 € në një dyqan online. Nëse nuk e keni bërë ju, anulojeni menjëherë këtu: <span class="lidhja">banka-anulime.net</span>',
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Frika nga një pagesë e madhe është bërë për t'ju shtyrë të klikoni pa menduar.",
+                    "Adresa nuk është ajo e bankës suaj. Banka nuk ju dërgon lidhje për të «anuluar» pagesa.",
+                    "Telefononi bankën në numrin që është pas kartës suaj, ose shikoni në aplikacionin zyrtar."
+                ]
+            },
+            {
+                kanali: "MESSENGER", dergues: "Meta Support ✓",
+                teksti: 'Faqja juaj ka shkelur rregullat e të drejtave të autorit dhe do të fshihet brenda 24 orëve. Nëse mendoni se është gabim, apeloni këtu: <span class="lidhja">meta-apelim-faqe.com</span>',
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Meta nuk ju shkruan në Messenger për të mbyllur faqen. Shenja ✓ në emër mund ta vërë kushdo.",
+                    "Faqja e «apelimit» është false dhe ju kërkon fjalëkalimin dhe kodin e verifikimit.",
+                    "Njoftimet e vërteta i gjeni te Accounts Center dhe te «Account status», brenda aplikacionit."
+                ]
+            },
+            {
+                kanali: "VIDEO-THIRRJE", dergues: "Numër i ri",
+                teksti: "Ju shfaqet mbesa juaj në video, me fytyrën dhe zërin e saj: «Gjyshe, kam bërë një aksident, më duhen 1 500 € për avokatin sot. Mos i thuaj mamit!»",
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Me inteligjencën artificiale, fytyra dhe zëri mund të falsifikohen edhe në një video-thirrje.",
+                    "Numër i ri, urgjencë, para dhe «mos i thuaj askujt»: të gjitha shenjat bashkë.",
+                    "Mbylleni dhe telefonojeni mbesën ose prindërit e saj në numrin e vjetër. Bini dakord në familje për një «fjalë sekrete»."
+                ]
+            },
+            {
+                kanali: "SMS", dergues: "AUTOSTRADA",
+                teksti: 'Keni një tarifë rruge të papaguar prej 4,60 €. Shmangni gjobën prej 50 € duke paguar sot: <span class="lidhja">tarifa-rruges-pagese.com</span>',
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Sipas Google, faqet false të postës dhe të tarifave të rrugës janë ndër mashtrimet më të përhapura këtë vit.",
+                    "Shuma e vogël ju bën të mos dyshoni; qëllimi është karta dhe kodi i bankës.",
+                    "Gjobat dhe tarifat i kontrolloni vetë në faqen zyrtare të institucionit."
+                ]
+            },
+            {
+                kanali: "EMAIL", dergues: "Dyqani <info@dyqani-yt.al>",
+                teksti: "Faleminderit për porosinë #48213! Do t'ju njoftojmë kur të niset. Të gjitha detajet i gjeni në llogarinë tuaj në faqen tonë.",
+                pergjigja: "sigurt",
+                kushti: "Supozojmë se sapo bëtë vetë një porosi në këtë dyqan.",
+                shenjat: [
+                    "Prisnit një mesazh të tillë, sepse sapo bëtë porosinë.",
+                    "Nuk ju kërkon pagesë, të dhëna karte apo klikime urgjente.",
+                    "Për çdo pyetje, hyni vetë në llogari, jo nga lidhje në email."
+                ]
+            },
+            {
+                kanali: "THIRRJE", dergues: "Banka (numri duket i saktë)",
+                teksti: "«Jemi nga departamenti i mashtrimeve të bankës. Dikush po përpiqet të tërheqë para nga llogaria juaj. Për ta ndaluar, na lexoni kodin që sapo ju erdhi me SMS.»",
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Numri që shfaqet në ekran mund të falsifikohet; nuk është provë.",
+                    "Asnjë bankë nuk jua kërkon kodin e SMS-së. Kodi është pikërisht ai që u duhet mashtruesve për të marrë paratë.",
+                    "Mbylleni dhe telefononi vetë bankën në numrin pas kartës."
+                ]
+            },
+            {
+                kanali: "INSTAGRAM", dergues: "@shoqja_juaj",
+                teksti: 'Po marr pjesë në një konkurs, më voto të lutem 🙏 Duhet vetëm të hysh me llogarinë tënde të Instagram-it: <span class="lidhja">votim-konkurs-ig.com</span>',
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Llogaria e shoqes suaj ka shumë mundësi të jetë hakuar.",
+                    "Faqja e «votimit» ju kërkon fjalëkalimin e Instagram-it: kështu merret edhe llogaria juaj.",
+                    "Pyeteni shoqen me telefon ose në një aplikacion tjetër."
+                ]
+            },
+            {
+                kanali: "TELEGRAM", dergues: "Punësim Online",
+                teksti: "Ju kemi zgjedhur për punë nga shtëpia: 80 € në ditë vetëm duke pëlqyer video. Për të filluar, paguani 30 € regjistrim te administratori.",
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Askush nuk ju paguan 80 € në ditë për të pëlqyer video.",
+                    "Një punë e vërtetë nuk ju kërkon të paguani për t'u regjistruar.",
+                    "Në fillim mund t'ju japin pak para, për t'ju bindur të paguani shuma më të mëdha më pas."
+                ]
+            },
+            {
+                kanali: "NJOFTIM", dergues: "Dritare në shfletues",
+                teksti: "⚠ Telefoni juaj ka 4 viruse! Bateria do të dëmtohet brenda 2 minutash. Shkarkoni «Pastruesin» tani për t'i hequr.",
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Një faqe interneti nuk mund ta dijë nëse telefoni juaj ka viruse.",
+                    "Numëruesi i kohës është aty për t'ju trembur.",
+                    "Mbylleni faqen. Mos shkarkoni asgjë; aplikacioni i «pastrimit» është vetë problemi."
+                ]
+            },
+            {
+                kanali: "EMAIL", dergues: "Drejtori <drejtori.kompania@gmail.com>",
+                teksti: "Jam në mbledhje dhe s'mund të flas. Më bli urgjent 5 karta dhuratë nga 100 € dhe më dërgo kodet me foto. T'i kthej nesër.",
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Adresa është Gmail personal, jo adresa e kompanisë.",
+                    "Kartat dhuratë janë mënyra e preferuar e mashtruesve, sepse paratë nuk kthehen dot.",
+                    "Pyeteni drejtorin me telefon ose personalisht, edhe nëse «nuk mund të flasë»."
+                ]
+            },
+            {
+                kanali: "SMS", dergues: "OPERATORI",
+                teksti: "Fatura juaj e dhjetorit është 1 200 lekë. Mund ta paguani në aplikacionin tonë ose në çdo pikë shitjeje.",
+                pergjigja: "sigurt",
+                kushti: "Supozojmë se jeni klient i këtij operatori dhe shuma përputhet me faturat tuaja të zakonshme.",
+                shenjat: [
+                    "Nuk ka lidhje dhe nuk ju kërkon të dhëna.",
+                    "Ju tregon mënyrat zyrtare të pagesës: aplikacionin dhe pikat e shitjes.",
+                    "Shuma dhe dërguesi janë ata që prisnit."
+                ]
+            },
+            {
+                kanali: "WHATSAPP", dergues: "Investime 🚀 (grup)",
+                teksti: "Ditën e parë fitova 2 000 € me platformën tonë kripto! Shkruani administratorit dhe filloni me vetëm 250 €. Fitimi është i garantuar.",
+                pergjigja: "mashtrim",
+                shenjat: [
+                    "Askush nuk mund të garantojë fitim në investime, aq më pak në kripto.",
+                    "Ju shtuan në një grup të panjohur dhe «fitimtarët» janë shpesh llogari false.",
+                    "Paratë e dërguara në platforma të tilla zakonisht nuk kthehen më."
+                ]
+            },
+            {
+                kanali: "SMS", dergues: "KLINIKA",
+                teksti: "Ju kujtojmë vizitën tuaj nesër në orën 10:30. Nëse nuk mund të vini, ju lutemi na telefononi.",
+                pergjigja: "sigurt",
+                kushti: "Supozojmë se keni lënë vërtet një vizitë për nesër.",
+                shenjat: [
+                    "Përputhet me diçka që e keni rregulluar vetë.",
+                    "Nuk ka lidhje, pagesë apo kërkesë për të dhëna.",
+                    "Nëse duhet të telefononi, përdorni numrin që e keni nga klinika, jo një numër të ri."
+                ]
+            },
+            {
+                kanali: "EMAIL", dergues: "Ardit <ardit@kompania-jote.al>",
+                teksti: "Dokumenti për mbledhjen e nesërme është në dosjen e përbashkët të ekipit, siç folëm sot në mëngjes.",
+                pergjigja: "sigurt",
+                kushti: "Supozojmë se e folët vërtet këtë mëngjes dhe adresa është ajo e kolegut tuaj.",
+                shenjat: [
+                    "Vjen nga adresa e njohur e kolegut dhe i referohet një bisede të vërtetë.",
+                    "Nuk ka bashkëngjitje të çuditshme, lidhje të panjohura apo urgjencë.",
+                    "Dokumentin e hapni vetë nga dosja e përbashkët që e njihni."
+                ]
             }
         ];
+
+        // Çdo raund: 10 mesazhe (3 të sigurta, 7 mashtrime). Fillimisht dalin ato që nuk i keni parë ende,
+        // që çdo «Provoni përsëri» të sjellë mesazhe të reja. Lista e të parëve ruhet vetëm në pajisjen tuaj.
+        const PRZIEJ = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+        TE_GJITHA.forEach((p, i) => { p.id = i; });
+        let pare = [];
+        try { pare = JSON.parse(localStorage.getItem("cyberilly-kuizi-pare") || "[]"); } catch (e) { pare = []; }
+        const merr = (lloji, sa) => {
+            const grupi = TE_GJITHA.filter((p) => p.pergjigja === lloji);
+            let te_reja = PRZIEJ(grupi.filter((p) => !pare.includes(p.id)));
+            if (te_reja.length < sa) { // i keni parë të gjitha: rinisim ciklin, por pa përsëritur të fundit
+                const tjera = PRZIEJ(grupi.filter((p) => !te_reja.includes(p)));
+                pare = pare.filter((id) => !grupi.some((p) => p.id === id));
+                te_reja = te_reja.concat(tjera);
+            }
+            return te_reja.slice(0, sa);
+        };
+        const zgjidh = () => {
+            const raundi = PRZIEJ(merr("sigurt", 3).concat(merr("mashtrim", 7)));
+            raundi.forEach((p) => { if (!pare.includes(p.id)) pare.push(p.id); });
+            try { localStorage.setItem("cyberilly-kuizi-pare", JSON.stringify(pare)); } catch (e) { /* pa ruajtje */ }
+            return raundi;
+        };
+        let PYETJET = zgjidh();
 
         let indeksi = 0, piket = 0, perfundoi = false;
         const kanali = $("#mesazhi-kanali");
@@ -675,12 +863,14 @@
                 "Perfekt! Jeni mbrojtës i vërtetë. Tani ndihmoni prindërit dhe miqtë ta bëjnë këtë kuiz."
             ];
             const r = piket / PYETJET.length;
-            $("#rezultati-mesazhi").textContent = mesazhet[r === 1 ? 3 : r >= .66 ? 2 : r >= .4 ? 1 : 0];
+            const mbeten = TE_GJITHA.length - pare.length;
+            $("#rezultati-mesazhi").textContent = mesazhet[r === 1 ? 3 : r >= .66 ? 2 : r >= .4 ? 1 : 0] +
+                (mbeten > 0 ? ` Ju presin edhe ${mbeten} mesazhe që nuk i keni parë.` : " I keni parë të gjitha mesazhet; raundi tjetër i përzien sërish.");
             $("#kuizi-perseri").focus({ preventScroll: true });
         });
 
         $("#kuizi-perseri").addEventListener("click", () => {
-            indeksi = 0; piket = 0; perfundoi = false;
+            indeksi = 0; piket = 0; perfundoi = false; PYETJET = zgjidh();
             fundi.hidden = true; trupi.hidden = false;
             shfaqPyetjen();
         });
