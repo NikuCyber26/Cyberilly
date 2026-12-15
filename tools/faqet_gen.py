@@ -89,12 +89,12 @@ VIR = [
   'Rrjeti i shtëpisë ose i zyrës, sisteme pa përditësime, pajisje «smart» me fjalëkalim fabrike.',
   'Rrjeti dhe pajisjet ngadalësohen papritur; disa kompjuterë në të njëjtin rrjet kanë të njëjtin problem njëherësh.',
   'Shkëputeni pajisjen nga interneti, instaloni të gjitha përditësimet dhe skanoni. Në zyrë, kontrolloni çdo kompjuter të rrjetit.'),
- ('trojani', 'trojan', 'Trojan', 'Kali i Trojës', 'Si në legjendë: duket si dhuratë, por brenda ka armikun. Paraqitet si program i dobishëm (lojë falas, «përditësim», version pirat i një aplikacioni me pagesë) dhe pasi e instaloni, hap derën për sulmuesit.',
+ ('trojani', 'trojan', 'Trojan', 'Kali i Trojës', 'Si në legjendë: duket si dhuratë, por brenda ka armikun. Paraqitet si program i dobishëm (lojë falas, «përditësim», version pirat (cracked) i një aplikacioni me pagesë) dhe pasi e instaloni, hap derën për sulmuesit.',
   'Programe dhe aplikacione «falas» nga faqe jozyrtare, reklama që thonë «telefoni juaj ka virus», APK të dërguara në WhatsApp.',
   'Pas instalimit të një programi të ri shfaqen dritare të çuditshme, lejet e aplikacioneve ndryshojnë, bateria mbaron shpejt.',
   'Çinstaloni programin. Nëse nuk çinstalohet, kërkoni ndihmë. Ndryshoni fjalëkalimet nga një pajisje tjetër e pastër.'),
- ('ransomware', 'ransom', 'Ransomware', 'skedarët peng për shpërblesë', 'Kodon (enkripton) fotot, dokumentet dhe skedarët tuaj, pastaj kërkon para, zakonisht në kriptovaluta, për t\'jua kthyer. Pagesa nuk garanton asgjë: shumë viktima paguajnë dhe nuk i marrin skedarët.',
-  'Email me bashkëngjitje (attachment) ose lidhje, programe pirate, server-a dhe kompjuterë pa përditësime.',
+ ('ransomware', 'ransom', 'Ransomware', 'skedarët peng për pagesë', 'Kodon (enkripton) fotot, dokumentet dhe skedarët tuaj, pastaj kërkon para, zakonisht në kriptovaluta, për t\'jua kthyer. Pagesa nuk garanton asgjë: shumë viktima paguajnë dhe nuk i marrin skedarët.',
+  'Email me bashkëngjitje (attachment) ose lidhje, programe pirate (cracked), server-a dhe kompjuterë pa përditësime.',
   'Skedarët nuk hapen dhe kanë një mbaresë të re të çuditshme; në ekran ose në çdo dosje del një mesazh me kërkesë për para.',
   'Shkëputeni menjëherë kompjuterin nga rrjeti, mos paguani dhe kërkoni ndihmë. Mbrojtja e vërtetë është kopja rezervë e skedarëve, e mbajtur jashtë kompjuterit.'),
  ('spyware', 'spy', 'Spyware dhe keylogger', 'programe spiunimi dhe regjistrues të tasteve', 'Spiunojnë në heshtje: çfarë shkruani, cilat faqe hapni, çfarë thoni. Keylogger-i regjistron çdo tast që shtypni, pra edhe fjalëkalimet dhe të dhënat e kartës.',
@@ -231,7 +231,7 @@ DEV = [
   f'<strong>Enkriptimi.</strong> Te {m("Settings › Privacy &amp; security › Device encryption")} (ose BitLocker në Windows Pro) aktivizojeni dhe ruani çelësin e rikuperimit në një vend të sigurt.',
   '<strong>Llogaria e përditshme.</strong> Për punën e zakonshme përdorni një llogari të thjeshtë (Standard), jo llogarinë e administratorit. Kështu programet e këqija nuk ndryshojnë dot sistemin pa pyetur.',
   '<strong>Kopja rezervë.</strong> Ruani dokumentet dhe fotot në OneDrive ose në një disk të jashtëm që e lidhni vetëm kur bëni kopjen.',
-  '<strong>Programet.</strong> Shkarkoni vetëm nga faqet zyrtare ose nga Microsoft Store. Programet pirate janë rruga kryesore e vjedhësve të të dhënave.',
+  '<strong>Programet.</strong> Shkarkoni vetëm nga faqet zyrtare ose nga Microsoft Store. Programet pirate (cracked) janë rruga kryesore e vjedhësve të të dhënave.',
  ]),
  udhezim('router', 'router', 'Router-i i shtëpisë', 'rreth 15 minuta', 'Router-i është dera e gjithë shtëpisë në internet. Nëse ju e ka dhënë operatori, mund t\'u kërkoni atyre t\'ju ndihmojnë me këto hapa.', [
   '<strong>Hyni në panelin e router-it.</strong> Adresa dhe të dhënat e hyrjes zakonisht janë në etiketën poshtë router-it, shpesh <code>192.168.1.1</code> ose <code>192.168.0.1</code>.',
@@ -334,7 +334,7 @@ BIZ = [
  udhezim('incidenti', 'alarm', 'Kur ndodh incidenti', 'plani që e shkruani sot', 'Në momentin e sulmit nuk ka kohë për të menduar. Shkruajeni planin sot, në letër, dhe mbajeni diku ku e gjen kushdo.', [
   '<strong>Shkëputeni pajisjen nga rrjeti</strong>: hiqni kabllon e internetit dhe fikni Wi-Fi-në. Kjo ndalon përhapjen te pajisjet e tjera.',
   '<strong>Telefononi personin përgjegjës</strong>: kush është, cili është numri i tij dhe kush e zëvendëson kur mungon.',
-  '<strong>Mos paguani shpërblesë</strong> dhe mos negocioni vetë me sulmuesit.',
+  '<strong>Mos paguani për t’i liruar skedarët</strong> dhe mos negocioni vetë me sulmuesit.',
   '<strong>Ruani provat:</strong> fotografoni ekranin, mesazhet dhe email-et e dyshimta. Mos fshini asgjë.',
   '<strong>Ndryshoni fjalëkalimet</strong> nga një pajisje e pastër, duke filluar nga email-i dhe banka.',
   '<strong>Njoftoni:</strong> bankën nëse ka para në mes; policinë; dhe autoritetin kombëtar të sigurisë kibernetike (në Shqipëri, AKCESK). Nëse janë prekur të dhëna personale të klientëve, ligji mund t\'ju detyrojë të njoftoni edhe Komisionerin për mbrojtjen e të dhënave personale.',
@@ -372,6 +372,31 @@ faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 
      'Video të shkurtra që shpjegojnë sigurinë me shembuj nga jeta e përditshme. Çdo video e krijuar me ndihmën e AI shënohet qartë.',
      trupi)
 
+# ---------------------------------------------------------------- TRENDET
+# Shtoni trendet e reja në fillim: (id, data, titulli, përshkrimi i shkurtër, burimi, url)
+# Foto: node tools/trend_foto.js <id> "<shifra>" "<titulli i shkurtër>" "<burimi · data>"
+TRENDET = [
+ ('ai-mashtrimet-2027', '9 dhjetor 2026', 'AI po i bën mashtrimet më të lira dhe më personale',
+  'Gen, kompania pas Norton dhe Avast, bllokon tani një sulm të lidhur me chatbot-et AI çdo 30 sekonda. Këshilla e saj: përditësime automatike, çelësa kalimi (passkeys) dhe asnjë numër «ndihme» pa e verifikuar vetë.',
+  'Gen Digital', 'https://newsroom.gendigital.com/2026-12-09-Gen-Reveals-Predictions-for-2027-as-AI-Rewrites-the-Rules-of-Cybercrime'),
+ ('agjentet-ai-2027', '1 dhjetor 2026', 'Sulmuesit do përdorin asistentët AI të vetë bizneseve',
+  'WatchGuard parashikon për 2027 sulme përmes agjentëve AI (AI agents) të vetë kompanive, me udhëzime të fshehura në email-e e dokumente. Për bizneset e vogla: jepini çdo mjeti AI vetëm lejet që i duhen.',
+  'WatchGuard (GlobeNewswire)', 'https://www.financialcontent.com/article/gnwcq-2026-12-1-watchguard-red-cell-researchers-identify-top-cybersecurity-predictions-for-2027'),
+ ('passkeys-perdorim', '30 tetor 2026', 'Çelësat e kalimit (passkeys) po zënë vendin e fjalëkalimeve',
+  'Sipas FIDO Alliance, hyrjet me çelës kalimi kanë sukses 93% të herëve, kundrejt 78% me fjalëkalim, dhe sjellin më pak phishing. Nëse llogaria juaj e ofron, aktivizojeni.',
+  'Biometric Update / FIDO Alliance', 'https://www.biometricupdate.com/202610/passkeys-move-from-availability-to-everyday-use-fido-index-finds'),
+]
+trupi = """<p>Këtu mbledhim çfarë po ndodh në botë te teknologjia dhe siguria: secili trend me lidhjen te burimi origjinal, i besuar, dhe një përmbledhje të shkurtër në shqip.</p>
+<div class="trendet">
+""" + '\n'.join(f"""<article class="trendi-karta" id="{i}">
+    <a href="{u}" target="_blank" rel="noopener"><img src="../assets/img/trendet/{i}.jpg" alt="" width="1200" height="630" loading="lazy"></a>
+    <div><p class="trendi-meta">{d} · {html.escape(b)}</p><h2><a href="{u}" target="_blank" rel="noopener">{t}</a></h2><p>{p}</p><a class="trendi-burimi" href="{u}" target="_blank" rel="noopener">Lexoni burimin ↗</a></div>
+</article>""" for i, d, t, p, b, u in TRENDET) + '\n</div>'
+faqe('trendet', 'Trendet: çfarë po ndodh në botë te siguria kibernetike', 'Trendet më të reja të teknologjisë dhe sigurisë kibernetike, me lidhje te burime të besuara dhe përmbledhje të shkurtër në shqip.',
+     'Trendet', 'TRENDET', 'Çfarë po ndodh <span class="gradient-teksti">në botë</span>',
+     'Trendet më të reja të teknologjisë dhe sigurisë, me lidhjen te burimi dhe një përmbledhje të shkurtër në shqip.',
+     trupi)
+
 # ---------------------------------------------------------------- kartat në kreu dhe sitemap
 idx = (REPO / 'index.html').read_text(encoding='utf-8')
 def live(tag, href, tekst, pershkrim=None):
@@ -387,6 +412,7 @@ live('VIRUSET', 'viruset/', 'Tani në faqe: njihni viruset', 'Llojet e viruseve,
 live('KOD I HAPUR', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
 live('KONFIGURIMI', 'konfigurimi/', 'Tani në faqe: udhëzimet')
 live('YOUTUBE', 'kanali/', 'Tani në faqe: shikoni videot')
+live('TRENDET', 'trendet/', 'Tani në faqe: shikoni trendet', 'Trendet më të reja të teknologjisë dhe sigurisë, me lidhje te burime të besuara dhe një përmbledhje të shkurtër në shqip.')
 if 'kuriozitete/' not in idx:
     karta_kur = '''                    <article class="karta udhezimi shfaq">
                         <p class="udhezimi-tag">KURIOZITETE</p>
@@ -403,7 +429,7 @@ if '<link rel="canonical"' not in idx:
 idx = idx.replace('<meta property="og:image" content="assets/img/og-cyberilly.jpg">', f'<meta property="og:image" content="{BAZA}assets/img/og-cyberilly.jpg">\n    <meta property="og:url" content="{BAZA}">')
 (REPO / 'index.html').write_text(idx, encoding='utf-8')
 
-faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset', 'kanali')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
+faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset', 'kanali', 'trendet')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
     f'  <url><loc>{BAZA}{f}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for f in faqet) + '</urlset>\n'
 (REPO / 'sitemap.xml').write_text(xml, encoding='utf-8')

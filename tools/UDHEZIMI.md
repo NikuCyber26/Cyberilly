@@ -1,6 +1,6 @@
 # Përditësimi automatik i Cyberilly (2 herë në ditë)
 
-Ky udhëzim është për detyrën e planifikuar që shton një lajm dhe një kuriozitet në faqe, në mëngjes dhe në mbrëmje. Faqja del direkt, pa miratim nga pronari, ndaj saktësia është rregulli i parë.
+Ky udhëzim është për detyrën e planifikuar që shton një lajm, një kuriozitet dhe (një herë në ditë) një trend në faqe, në mëngjes dhe në mbrëmje. Faqja del direkt, pa miratim nga pronari, ndaj saktësia është rregulli i parë.
 
 ## Tema
 
@@ -16,14 +16,16 @@ BleepingComputer, The Hacker News, Security Affairs, The Record, Krebs on Securi
 2. **Lajmi:** gjej lajmin më të rëndësishëm të 24–48 orëve të fundit për përdoruesin e thjeshtë. Lexoje te burimi. Shtoje si `dict(...)` në **fillim** të `LAJMET`, me të njëjtat fusha si lajmet e tjera (`slug`, `foto`, `kredi`, `shkurt`, `etiketa`, `shtegu`, `data_iso`, `data_burimit`, `titulli`, `titulli_kartes`, `pershkrimi`, `hyrja`, `burimi`, `trupi`, `veprimi`) plus `publikuar='16 dhjetor 2026'` (data e sotme, me muajin në shqip).
 3. **Foto:** një foto falas nga Unsplash që përshtatet me temën, kurrë foto e burimit të lajmit. Shkarkoje me `curl -L "https://unsplash.com/photos/<ID>/download?force=true"`, preje në 1200×630 JPEG me Pillow, ruaje te `assets/img/lajme/`. Te `kredi` vendos emrin e fotografit, lidhjen e profilit dhe lidhjen e fotos.
 4. **Kurioziteti:** një fakt i vërtetë, interesant dhe i verifikueshëm nga historia ose aktualiteti i sigurisë kibernetike, me burim serioz. Shtoje te `KUR` si `('viti', 'titulli', 'teksti', 'emri i burimit', 'url')`, duke ruajtur rendin sipas vitit.
-5. Ndërto faqet, në këtë radhë: `python3 tools/lajme_gen.py && python3 tools/faqet_gen.py`.
-6. Kontrollo: `git diff --stat`; hap faqen e re me Playwright dhe sigurohu që titulli, foto dhe burimi duken; kërko gabime drejtshkrimi.
-7. Commit në `main` me mesazh në shqip (p.sh. «Lajm: … · Kuriozitet: …») dhe `git push origin main`. Pas 1–2 minutash kontrollo që faqja e re hapet në https://nikucyber26.github.io/Cyberilly/.
+5. **Trendi (vetëm në ekzekutimin e mëngjesit):** një prirje e re e teknologjisë ose sigurisë nga javët e fundit (raporte, parashikime, statistika nga institucione ose kompani serioze), me burim të besuar si më sipër. Shtoje në **fillim** të `TRENDET` te `tools/faqet_gen.py` si `('id', 'data e burimit', 'titulli', 'përshkrim i shkurtër 2 fjali', 'emri i burimit', 'url')`. Krijo foton me `node tools/trend_foto.js <id> "<shifra ose fjala kryesore>" "<titulli i shkurtër>" "<burimi · data>"` dhe shiko që teksti nuk del jashtë fotos. Pa video dhe pa kredite vidIQ.
+6. Ndërto faqet, në këtë radhë: `python3 tools/lajme_gen.py && python3 tools/faqet_gen.py`.
+7. Kontrollo: `git diff --stat`; hap faqen e re me Playwright dhe sigurohu që titulli, foto dhe burimi duken; kërko gabime drejtshkrimi.
+8. Commit në `main` me mesazh në shqip (p.sh. «Lajm: … · Kuriozitet: … · Trend: …») dhe `git push origin main`. Pas 1–2 minutash kontrollo që faqja e re hapet në https://nikucyber26.github.io/Cyberilly/.
 
 ## Si shkruhet
 
 - Zëri i kompanisë («ne», «Cyberilly») dhe lexuesi në «ju». Shqip i ngrohtë, i thjeshtë, për të gjitha moshat, pa fjalë të huaja të panevojshme. Kontrollo drejtshkrimin me kujdes.
 - Fjalës «bashkëngjitje» (në çdo formë) i vendosni gjithmonë pas, në kllapa, «(attachment)», p.sh. «bashkëngjitje (attachment)».
+- Termat teknikë mbajini edhe në anglisht, në kllapa pas fjalës shqip, që lexuesi t'i njohë kur i has: p.sh. «version pirat (cracked)», «çelësat e kalimit (passkeys)», «agjentët AI (AI agents)». Ransomware përkthehet «skedarët peng për pagesë».
 - Struktura: hyrja, «Në pak fjalë» (3 pika), çfarë ndodhi, kë prek, «Çfarë të bëni» (3–5 hapa konkretë), burimi.
 - Pa frikë të tepruar dhe pa pretendime që burimi nuk i bën. Nëse diçka nuk dihet, thuaje.
 - Mos përmend kurrë që teksti është shkruar automatikisht dhe mos vendos të dhëna personale të askujt.
