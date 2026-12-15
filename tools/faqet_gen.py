@@ -373,25 +373,26 @@ faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 
      trupi)
 
 # ---------------------------------------------------------------- TRENDET
-# Shtoni trendet e reja në fillim: (id, data, titulli, përshkrimi i shkurtër, burimi, url)
-# Foto: node tools/trend_foto.js <id> "<shifra>" "<titulli i shkurtër>" "<burimi · data>"
+# Shtoni trendet e reja në fillim: (id, data, titulli, përshkrimi i shkurtër, burimi, url, kredia e fotos)
+# Foto: një foto falas nga Unsplash, e prerë 1200×630 te assets/img/trendet/<id>.jpg, kredia = ('Fotografi', 'lidhja e fotos').
+# Nëse nuk gjendet foto e përshtatshme: node tools/trend_foto.js <id> "<shifra>" "<titulli i shkurtër>" "<burimi · data>" dhe kredia = None.
 TRENDET = [
  ('ai-mashtrimet-2027', '9 dhjetor 2026', 'AI po i bën mashtrimet më të lira dhe më personale',
   'Gen, kompania pas Norton dhe Avast, bllokon tani një sulm të lidhur me chatbot-et AI çdo 30 sekonda. Këshilla e saj: përditësime automatike, çelësa kalimi (passkeys) dhe asnjë numër «ndihme» pa e verifikuar vetë.',
-  'Gen Digital', 'https://newsroom.gendigital.com/2026-12-09-Gen-Reveals-Predictions-for-2027-as-AI-Rewrites-the-Rules-of-Cybercrime'),
+  'Gen Digital', 'https://newsroom.gendigital.com/2026-12-09-Gen-Reveals-Predictions-for-2027-as-AI-Rewrites-the-Rules-of-Cybercrime', ('Call Me Fred', 'https://unsplash.com/photos/HqcORI4jU9w')),
  ('agjentet-ai-2027', '1 dhjetor 2026', 'Sulmuesit do përdorin asistentët AI të vetë bizneseve',
   'WatchGuard parashikon për 2027 sulme përmes agjentëve AI (AI agents) të vetë kompanive, me udhëzime të fshehura në email-e e dokumente. Për bizneset e vogla: jepini çdo mjeti AI vetëm lejet që i duhen.',
-  'WatchGuard (GlobeNewswire)', 'https://www.financialcontent.com/article/gnwcq-2026-12-1-watchguard-red-cell-researchers-identify-top-cybersecurity-predictions-for-2027'),
+  'WatchGuard (GlobeNewswire)', 'https://www.financialcontent.com/article/gnwcq-2026-12-1-watchguard-red-cell-researchers-identify-top-cybersecurity-predictions-for-2027', ('Mohamed Nohassi', 'https://unsplash.com/photos/-0xMiYQmk8g')),
  ('passkeys-perdorim', '30 tetor 2026', 'Çelësat e kalimit (passkeys) po zënë vendin e fjalëkalimeve',
   'Sipas FIDO Alliance, hyrjet me çelës kalimi kanë sukses 93% të herëve, kundrejt 78% me fjalëkalim, dhe sjellin më pak phishing. Nëse llogaria juaj e ofron, aktivizojeni.',
-  'Biometric Update / FIDO Alliance', 'https://www.biometricupdate.com/202610/passkeys-move-from-availability-to-everyday-use-fido-index-finds'),
+  'Biometric Update / FIDO Alliance', 'https://www.biometricupdate.com/202610/passkeys-move-from-availability-to-everyday-use-fido-index-finds', ('Onur Binay', 'https://unsplash.com/photos/Uw_8vSroCSc')),
 ]
 trupi = """<p>Këtu mbledhim çfarë po ndodh në botë te teknologjia dhe siguria: secili trend me lidhjen te burimi origjinal, i besuar, dhe një përmbledhje të shkurtër në shqip.</p>
 <div class="trendet">
 """ + '\n'.join(f"""<article class="trendi-karta" id="{i}">
-    <a href="{u}" target="_blank" rel="noopener"><img src="../assets/img/trendet/{i}.jpg" alt="" width="1200" height="630" loading="lazy"></a>
-    <div><p class="trendi-meta">{d} · {html.escape(b)}</p><h2><a href="{u}" target="_blank" rel="noopener">{t}</a></h2><p>{p}</p><a class="trendi-burimi" href="{u}" target="_blank" rel="noopener">Lexoni burimin ↗</a></div>
-</article>""" for i, d, t, p, b, u in TRENDET) + '\n</div>'
+    <a class="trendi-foto" href="{u}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="../assets/img/trendet/{i}.jpg" alt="" width="1200" height="630" loading="lazy"></a>
+    <div><p class="trendi-meta">{d} · {html.escape(b)}</p><h2><a href="{u}" target="_blank" rel="noopener">{t}</a></h2><p>{p}</p><a class="trendi-burimi" href="{u}" target="_blank" rel="noopener">Lexoni burimin ↗</a>{(f'<small class="trendi-kredi">Foto: <a href="{k[1]}" target="_blank" rel="noopener">{html.escape(k[0])}</a> / Unsplash</small>') if k else ''}</div>
+</article>""" for i, d, t, p, b, u, k in TRENDET) + '\n</div>'
 faqe('trendet', 'Trendet: çfarë po ndodh në botë te siguria kibernetike', 'Trendet më të reja të teknologjisë dhe sigurisë kibernetike, me lidhje te burime të besuara dhe përmbledhje të shkurtër në shqip.',
      'Trendet', 'TRENDET', 'Çfarë po ndodh <span class="gradient-teksti">në botë</span>',
      'Trendet më të reja të teknologjisë dhe sigurisë, me lidhjen te burimi dhe një përmbledhje të shkurtër në shqip.',

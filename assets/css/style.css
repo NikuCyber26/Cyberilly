@@ -60,6 +60,7 @@ body {
 }
 
 img, svg { display: block; max-width: 100%; }
+img { height: auto; }
 a { color: var(--theksi); }
 h1, h2, h3 { font-family: var(--shkronja-titujsh); line-height: 1.12; margin: 0 0 .5em; letter-spacing: -.01em; }
 p { margin: 0 0 1em; }
