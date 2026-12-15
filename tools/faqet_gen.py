@@ -71,7 +71,7 @@ trupi = '\n'.join(f'''<section class="kuriozitet">
     </div>
 </section>''' for e in KUR)
 faqe('kuriozitete', 'Kuriozitete nga bota e sigurisë kibernetike', 'Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456: histori të vërteta nga bota e sigurisë kibernetike, me burimet.',
-     'Kuriozitete', 'KURIOZITETE', 'Kuriozitete nga bota e <span class="gradient-teksti">sigurisë</span>',
+     'Kuriozitete', 'KURIOZITETE', 'Kuriozitete nga Bota e <span class="gradient-teksti">Sigurisë</span>',
      'Histori të vërteta, disa qesharake e disa të frikshme, nga 75 vitet e para të kompjuterëve dhe të internetit. Pas secilës ka një mësim që vlen edhe sot. Për çdo fakt tregojmë burimin.',
      trupi, foto='faqet/kuriozitete.jpg', kredi=('Niklas König', 'https://unsplash.com/photos/vintage-computer-with-a-crt-monitor-and-floppy-drives-1cTFuvI14J4'),
      fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:3rem">Burimet janë në anglisht; përkthimi dhe përshtatja janë të Cyberilly.</p>')
@@ -120,7 +120,7 @@ VIR = [
  ('stalkerware', 'stalker', 'Stalkerware', 'aplikacion përndjekjeje', 'Aplikacion përgjimi që zakonisht ia instalon fshehurazi dikush që e ka pasur telefonin në dorë, shpesh një partner ose ish-partner. I tregon atij vendndodhjen, mesazhet, fotot dhe thirrjet tuaja.',
   'Dikush ka pasur qasje fizike në telefonin tuaj, ose e di kodin e tij.',
   'Personi di gjëra që nuk ia keni thënë; cilësimet e telefonit kanë ndryshuar; bateria mbaron shpejt; ka një aplikacion me emër të çuditshëm ose pa ikonë.',
-  'Kujdes: nëse e fshini menjëherë, personi mund ta kuptojë. Nëse ndiheni në rrezik, flisni fillimisht me dikë që e besoni ose me policinë, nga një telefon tjetër. Në iPhone, Safety Check ju ndihmon të shihni kush ka qasje.'),
+  '<strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> nëse e fshini menjëherë, personi mund ta kuptojë. Nëse ndiheni në rrezik, flisni fillimisht me dikë që e besoni ose me policinë, nga një telefon tjetër. Në iPhone, Safety Check ju ndihmon të shihni kush ka qasje.'),
  ('adware', 'adware', 'Adware', 'program reklamash i padëshiruar', 'Mbush pajisjen me reklama: dritare që hapen vetë, faqja kryesore e shfletuesit që ndryshon, kërkimet që ju çojnë diku tjetër. Shpesh nuk është i rrezikshëm vetë, por ju çon te faqe mashtruese.',
   'Programe falas që instalojnë «edhe diçka tjetër», shtojca shfletuesi, aplikacione me reklama.',
   'Reklama edhe kur aplikacioni është i mbyllur; njoftime nga faqe që nuk i keni hapur kurrë.',
@@ -166,7 +166,7 @@ trupi += f'''
     <p><strong>Pas pastrimit:</strong> ndryshoni fjalëkalimet e rëndësishme nga një pajisje tjetër e pastër, duke filluar nga email-i dhe banka. Nëse asgjë nuk ndihmon, rikthimi në gjendjen e fabrikës është zgjidhja më e sigurt, por ruani më parë fotot dhe dokumentet.</p>
 </section>'''
 faqe('viruset', 'Njihni viruset: llojet, si përhapen dhe si i hiqni', 'Virusi, krimbi, kali i Trojës, ransomware, spyware, stalkerware dhe të tjerë: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni. Shpjeguar thjesht në shqip.',
-     'Viruset', 'VIRUSET', 'Njihni <span class="gradient-teksti">viruset</span>',
+     'Viruset', 'VIRUSET', 'Njihni <span class="gradient-teksti">Viruset</span>',
      'Çfarë është në të vërtetë një virus, si ndryshon nga një krimb apo nga një kalë i Trojës, dhe çfarë të bëni kur dyshoni se pajisja juaj është infektuar.',
      trupi, permbajtja=[(a, t) for a, k, t, *_ in VIR] + [('pastrimi', 'Si e skanoni pajisjen')],
      fundi='<section class="kutia-veprimit"><h2>Pesë rregulla që ndalojnë shumicën e tyre</h2><ol><li>Përditësoni sistemin dhe aplikacionet sapo ju del njoftimi.</li><li>Shkarkoni programe vetëm nga faqet zyrtare ose nga dyqanet zyrtare të aplikacioneve.</li><li>Mos hapni bashkëngjitje (attachment) dhe lidhje që nuk i prisnit, edhe kur vijnë nga dikush që e njihni.</li><li>Mbani kopje rezervë të fotove dhe dokumenteve jashtë pajisjes.</li><li>Ndryshoni fjalëkalimin e fabrikës te router-i dhe te çdo pajisje «smart».</li></ol></section>')
@@ -174,12 +174,12 @@ faqe('viruset', 'Njihni viruset: llojet, si përhapen dhe si i hiqni', 'Virusi, 
 # ---------------------------------------------------------------- KOD I HAPUR
 MJ = [
  ('bitwarden', 'Bitwarden', 'menaxher fjalëkalimesh', 'Ruan të gjitha fjalëkalimet tuaja të enkriptuara dhe i sinkronizon në telefon, kompjuter dhe shfletues. Krijon fjalëkalime të forta për çdo llogari, që ju të mbani mend vetëm një.', 'Bitwarden, Inc. (SHBA)', 'Android, iPhone, Windows, macOS, Linux, shfletues', 'https://bitwarden.com/download/', 'bitwarden.com', 'Versioni falas mjafton për shumicën e njerëzve.'),
- ('keepassxc', 'KeePassXC', 'menaxher fjalëkalimesh pa cloud', 'Për ata që nuk duan t\'i mbajnë fjalëkalimet në internet: i ruan në një skedar të enkriptuar në kompjuterin tuaj. Ju vendosni ku e mbani dhe si e kopjoni.', 'KeePassXC Team, komunitet vullnetarësh', 'Windows, macOS, Linux', 'https://keepassxc.org/download/', 'keepassxc.org', 'Ruani një kopje rezervë të skedarit: nëse e humbni, humbni fjalëkalimet.'),
+ ('keepassxc', 'KeePassXC', 'menaxher fjalëkalimesh pa cloud', 'Për ata që nuk duan t\'i mbajnë fjalëkalimet në internet: i ruan në një skedar të enkriptuar në kompjuterin tuaj. Ju vendosni ku e mbani dhe si e kopjoni.', 'KeePassXC Team, komunitet vullnetarësh', 'Windows, macOS, Linux', 'https://keepassxc.org/download/', 'keepassxc.org', '!Ruani një kopje rezervë të skedarit: nëse e humbni, humbni fjalëkalimet.'),
  ('signal', 'Signal', 'mesazhe dhe thirrje', 'Mesazhe, thirrje dhe video-thirrje me enkriptim nga skaji në skaj për gjithçka, edhe për të dhënat që shumica e aplikacioneve i mbledhin. Mbledh shumë pak informacion për përdoruesit.', 'Signal Technology Foundation, organizatë jofitimprurëse', 'Android, iPhone, Windows, macOS, Linux', 'https://signal.org/download/', 'signal.org', 'Mund ta mbroni me PIN dhe me «Registration Lock», ngjashëm me verifikimin me dy hapa të WhatsApp.'),
  ('firefox', 'Firefox', 'shfletues', 'Shfletues interneti që bllokon vetë shumë gjurmues reklamash dhe ju paralajmëron për faqe të rrezikshme.', 'Mozilla', 'Android, iPhone, Windows, macOS, Linux', 'https://www.firefox.com/', 'firefox.com', 'Shtoni edhe uBlock Origin, më poshtë.'),
  ('ublock', 'uBlock Origin', 'bllokues reklamash', 'Shtojcë shfletuesi që bllokon reklamat, gjurmuesit dhe shumë faqe mashtruese e të rrezikshme. Shumë reklama të rreme në kërkim janë mënyra se si hyjnë viruset; kjo shtojcë i ndal.', 'Raymond Hill (gorhill) dhe kontribuues vullnetarë', 'Firefox, Edge, Opera', 'https://addons.mozilla.org/addon/ublock-origin/', 'addons.mozilla.org (Firefox)', 'Në Chrome nuk ofrohet më që nga gushti 2026. Për Edge, shkarkojeni nga dyqani zyrtar i shtojcave të Microsoft.'),
  ('veracrypt', 'VeraCrypt', 'enkriptim diskesh dhe USB', 'Enkripton një USB, një disk të jashtëm ose një «kasafortë» skedarësh, që askush pa fjalëkalimin të mos i lexojë, edhe nëse i humbni.', 'IDRIX (Francë)', 'Windows, macOS, Linux', 'https://veracrypt.io/', 'veracrypt.io', 'Për diskun e brendshëm, Windows dhe macOS kanë edhe enkriptimin e tyre (BitLocker/Device encryption dhe FileVault).'),
- ('aegis', 'Aegis Authenticator', 'kode verifikimi (2FA) për Android', 'Aplikacion për kodet 6-shifrore të verifikimit me dy hapa, në vend të SMS-ve. Kodet ruhen të enkriptuara dhe mund të bëni kopje rezervë.', 'Beem Development', 'Android', 'https://getaegis.app/', 'getaegis.app (lidhje për Google Play dhe F-Droid)', 'Bëni një kopje rezervë të eksportuar: nëse humbni telefonin pa të, humbni kodet.'),
+ ('aegis', 'Aegis Authenticator', 'kode verifikimi (2FA) për Android', 'Aplikacion për kodet 6-shifrore të verifikimit me dy hapa, në vend të SMS-ve. Kodet ruhen të enkriptuara dhe mund të bëni kopje rezervë.', 'Beem Development', 'Android', 'https://getaegis.app/', 'getaegis.app (lidhje për Google Play dhe F-Droid)', '!Bëni një kopje rezervë të eksportuar: nëse humbni telefonin pa të, humbni kodet.'),
  ('ente-auth', 'Ente Auth', 'kode verifikimi (2FA) për iPhone dhe Android', 'Si Aegis, por punon edhe në iPhone dhe në kompjuter, me kopje rezervë të enkriptuar nga skaji në skaj në cloud.', 'Ente', 'iPhone, Android, Windows, macOS, Linux, web', 'https://ente.com/auth/', 'ente.com/auth', 'E dobishme nëse ndërroni shpesh telefon.'),
  ('tor', 'Tor Browser', 'shfletim anonim', 'Shfletues që e kalon lidhjen tuaj nëpër disa server-a në botë, që faqja të mos e dijë kush jeni dhe ku ndodheni. Përdoret nga gazetarë, aktivistë dhe kushdo që do privatësi të plotë.', 'The Tor Project, organizatë jofitimprurëse (SHBA)', 'Android, Windows, macOS, Linux', 'https://www.torproject.org/download/', 'torproject.org', 'Është më i ngadaltë se shfletuesit e zakonshëm; nuk ju duhet për përdorim të përditshëm.'),
  ('thunderbird', 'Thunderbird', 'email', 'Program email-i për kompjuter dhe telefon, që mbledh disa llogari email-i në një vend dhe bllokon imazhet gjurmuese në email-e.', 'Thunderbird, pjesë e familjes Mozilla', 'Windows, macOS, Linux, Android, iPhone', 'https://www.thunderbird.net/', 'thunderbird.net', ''),
@@ -187,7 +187,7 @@ MJ = [
 trupi = '''<h2>Çfarë do të thotë «kod i hapur»</h2>
 <p>Çdo aplikacion është i ndërtuar me kod. Te programet me <strong>kod të hapur</strong> (open source), ky kod është publik: çdo specialist në botë mund ta lexojë dhe të kontrollojë që programi bën vetëm atë që thotë. Shumë prej tyre janë falas dhe mbahen nga organizata jofitimprurëse ose nga komunitete vullnetarësh.</p>
 <p>Kod i hapur nuk do të thotë automatikisht «pa gabime». Do të thotë që gabimet dhe sjelljet e dyshimta gjenden më lehtë, sepse shumë sy e shohin. Mjetet më poshtë janë të njohura, përdoren nga miliona njerëz dhe zhvillohen prej vitesh.</p>
-<p><strong>Kujdes nga faqet false.</strong> Mashtruesit blejnë reklama në kërkim me emrat e këtyre programeve dhe ju çojnë te kopje me virus. Shkruani vetë adresën zyrtare që japim këtu, ose shkarkoni nga dyqani zyrtar i telefonit.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> ka faqe false. Mashtruesit blejnë reklama në kërkim me emrat e këtyre programeve dhe ju çojnë te kopje me virus. Shkruani vetë adresën zyrtare që japim këtu, ose shkarkoni nga dyqani zyrtar i telefonit.</p>
 '''
 trupi += '''<section class="karta-mjeti mjeti-fillo" id="fillo">
     <h3>Nuk dini nga t'ia nisni? Filloni me këto tre</h3>
@@ -197,9 +197,10 @@ trupi += '''<section class="karta-mjeti mjeti-fillo" id="fillo">
         <li><a href="#ublock"><strong>uBlock Origin</strong></a> në shfletues: bllokon reklamat dhe shumë faqe të rrezikshme. Shkarkojeni vetëm nga dyqani zyrtar i shtojcave; punon më mirë në Firefox.</li>
         <li><a href="#aegis"><strong>Aegis</strong></a> në Android ose <a href="#ente-auth"><strong>Ente Auth</strong></a> në iPhone, për kodet e verifikimit me dy hapa, në vend të SMS-ve që mund të vidhen.</li>
     </ol>
-    <p><strong>Një këshillë, seriozisht:</strong> kur aktivizoni verifikimin me dy hapa, ruani kodet rezervë që ju jep secila llogari, dhe mos e harroni fjalëkalimin kryesor të Bitwarden. Pa to, mund të mbeteni jashtë llogarive tuaja.</p>
+    <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> kur aktivizoni verifikimin me dy hapa, ruani kodet rezervë që ju jep secila llogari, dhe mos e harroni fjalëkalimin kryesor të Bitwarden. Pa to, mund të mbeteni jashtë llogarive tuaja.</p>
 </section>
 '''
+# Te «Këshillë», një tekst që fillon me «!» shfaqet si paralajmërim «⚠️ BËNI KUJDES:».
 # Fotot e mjeteve: id → (skedari te assets/img/mjetet/, kredia ose None për ilustrim)
 MJ_FOTO = {
  'bitwarden': ('bitwarden.jpg', ('pamje ekrani: VulcanSphere, GPLv3', 'https://commons.wikimedia.org/wiki/File:Bitwarden_Desktop_2025.7.0_screenshot.webp', 'Wikimedia Commons')),
@@ -217,11 +218,11 @@ trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
     <h3>{n}</h3>
     <p class="mjeti-lloji">{lloji}</p>
     {foto_fig('mjetet', *MJ_FOTO.get(a, (None, None)))}<p>{p}</p>
-    <p class="mjeti-te-dhena"><strong>Kush e krijon:</strong> {kush}<br><strong>Ku punon:</strong> {ku}{('<br><strong>Këshillë:</strong> ' + k) if k else ''}</p>
+    <p class="mjeti-te-dhena"><strong>Kush e krijon:</strong> {kush}<br><strong>Ku punon:</strong> {ku}{(('<br><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> ' + k[1:]) if k.startswith('!') else ('<br><strong>Këshillë:</strong> ' + k)) if k else ''}</p>
     <a class="butoni-shkarkimit" href="{u}" target="_blank" rel="noopener">Shkarkojeni nga {ut} ↗</a>
 </section>''' for a, n, lloji, p, kush, ku, u, ut, k in MJ)
-faqe('kod-i-hapur', 'Mjete falas dhe të besueshme me kod të hapur', 'Menaxherë fjalëkalimesh, aplikacione mesazhesh, bllokues reklamash dhe mjete enkriptimi me kod të hapur: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
-     'Mjete falas', 'MJETE FALAS', 'Mjete falas dhe të <span class="gradient-teksti">besueshme</span>',
+faqe('kod-i-hapur', 'Mjete Sigurie Falas dhe të Besueshme, me kod të hapur', 'Menaxherë fjalëkalimesh, aplikacione mesazhesh, bllokues reklamash dhe mjete enkriptimi me kod të hapur: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
+     'Mjete Sigurie Falas', 'MJETE FALAS', 'Mjete Sigurie Falas dhe të <span class="gradient-teksti">Besueshme</span>',
      'Dhjetë aplikacione me kod të hapur që ju mbrojnë çdo ditë: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
      trupi, permbajtja=[(a, n) for a, n, *_ in MJ],
      fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Lidhjet çojnë te faqet zyrtare të secilit projekt dhe u kontrolluan më 15 dhjetor 2026. Cyberilly nuk merr para nga asnjë prej tyre.</p>')
@@ -315,7 +316,7 @@ DEV = [
 ]
 trupi = '<p>Shumica e sulmeve nuk kalojnë falë hakerëve gjenialë. Kalojnë sepse një cilësim i thjeshtë ka mbetur ashtu siç doli nga fabrika. Zgjidhni pajisjen tuaj dhe ndiqni hapat me radhë. Nuk ju duhet asnjë program shtesë.</p>\n' + '\n'.join(DEV)
 faqe('konfigurimi', 'Pajisjet, të rregulluara siç duhet: udhëzime hap pas hapi', 'Udhëzime hap pas hapi për sigurinë e telefonit Android, iPhone-it, kompjuterit me Windows, router-it, WhatsApp-it, llogarisë Google, Facebook-ut dhe për fëmijët online.',
-     'Konfigurimi', 'KONFIGURIMI', 'Pajisjet, të rregulluara <span class="gradient-teksti">siç duhet</span>',
+     'Konfigurimi', 'KONFIGURIMI', 'Pajisjet, të Rregulluara <span class="gradient-teksti">Siç Duhet</span>',
      'Udhëzime hap pas hapi për telefonin, kompjuterin, router-in dhe aplikacionet që përdorni çdo ditë. Rreth një orë për të gjitha, dhe i keni bërë për vite.',
      trupi, permbajtja=[('android', 'Android'), ('iphone', 'iPhone'), ('windows', 'Windows'), ('router', 'Router-i'), ('whatsapp', 'WhatsApp'), ('google', 'Google'), ('facebook', 'Facebook dhe Instagram'), ('femijet', 'Fëmijët online')],
      fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Menytë ndryshojnë nga një version në tjetrin. Nëse nuk e gjeni një cilësim, kërkojeni me emër te kërkimi i Cilësimeve, ose <a href="../#ndihme">na shkruani</a>.</p>')
@@ -387,7 +388,7 @@ BIZ = [
 ]
 trupi = '<p>Bizneset e vogla mendojnë shpesh se janë «shumë të vogla» për sulmuesit. Në të vërtetë janë objektivi i preferuar: kanë para, të dhëna klientësh dhe më pak mbrojtje se kompanitë e mëdha. Këto shtatë fusha mbulojnë pjesën më të madhe të rrezikut, pa ju kërkuar një departament IT.</p>\n' + '\n'.join(BIZ)
 faqe('bizneset', 'Siguria për bizneset e vogla: udhëzime hap pas hapi', 'Kopjet rezervë, qasja, faturat e rreme, pajisjet, faqja web, plani për incidentin dhe ekipi: udhëzime të thjeshta sigurie për bizneset e vogla.',
-     'Bizneset', 'BIZNESET', 'Siguria për <span class="gradient-teksti">bizneset e vogla</span>',
+     'Bizneset', 'BIZNESET', 'Siguria për <span class="gradient-teksti">Bizneset e Vogla</span>',
      'Shtatë fusha që mbrojnë një biznes të vogël nga shumica e sulmeve, të shpjeguara thjesht dhe hap pas hapi.',
      trupi, permbajtja=[('kopjet', 'Kopjet rezervë'), ('qasja', 'Qasja'), ('faturat', 'Faturat e rreme'), ('pajisjet', 'Pajisjet'), ('faqja-web', 'Faqja web'), ('incidenti', 'Incidenti'), ('ekipi', 'Ekipi')])
 
@@ -432,7 +433,7 @@ trupi = """<p>Këtu mbledhim çfarë po ndodh në botë te teknologjia dhe sigur
     <div><p class="trendi-meta">{d} · {html.escape(b)}</p><h2><a href="{u}" target="_blank" rel="noopener">{t}</a></h2><p>{p}</p><a class="trendi-burimi" href="{u}" target="_blank" rel="noopener">Lexoni burimin ↗</a>{(f'<small class="trendi-kredi">Foto: <a href="{k[1]}" target="_blank" rel="noopener">{html.escape(k[0])}</a> / Unsplash</small>') if k else ''}</div>
 </article>""" for i, d, t, p, b, u, k in TRENDET) + '\n</div>'
 faqe('trendet', 'Trendet: çfarë po ndodh në botë te siguria kibernetike', 'Trendet më të reja të teknologjisë dhe sigurisë kibernetike, me lidhje te burime të besuara dhe përmbledhje të shkurtër në shqip.',
-     'Trendet', 'TRENDET', 'Çfarë po ndodh <span class="gradient-teksti">në botë</span>',
+     'Trendet', 'TRENDET', 'Çfarë Po Ndodh <span class="gradient-teksti">në Botë</span>',
      'Trendet më të reja të teknologjisë dhe sigurisë, me lidhjen te burimi dhe një përmbledhje të shkurtër në shqip.',
      trupi)
 
@@ -456,7 +457,7 @@ live('TRENDET', 'trendet/', 'Tani në faqe: shikoni trendet', 'Trendet më të r
 if 'kuriozitete/' not in idx:
     karta_kur = '''                    <article class="karta udhezimi shfaq">
                         <p class="udhezimi-tag">KURIOZITETE</p>
-                        <h3>Histori të vërteta nga siguria</h3>
+                        <h3>Histori të Vërteta nga Siguria</h3>
                         <p>Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456. Me mësimin që vlen edhe sot.</p>
                         <a class="lexo-me-shume" href="kuriozitete/">Tani në faqe: lexoni kuriozitetet <span aria-hidden="true">→</span></a>
                     </article>

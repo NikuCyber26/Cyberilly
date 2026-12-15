@@ -256,7 +256,7 @@ lista = head('Lajmet e sigurisë kibernetike, në shqip', 'Lajmet më të rënd�
             <div class="enve">
                 <header class="seksion-koka shfaq">
                     <p class="kod-etikete">// lajme</p>
-                    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Lajmet e <span class="gradient-teksti">sigurisë</span>, në shqip</h1>
+                    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Lajmet e <span class="gradient-teksti">Sigurisë</span>, në Shqip</h1>
                     <p class="seksion-hyrja">Lajmet më të rëndësishme nga bota e sigurisë kibernetike, të shpjeguara shkurt: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju. Për çdo lajm tregojmë burimin.</p>
                 </header>
                 <div class="lista-lajmeve">

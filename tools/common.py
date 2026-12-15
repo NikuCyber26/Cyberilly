@@ -5,7 +5,7 @@ BAZA = 'https://nikucyber26.github.io/Cyberilly/'
 SVG = (pathlib.Path(__file__).resolve().parent / 'svg-defs.html').read_text(encoding='utf-8')
 
 RUBRIKAT_MENU = [('kuriozitete', 'Kuriozitete'), ('trendet', 'Trendet'), ('kanali', 'YouTube'), ('viruset', 'Viruset'),
-                 ('kod-i-hapur', 'Mjete falas dhe të besueshme'), ('konfigurimi', 'Konfigurimi'), ('bizneset', 'Bizneset')]
+                 ('kod-i-hapur', 'Mjete Sigurie Falas dhe të Besueshme'), ('konfigurimi', 'Konfigurimi'), ('bizneset', 'Bizneset')]
 
 def grupi_rubrikave(rel, aktiv=None):
     nen = '\n'.join(f'                    <a href="{rel}{d}/"{' class="aktiv"' if d == aktiv else ''}>{t}</a>' for d, t in RUBRIKAT_MENU)
@@ -35,7 +35,7 @@ def koka_faqes(rel, aktiv_lajme=True, aktiv=None):
                 <a href="{rel}#udhezimet">Udhëzimet</a>
                 <a href="{rel}lajme/"{' class="aktiv"' if aktiv_lajme else ''}>Lajme</a>
                 {grupi_rubrikave(rel, aktiv)}
-                <a href="{rel}#ndihme" class="menuja-cta">Kërkoni ndihmë</a>
+                <a href="{rel}#ndihme" class="menuja-cta">Kërkoni Ndihmë</a>
             </nav>
             <button class="butoni-menuse" id="butoni-menuse" aria-expanded="false" aria-controls="menuja" aria-label="Hap menunë">
                 <span></span><span></span><span></span>
@@ -53,7 +53,7 @@ def fundi_faqes(rel):
                 <span class="marka-emri">CYBERILLY</span>
             </a>
             <p class="fundi-moto">Shtëpia juaj e sigurisë kibernetike</p>
-            <nav class="fundi-rubrikat" aria-label="Rubrikat"><a href="{rel}lajme/">Lajme</a> · <a href="{rel}kuriozitete/">Kuriozitete</a> · <a href="{rel}kanali/">YouTube</a> · <a href="{rel}trendet/">Trendet</a> · <a href="{rel}viruset/">Viruset</a> · <a href="{rel}kod-i-hapur/">Mjete falas</a> · <a href="{rel}konfigurimi/">Konfigurimi</a> · <a href="{rel}bizneset/">Bizneset</a></nav>
+            <nav class="fundi-rubrikat" aria-label="Rubrikat"><a href="{rel}lajme/">Lajme</a> · <a href="{rel}kuriozitete/">Kuriozitete</a> · <a href="{rel}kanali/">YouTube</a> · <a href="{rel}trendet/">Trendet</a> · <a href="{rel}viruset/">Viruset</a> · <a href="{rel}kod-i-hapur/">Mjete Sigurie Falas</a> · <a href="{rel}konfigurimi/">Konfigurimi</a> · <a href="{rel}bizneset/">Bizneset</a></nav>
             <p class="fundi-rrjetet"><a href="https://www.instagram.com/cyberilly.al/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@Cyberilly" target="_blank" rel="noopener">YouTube</a></p>
             <p class="fundi-autori">Themeluar nga <a href="https://nikucyber26.github.io/Projekti/" target="_blank" rel="noopener">Kreshnik Kamolli</a> · © <span id="viti">2026</span> Cyberilly</p>
             <p class="kod-etikete fundi-kodi">// pa gjurmues · pa cookies · kod i hapur në GitHub</p>

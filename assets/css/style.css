@@ -801,3 +801,4 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
 .fundi-rubrikat { font-family: var(--shkronja); font-size: .9rem; line-height: 1.9; text-align: center; }
 .fundi-rubrikat a { color: var(--teksti-zbehte); text-decoration: none; }
 .fundi-rubrikat a:hover { color: var(--theksi); }
+body strong.bk-kujdes, body .bk-kujdes { color: var(--paralajmerim); font-family: var(--shkronja-titujsh); font-weight: 700; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
