@@ -323,6 +323,9 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
 .terminali-trupi .t-ok { color: var(--theksi); }
 .terminali-trupi .t-kujdes { color: var(--paralajmerim); }
 .terminali-trupi .t-info { color: #7cc4ff; }
+.terminali-trupi { position: relative; }
+.terminali-hija { visibility: hidden; }
+.terminali-gjalle { position: absolute; inset: 1.1rem 1.3rem; }
 .kursori { display: inline-block; width: .6em; height: 1.1em; vertical-align: -.2em; background: var(--theksi); animation: pulsim-kursori 1s steps(1) infinite; }
 @keyframes pulsim-kursori { 50% { opacity: 0; } }
 

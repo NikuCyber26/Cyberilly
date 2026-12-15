@@ -225,15 +225,25 @@
             return;
         }
 
+        // Hija: i gjithë teksti, i padukshëm, mban gjithmonë lartësinë përfundimtare
+        // që faqja poshtë terminalit të mos lëvizë ndërsa shkruhen rreshtat.
+        const hija = document.createElement("span");
+        hija.className = "terminali-hija";
+        hija.textContent = rreshtat.map((r) => r.t).join("\n") + "\n\u00a0";
+        const gjalle = document.createElement("span");
+        gjalle.className = "terminali-gjalle";
+        el.textContent = "";
+        el.append(hija, gjalle);
+
         const prit = (ms) => new Promise((r) => setTimeout(r, ms));
         async function luaj() {
             while (true) {
-                el.textContent = "";
-                el.appendChild(kursori);
+                gjalle.textContent = "";
+                gjalle.appendChild(kursori);
                 for (const r of rreshtat) {
                     const s = document.createElement("span");
                     s.className = r.k;
-                    el.insertBefore(s, kursori);
+                    gjalle.insertBefore(s, kursori);
                     if (r.shpejt) {
                         for (const shkronja of r.t) { s.textContent += shkronja; await prit(r.shpejt); }
                     } else {
