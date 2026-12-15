@@ -863,9 +863,7 @@
                 "Perfekt! Jeni mbrojtës i vërtetë. Tani ndihmoni prindërit dhe miqtë ta bëjnë këtë kuiz."
             ];
             const r = piket / PYETJET.length;
-            const mbeten = TE_GJITHA.length - pare.length;
-            $("#rezultati-mesazhi").textContent = mesazhet[r === 1 ? 3 : r >= .66 ? 2 : r >= .4 ? 1 : 0] +
-                (mbeten > 0 ? ` Ju presin edhe ${mbeten} mesazhe që nuk i keni parë.` : " I keni parë të gjitha mesazhet; raundi tjetër i përzien sërish.");
+            $("#rezultati-mesazhi").textContent = mesazhet[r === 1 ? 3 : r >= .66 ? 2 : r >= .4 ? 1 : 0];
             $("#kuizi-perseri").focus({ preventScroll: true });
         });
 
