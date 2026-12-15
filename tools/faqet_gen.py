@@ -52,13 +52,16 @@ KUR = [
 ]
 # Foto: assets/img/kuriozitete/kur-<viti>.jpg (ilustrim nga tools/kur_foto.js), ose shtoni si fushë të 6-të
 # emrin e skedarit dhe si të 7-të kredinë ('Fotografi', 'lidhja e fotos'[, 'Wikimedia Commons']) për një foto nga interneti.
-def kur_foto(e):
-    v = e[0]; f = e[5] if len(e) > 5 else f'kur-{v}.jpg'; k = e[6] if len(e) > 6 else None
-    if not (REPO / 'assets/img/kuriozitete' / f).exists():
+def foto_fig(dosja, f, k):
+    # Foto 1200×630 me kredinë poshtë: k = ('Autori', 'lidhja'[, 'Burimi, p.sh. Wikimedia Commons']) ose None për ilustrimet tona
+    if not f or not (REPO / 'assets/img' / dosja / f).exists():
         return ''
     kr = f'Foto: <a href="{k[1]}" target="_blank" rel="noopener">{html.escape(k[0])}</a> / {k[2] if len(k) > 2 else "Unsplash"}' if k else 'Ilustrim: Cyberilly'
-    return f'''<figure class="kuriozitet-foto"><span><img src="../assets/img/kuriozitete/{f}" alt="" width="1200" height="630" loading="lazy"></span><figcaption>{kr}</figcaption></figure>
+    return f'''<figure class="kuriozitet-foto"><span><img src="../assets/img/{dosja}/{f}" alt="" width="1200" height="630" loading="lazy"></span><figcaption>{kr}</figcaption></figure>
         '''
+
+def kur_foto(e):
+    return foto_fig('kuriozitete', e[5] if len(e) > 5 else f'kur-{e[0]}.jpg', e[6] if len(e) > 6 else None)
 trupi = '\n'.join(f'''<section class="kuriozitet">
     <p class="kuriozitet-viti">{e[0]}</p>
     <div>
@@ -132,9 +135,11 @@ VIR = [
   'Në Windows, përdorni skanimin «offline» të Microsoft Defender. Nëse problemi mbetet, zgjidhja më e sigurt është rikthimi i sistemit në gjendjen e fabrikës, pasi të keni ruajtur skedarët.'),
 ]
 trupi = '<p>Në gjuhën e përditshme, çdo program i keq quhet «virus». Specialistët i thonë <strong>malware</strong> (program keqdashës), dhe viruset janë vetëm një nga llojet e tij. Ja dhjetë më të zakonshmit: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni.</p>\n'
+# Fotot e viruseve: id → (skedari te assets/img/viruset/, kredia ose None për ilustrim)
+VIR_FOTO = {}
 trupi += '\n'.join(f'''<section class="njohuri" id="{a}">
     <div class="njohuri-koka">{ikona(k)}<div><h2>{t}</h2><small>{sub}</small></div></div>
-    <p>{p}</p>
+    {foto_fig('viruset', *VIR_FOTO.get(a, (None, None)))}<p>{p}</p>
     <dl class="fakte">
         <dt>Si përhapet</dt><dd>{per}</dd>
         <dt>Si e dalloni</dt><dd>{dal}</dd>
@@ -184,10 +189,12 @@ trupi += '''<section class="karta-mjeti mjeti-fillo" id="fillo">
     <p><strong>Një këshillë, seriozisht:</strong> kur aktivizoni verifikimin me dy hapa, ruani kodet rezervë që ju jep secila llogari, dhe mos e harroni fjalëkalimin kryesor të Bitwarden. Pa to, mund të mbeteni jashtë llogarive tuaja.</p>
 </section>
 '''
+# Fotot e mjeteve: id → (skedari te assets/img/mjetet/, kredia ose None për ilustrim)
+MJ_FOTO = {}
 trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
     <h3>{n}</h3>
     <p class="mjeti-lloji">{lloji}</p>
-    <p>{p}</p>
+    {foto_fig('mjetet', *MJ_FOTO.get(a, (None, None)))}<p>{p}</p>
     <p class="mjeti-te-dhena"><strong>Kush e krijon:</strong> {kush}<br><strong>Ku punon:</strong> {ku}{('<br><strong>Këshillë:</strong> ' + k) if k else ''}</p>
     <a class="butoni-shkarkimit" href="{u}" target="_blank" rel="noopener">Shkarkojeni nga {ut} ↗</a>
 </section>''' for a, n, lloji, p, kush, ku, u, ut, k in MJ)
