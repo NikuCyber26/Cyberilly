@@ -82,17 +82,17 @@ const SKENAT = {
 
 const CSS = `
 *{margin:0;box-sizing:border-box}
-body{width:1200px;height:630px;overflow:hidden;background:#050b1c;color:#eef4ff;position:relative;font-family:'Chakra Petch'}
-.sfond{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 32% 50%,rgba(0,118,233,.26),transparent 70%),radial-gradient(ellipse 40% 50% at 95% 100%,rgba(0,232,94,.14),transparent 70%)}
-.rrjeta{position:absolute;inset:0;background-image:linear-gradient(rgba(0,232,94,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,118,233,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 40% 50%,#000 30%,transparent 85%)}
+body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg,#1d4f9e 0%,#16407f 45%,#0f5b72 100%);color:#eef4ff;position:relative;font-family:'Chakra Petch'}
+.sfond{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 30% 50%,rgba(120,200,255,.30),transparent 70%),radial-gradient(ellipse 45% 55% at 95% 100%,rgba(0,232,94,.28),transparent 70%)}
+.rrjeta{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:48px 48px}
 .skena{position:absolute;inset:0;display:flex;align-items:center;padding:0 60px;gap:50px}
 .skena>:first-child{flex:none}
 .anash{flex:1}
-.viti{font-family:Anton;font-size:120px;line-height:1;background:linear-gradient(90deg,#00e85e,#00a5af 50%,#0076e9);-webkit-background-clip:text;color:transparent}
+.viti{font-family:Anton;font-size:120px;line-height:1;background:linear-gradient(90deg,#3dff8c,#7ff0ff);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(0,0,0,.25))}
 .tit{font-size:46px;font-weight:700;margin-top:8px}
-.tit em{font-style:normal;color:#00e85e}
-.nen{font-family:'JetBrains Mono';font-size:21px;color:#a9bfdc;margin-top:10px;line-height:1.4}
-.marka{position:absolute;right:40px;bottom:30px;font-weight:700;font-size:18px;letter-spacing:4px;background:linear-gradient(90deg,#00e85e,#0076e9);-webkit-background-clip:text;color:transparent}
+.tit em{font-style:normal;color:#3dff8c}
+.nen{font-family:'JetBrains Mono';font-size:21px;color:#e3eeff;margin-top:10px;line-height:1.4}
+.marka{position:absolute;right:40px;bottom:30px;font-weight:700;font-size:18px;letter-spacing:4px;color:#eafff3}
 .kursor{display:inline-block;width:.55em;height:1em;background:currentColor;vertical-align:-.12em;margin-left:4px}
 /* 1947 */
 .leter{width:560px;height:500px;background:#efe6cf;border-radius:6px;padding:40px 44px;color:#2e3a59;font-family:'JetBrains Mono';font-size:22px;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(0,0,0,.5);background-image:repeating-linear-gradient(transparent 0 43px,rgba(46,58,89,.18) 43px 44px)}

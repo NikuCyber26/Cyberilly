@@ -134,7 +134,7 @@ dict(
 ),
 dict(
  slug='sim-swap-numri-i-telefonit', foto='sim-swap.jpg',
- kredi=('User_Pascal','https://unsplash.com/@user_pascal','https://unsplash.com/photos/a-blue-sim-card-sits-on-a-dark-surface-fcYNLhYAd5k'),
+ kredi=('Brett Jordan','https://unsplash.com/@brett_jordan','https://unsplash.com/photos/o0kPG3RirHs'),
  shkurt=['Mashtruesit bindin operatorin ta kalojë numrin tuaj në një kartë SIM që e kontrollojnë ata.','Kështu marrin kodet e bankës dhe të email-it që ju vijnë me SMS.','Mbrohuni me passkey ose me aplikacion autentifikimi, dhe telefononi menjëherë operatorin nëse telefoni mbetet papritur pa sinjal.'], etiketa='TELEFONI',
  data_iso='2026-12-15', data_burimit='8 dhjetor 2026',
  titulli='Mashtruesit po «vjedhin» numrin e telefonit: si funksionon SIM swap dhe si mbroheni',

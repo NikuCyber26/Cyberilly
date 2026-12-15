@@ -388,7 +388,7 @@ faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 
 TRENDET = [
  ('ai-mashtrimet-2027', '9 dhjetor 2026', 'AI po i bën mashtrimet më të lira dhe më personale',
   'Gen, kompania pas Norton dhe Avast, bllokon tani një sulm të lidhur me chatbot-et AI çdo 30 sekonda. Këshilla e saj: përditësime automatike, çelësa kalimi (passkeys) dhe asnjë numër «ndihme» pa e verifikuar vetë.',
-  'Gen Digital', 'https://newsroom.gendigital.com/2026-12-09-Gen-Reveals-Predictions-for-2027-as-AI-Rewrites-the-Rules-of-Cybercrime', ('Call Me Fred', 'https://unsplash.com/photos/HqcORI4jU9w')),
+  'Gen Digital', 'https://newsroom.gendigital.com/2026-12-09-Gen-Reveals-Predictions-for-2027-as-AI-Rewrites-the-Rules-of-Cybercrime', ('Sanket Mishra', 'https://unsplash.com/photos/qAKPcrIcRG8')),
  ('agjentet-ai-2027', '1 dhjetor 2026', 'Sulmuesit do përdorin asistentët AI të vetë bizneseve',
   'WatchGuard parashikon për 2027 sulme përmes agjentëve AI (AI agents) të vetë kompanive, me udhëzime të fshehura në email-e e dokumente. Për bizneset e vogla: jepini çdo mjeti AI vetëm lejet që i duhen.',
   'WatchGuard (GlobeNewswire)', 'https://www.financialcontent.com/article/gnwcq-2026-12-1-watchguard-red-cell-researchers-identify-top-cybersecurity-predictions-for-2027', ('Mohamed Nohassi', 'https://unsplash.com/photos/-0xMiYQmk8g')),
