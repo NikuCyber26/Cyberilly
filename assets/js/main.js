@@ -778,25 +778,35 @@
             }
         ];
 
-        // Çdo raund: 10 mesazhe (3 të sigurta, 7 mashtrime). Fillimisht dalin ato që nuk i keni parë ende,
-        // që çdo «Provoni përsëri» të sjellë mesazhe të reja. Lista e të parëve ruhet vetëm në pajisjen tuaj.
+        // Çdo raund: 10 mesazhe (3 të sigurta, 7 mashtrime). Disa janë të shkruara me dorë, të tjerat krijohen
+        // automatikisht nga modele me pjesë që ndryshojnë (kuizi-mesazhet.js), që «Provoni përsëri» të sjellë
+        // gjithmonë mesazhe të reja. Lista e të parëve ruhet vetëm në pajisjen tuaj.
         const PRZIEJ = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
         TE_GJITHA.forEach((p, i) => { p.id = i; });
         let pare = [];
         try { pare = JSON.parse(localStorage.getItem("cyberilly-kuizi-pare") || "[]"); } catch (e) { pare = []; }
-        const merr = (lloji, sa) => {
+        const teksteTePara = new Set();
+        const meDore = (lloji, sa) => {
             const grupi = TE_GJITHA.filter((p) => p.pergjigja === lloji);
-            let te_reja = PRZIEJ(grupi.filter((p) => !pare.includes(p.id)));
-            if (te_reja.length < sa) { // i keni parë të gjitha: rinisim ciklin, por pa përsëritur të fundit
-                const tjera = PRZIEJ(grupi.filter((p) => !te_reja.includes(p)));
-                pare = pare.filter((id) => !grupi.some((p) => p.id === id));
-                te_reja = te_reja.concat(tjera);
+            let te_reja = grupi.filter((p) => !pare.includes(p.id));
+            if (!te_reja.length) { pare = pare.filter((id) => !grupi.some((p) => p.id === id)); te_reja = grupi; }
+            return PRZIEJ(te_reja).slice(0, sa);
+        };
+        const teKrijuara = (lloji, sa) => {
+            const G = window.KuiziMesazhet, dalja = [];
+            for (let prova = 0; G && dalja.length < sa && prova < 200; prova++) {
+                const m = G[lloji]();
+                if (!teksteTePara.has(m.teksti)) { teksteTePara.add(m.teksti); dalja.push(m); }
             }
-            return te_reja.slice(0, sa);
+            return dalja;
+        };
+        const merr = (lloji, sa, saMeDore) => {
+            const d = meDore(lloji, window.KuiziMesazhet ? saMeDore : sa);
+            return d.concat(teKrijuara(lloji, sa - d.length));
         };
         const zgjidh = () => {
-            const raundi = PRZIEJ(merr("sigurt", 3).concat(merr("mashtrim", 7)));
-            raundi.forEach((p) => { if (!pare.includes(p.id)) pare.push(p.id); });
+            const raundi = PRZIEJ(merr("sigurt", 3, 1).concat(merr("mashtrim", 7, 2)));
+            raundi.forEach((p) => { if (p.id !== undefined && !pare.includes(p.id)) pare.push(p.id); });
             try { localStorage.setItem("cyberilly-kuizi-pare", JSON.stringify(pare)); } catch (e) { /* pa ruajtje */ }
             return raundi;
         };
