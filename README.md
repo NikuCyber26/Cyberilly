@@ -23,6 +23,7 @@
 | **Laboratori** | Analizues fjalëkalimi (forca, koha për ta thyer, entropia), gjenerator frazash të sigurta dhe test 60-sekondësh “Sa e sigurt është shtëpia juaj digjitale?”. |
 | **Kuizi** | 6 mesazhe (SMS, email, WhatsApp, thirrje): i sigurt apo mashtrim? Pas çdo përgjigjeje shpjegohen shenjat. |
 | **Udhëzimet** | Këshilla për familjet dhe për bizneset e vogla. Udhëzimet e plota shënohen “së shpejti”. |
+| **Lajme** | Lajmet e sigurisë kibernetike nga bota, të shpjeguara shkurt në shqip, secili me foto dhe me burimin e tij. Lista e plotë është te `lajme/`. |
 | **Çfarë po vjen** | Lajme në shqip, kanali në YouTube (videot me AI shënohen qartë), trendet, viruset, mjetet me kod të hapur dhe udhëzimet e konfigurimit. |
 | **Ndihmë** | Protokolli i urgjencës kur hakohet një llogari dhe kanalet e kontaktit. |
 
@@ -34,12 +35,15 @@
 cyberilly/
 ├── index.html            ← faqja kryesore
 ├── 404.html              ← faqja “nuk u gjet”
+├── lajme/                ← lista e lajmeve (index.html) dhe një faqe për çdo lajm
 ├── robots.txt
 ├── .nojekyll             ← GitHub Pages i shërben skedarët siç janë
 └── assets/
     ├── css/style.css     ← ngjyrat, shkronjat dhe gjithë dizajni
+    ├── css/lajme.css     ← kartat e lajmeve dhe faqja e artikullit
     ├── js/main.js        ← sfondi, terminali, laboratori, kuizi, skedat
-    └── img/              ← logoja, ikona (favicon) dhe imazhi për rrjetet sociale
+    └── img/              ← logoja, ikona (favicon), imazhi për rrjetet sociale
+                            dhe img/lajme/ me fotot e lajmeve
 ```
 
 ## 🎨 Dizajni

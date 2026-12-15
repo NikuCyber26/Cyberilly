@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="sq" data-tema="hibride">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mashtruesit po «vjedhin» numrin e telefonit: si funksionon SIM swap dhe si mbroheni | Cyberilly</title>
+    <meta name="description" content="Qendra Kombëtare e Sigurisë Kibernetike e Britanisë shpjegon si mashtruesit e kalojnë numrin tuaj në kartën e tyre SIM, për të marrë kodet e bankës dhe të email-it.">
+    <meta name="theme-color" content="#0a1733">
+    <meta name="color-scheme" content="dark">
+    <link rel="canonical" href="https://nikucyber26.github.io/Cyberilly/lajme/sim-swap-numri-i-telefonit.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="sq_AL">
+    <meta property="og:site_name" content="Cyberilly">
+    <meta property="og:title" content="Mashtruesit po «vjedhin» numrin e telefonit: si funksionon SIM swap dhe si mbroheni">
+    <meta property="og:description" content="Qendra Kombëtare e Sigurisë Kibernetike e Britanisë shpjegon si mashtruesit e kalojnë numrin tuaj në kartën e tyre SIM, për të marrë kodet e bankës dhe të email-it.">
+    <meta property="og:url" content="https://nikucyber26.github.io/Cyberilly/lajme/sim-swap-numri-i-telefonit.html">
+    <meta property="og:image" content="https://nikucyber26.github.io/Cyberilly/assets/img/lajme/sim-swap.jpg">
+    <meta property="article:published_time" content="2026-12-15">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/lajme.css">
+</head>
+<body>
+    <a class="kalo" href="#kryesore">Kalo te përmbajtja</a>
+
+    <canvas id="qarqet" aria-hidden="true"></canvas>
+    <div class="rrjeta" aria-hidden="true"></div>
+    <div class="drita-kursorit" aria-hidden="true"></div>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <linearGradient id="mburoja-jashte" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#00e85e"/>
+                <stop offset=".55" stop-color="#00a5af"/>
+                <stop offset="1" stop-color="#0076e9"/>
+            </linearGradient>
+            <linearGradient id="mburoja-lazer" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#c9ffe0"/>
+                <stop offset="1" stop-color="#5ff5b0" stop-opacity="0"/>
+            </linearGradient>
+            <symbol id="mburoja" viewBox="0 0 1000 1200">
+                <polygon points="440,70 860,240 860,740 440,1200 20,740 20,240" fill="#00456e"/>
+                <polygon points="500,30 920,200 920,700 500,1160 80,700 80,200" fill="url(#mburoja-jashte)"/>
+                <polygon points="500,135 815,262 815,660 500,1020 185,660 185,262" fill="#0a1b31"/>
+                <polygon points="500,215 740,312 740,628 500,905 260,628 260,312" fill="#1f3f4a" fill-opacity=".92" stroke="#5ff5b0" stroke-width="14" stroke-linejoin="round"/>
+                <path d="M500 560 L1000 800" stroke="url(#mburoja-lazer)" stroke-width="16" stroke-linecap="round"/>
+                <circle cx="500" cy="560" r="20" fill="#c9ffe0"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <header class="koka" id="koka">
+        <div class="enve koka-brenda">
+            <a class="marka" href="../" aria-label="Cyberilly, kthehu në kreu">
+                <svg class="marka-ikona" aria-hidden="true"><use href="#mburoja"/></svg>
+                <span class="marka-emri">CYBERILLY</span>
+            </a>
+            <nav class="menuja" id="menuja" aria-label="Menuja kryesore">
+                <a href="../#misioni">Misioni</a>
+                <a href="../#laboratori">Laboratori</a>
+                <a href="../#kuizi">Kuizi</a>
+                <a href="../#udhezimet">Udhëzimet</a>
+                <a href="../lajme/" class="aktiv">Lajme</a>
+                <a href="../#ndihme" class="menuja-cta">Kërkoni ndihmë</a>
+            </nav>
+            <button class="butoni-menuse" id="butoni-menuse" aria-expanded="false" aria-controls="menuja" aria-label="Hap menunë">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="kryesore">
+        <article class="artikulli">
+            <p class="shtegu"><a href="../">Kreu</a> / <a href="./">Lajme</a> / Telefoni</p>
+            <p class="lajmi-meta"><span class="etiketa">TELEFONI</span><span>Publikuar te Cyberilly: 15 dhjetor 2026</span><span>Lajmi: 8 dhjetor 2026</span><span>2 min lexim</span></p>
+            <h1>Mashtruesit po «vjedhin» numrin e telefonit: si funksionon SIM swap dhe si mbroheni</h1>
+            <p class="hyrja">Qendra Kombëtare e Sigurisë Kibernetike e Britanisë së Madhe (NCSC) paralajmëron për një mashtrim që nuk kërkon as që ju të klikoni diçka. Mashtruesit e kalojnë numrin tuaj të telefonit në një kartë SIM ose eSIM që e kontrollojnë ata, dhe kështu marrin kodet që banka dhe email-i jua dërgojnë me SMS.</p>
+            <figure>
+                <img src="../assets/img/lajme/sim-swap.jpg" alt="Si e vjedhin mashtruesit numrin e telefonit tuaj" width="1200" height="630">
+                <figcaption>Ilustrim: Cyberilly</figcaption>
+            </figure>
+
+<h2>Si funksionon</h2>
+<p>Kalimi i numrit në një kartë të re është një shërbim i zakonshëm i operatorëve, për shembull kur humbni telefonin. Mashtruesit e keqpërdorin këtë proces: <strong>hiqen si ju</strong> te operatori, duke përdorur të dhëna personale që i kanë marrë nga mashtrime të tjera, nga rrjedhje të dhënash ose nga ato që ndani në rrjetet sociale. NCSC përmend edhe sulme ndaj vetë operatorëve.</p>
+
+<h2>Pse është kaq e rrezikshme</h2>
+<p>Kur e kontrollojnë numrin tuaj, mashtruesit marrin thirrjet dhe SMS-të tuaja: kodet njëpërdorimëshe, kodet e verifikimit me dy hapa, mesazhet për rivendosjen e fjalëkalimit dhe njoftimet e bankës. Kështu mund të hyjnë në email, në bankë dhe në rrjetet sociale, të ndryshojnë fjalëkalimet, të miratojnë pagesa dhe t'ju bllokojnë jashtë llogarive tuaja.</p>
+<p>NCSC thekson veçanërisht <strong>email-in</strong>: kur merret email-i, shpesh merren pas tij edhe shumë llogari të tjera.</p>
+
+<h2>Shenjat paralajmëruese</h2>
+<ul>
+<li>Ju vjen njoftim për ndryshim të kartës SIM që nuk e keni kërkuar.</li>
+<li>Telefoni papritur mbetet pa sinjal ose shfaq «Vetëm SOS», aty ku zakonisht keni rrjet.</li>
+<li>Nuk ju vijnë thirrjet ose mesazhet që prisni.</li>
+<li>Ju vijnë njoftime për ndryshim fjalëkalimi në shërbime ku nuk keni provuar të hyni.</li>
+<li>Dilni papritur nga llogaritë tuaja online.</li>
+</ul>
+
+<h2>Si mbroheni</h2>
+<ul>
+<li><strong>Përdorni passkey-t</strong> (çelësat e hyrjes) aty ku ofrohen. Ato ruhen në pajisjet tuaja dhe nuk dërgohen me SMS, ndaj nuk vidhen me numrin.</li>
+<li>Për verifikimin me dy hapa, zgjidhni një <strong>aplikacion autentifikimi</strong> në vend të kodeve me SMS.</li>
+<li>Përdorni fjalëkalime të ndryshme për llogaritë e rëndësishme, me ndihmën e një menaxheri fjalëkalimesh.</li>
+<li>Kujdes me të dhënat personale që ndani online.</li>
+<li>Mos ia jepni kurrë kodet e sigurisë dikujt që ju kontakton papritur.</li>
+<li>Nëse nuk i bëni dot të gjitha menjëherë, filloni me <strong>bankën dhe email-in</strong>.</li>
+</ul>
+<p>Një sqarim i rëndësishëm nga NCSC: verifikimi me kod në SMS është ende <strong>më i sigurt se vetëm fjalëkalimi</strong>. Mos e çaktivizoni; kur të mundeni, kaloni te passkey-t ose te aplikacioni.</p>
+<p><strong>Këshilla jonë:</strong> pyesni operatorin tuaj celular nëse ofron një fjalëkalim ose PIN shtesë para çdo ndryshimi të kartës SIM. Udhëzimi është britanik, por mashtrimi funksionon njësoj kudo.</p>
+
+            <div class="kutia-veprimit">
+                <h2>Nëse mendoni se ju ka ndodhur</h2>
+                <ol>
+                <li>Telefononi menjëherë operatorin dhe thoni se dyshoni për SIM swap.</li>
+                <li>Siguroni llogaritë e rëndësishme, duke filluar nga email-i.</li>
+                <li>Ndryshoni fjalëkalimet e llogarive të prekura.</li>
+                <li>Kontrolloni nëse në llogaritë tuaja janë shtuar pajisje që nuk i njihni.</li>
+                <li>Lajmëroni bankën nëse rrezikohen llogaritë financiare, dhe denoncojeni në polici.</li>
+                </ol>
+            </div>
+
+            <div class="kutia-burimit">
+                <p class="kod-etikete">// burimi i lajmit</p>
+                <p><strong>NCSC, Qendra Kombëtare e Sigurisë Kibernetike (Mbretëria e Bashkuar)</strong>: «<a href="https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts" target="_blank" rel="noopener">SIM swap fraud: how criminals use phone numbers to access your online accounts</a>», 8 dhjetor 2026.</p>
+                <p>Autori: Caz M (NCSC Telecoms Security Consultant). Burimi është në anglisht; përkthimi dhe përmbledhja janë të Cyberilly.</p>
+            </div>
+
+            <nav class="lajme-te-tjera" aria-label="Lajme të tjera">
+                <h2>Lexoni edhe</h2>
+                <ul>
+                <li><a href="google-mashtrimet-e-festave.html">5 mashtrimet që po shtohen këto festa, sipas Google<small>10 dhjetor 2026 · Google · The Keyword</small></a></li>
+                <li><a href="whatsapp-scam-alert.html">WhatsApp do t&#x27;ju paralajmërojë për mashtrimet<small>8 dhjetor 2026 · Blogu zyrtar i WhatsApp</small></a></li>
+                </ul>
+            </nav>
+        </article>
+    </main>
+
+    <footer class="fundi">
+        <div class="enve fundi-brenda">
+            <a class="marka" href="../" aria-label="Cyberilly, kthehu në kreu">
+                <svg class="marka-ikona" aria-hidden="true"><use href="#mburoja"/></svg>
+                <span class="marka-emri">CYBERILLY</span>
+            </a>
+            <p class="fundi-moto">Shtëpia juaj e sigurisë kibernetike</p>
+            <p class="fundi-autori">Themeluar nga <a href="https://nikucyber26.github.io/Projekti/" target="_blank" rel="noopener">Kreshnik Kamolli</a> · © <span id="viti">2026</span> Cyberilly</p>
+            <p class="kod-etikete fundi-kodi">// pa gjurmues · pa cookies · kod i hapur në GitHub</p>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
