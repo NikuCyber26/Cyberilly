@@ -23,17 +23,15 @@
     <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/lajme.css">
 </head>
-<body>
+<body class="faqe-lajmesh">
     <a class="kalo" href="#kryesore">Kalo te përmbajtja</a>
 
-    <canvas id="qarqet" aria-hidden="true"></canvas>
-    <div class="rrjeta" aria-hidden="true"></div>
-    <div class="drita-kursorit" aria-hidden="true"></div>
+    <div class="progresi-leximit" id="progresi-leximit" aria-hidden="true"></div>
 
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <defs>
@@ -79,14 +77,25 @@
 
     <main id="kryesore">
         <article class="artikulli">
-            <p class="shtegu"><a href="../">Kreu</a> / <a href="./">Lajme</a> / Mashtrime</p>
-            <p class="lajmi-meta"><span class="etiketa">MASHTRIME</span><span>Publikuar te Cyberilly: 15 dhjetor 2026</span><span>Lajmi: 10 dhjetor 2026</span><span>3 min lexim</span></p>
-            <h1>Google: 5 mashtrimet që po shtohen këto festa, nga dyqanet false te videot «deepfake»</h1>
-            <p class="hyrja">Ekipet e sigurisë së Google kanë publikuar paralajmërimin e tyre të fundit për mashtrimet online. Mashtruesit po përdorin inteligjencën artificiale për të krijuar dyqane false, për të folur me viktimat si «të dashur» dhe madje për t'u shfaqur në video me fytyrën e dikujt tjetër.</p>
-            <figure>
-                <img src="../assets/img/lajme/google-mashtrimet-festave.jpg" alt="5 mashtrimet që po shtohen këto festa, sipas Google" width="1200" height="630">
-                <figcaption>Ilustrim: Cyberilly</figcaption>
+            <header class="artikulli-koka">
+                <p class="shtegu"><a href="../">Kreu</a> / <a href="./">Lajme</a> / Mashtrime</p>
+                <p class="lajmi-meta"><span class="etiketa">MASHTRIME</span><span>10 dhjetor 2026</span><span>3 min lexim</span></p>
+                <h1>Google: 5 mashtrimet që po shtohen këto festa, nga dyqanet false te videot «deepfake»</h1>
+                <p class="hyrja">Ekipet e sigurisë së Google kanë publikuar paralajmërimin e tyre të fundit për mashtrimet online. Mashtruesit po përdorin inteligjencën artificiale për të krijuar dyqane false, për të folur me viktimat si «të dashur» dhe madje për t'u shfaqur në video me fytyrën e dikujt tjetër.</p>
+            </header>
+            <figure class="artikulli-foto">
+                <img src="../assets/img/lajme/google-mashtrimet-festave.jpg" alt="" width="1200" height="630">
+                <figcaption>Foto: <a href="https://unsplash.com/photos/person-using-laptop-computer-holding-card-Q59HmzK38eQ" target="_blank" rel="noopener">rupixen</a> / Unsplash</figcaption>
             </figure>
+            <aside class="shkurt" aria-label="Në pak fjalë">
+                <p class="kod-etikete">// në pak fjalë</p>
+                <ul>
+                    <li>Mashtruesit po përdorin AI për dyqane false, mesazhe me kode QR dhe video «deepfake».</li>
+                    <li>Një video-telefonatë nuk vërteton më se personi është ai që thotë.</li>
+                    <li>Mos jepni kurrë kode verifikimi dhe shkoni vetë te faqet zyrtare.</li>
+                </ul>
+            </aside>
+            <div class="artikulli-teksti">
 
 <h2>1. Mesazhe nga «banka» me kod QR</h2>
 <p>Mashtruesit krijojnë profile false biznesi në aplikacionet e mesazheve dhe dërgojnë mesazhe urgjente për «kredi bankare» ose detyrime të papaguara, me një kod QR bashkë. Kur e skanoni kodin ose hapni lidhjen, në telefon mund të futet një program që regjistron çfarë shkruani dhe shfaq dritare false të bankës për t'ju vjedhur hyrjen.</p>
@@ -111,7 +120,7 @@
 <h2>Çfarë thotë Google për veten</h2>
 <p>Google thotë se, pas një padie që ngriti në qershor 2026 bashkë me autoritetet amerikane kundër një rrjeti mashtrimi, u mbyllën mijëra faqe mashtruese dhe ekspozimi ndaj këtyre mesazheve ra me mbi 40%. Këto janë shifra të vetë Google. Kompania përmend edhe mbrojtjet e saj në Android, Gmail, Chrome dhe Google Messages, si zbulimin e mashtrimeve dhe Safe Browsing.</p>
 
-            <div class="kutia-veprimit">
+            <section class="kutia-veprimit">
                 <h2>Çfarë të bëni ju</h2>
                 <ol>
                 <li>Mos skanoni kode QR nga mesazhe të papritura.</li>
@@ -120,12 +129,13 @@
                 <li>Një video-telefonatë nuk vërteton se personi është i vërtetë.</li>
                 <li>Aktivizoni passkey-t aty ku ofrohen.</li>
                 </ol>
-            </div>
+            </section>
 
-            <div class="kutia-burimit">
+            <footer class="kutia-burimit">
                 <p class="kod-etikete">// burimi i lajmit</p>
                 <p><strong>Google · The Keyword</strong>: «<a href="https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/" target="_blank" rel="noopener">Our latest fraud and scams advisory</a>», 10 dhjetor 2026.</p>
-                <p>Autori: Laurie Richardson (Vice President, Trust &amp; Safety, Google). Burimi është në anglisht; përkthimi dhe përmbledhja janë të Cyberilly.</p>
+                <p>Autori: Laurie Richardson (Vice President, Trust &amp; Safety, Google). Burimi është në anglisht; përkthimi dhe përmbledhja janë të Cyberilly. Publikuar te Cyberilly më 15 dhjetor 2026.</p>
+            </footer>
             </div>
 
             <nav class="lajme-te-tjera" aria-label="Lajme të tjera">
@@ -151,5 +161,17 @@
     </footer>
 
     <script src="../assets/js/main.js" defer></script>
+    <script>
+        /* Shiriti që tregon sa keni lexuar */
+        (function () {
+            var s = document.getElementById("progresi-leximit"), a = document.querySelector(".artikulli-teksti");
+            if (!s || !a) return;
+            function p() {
+                var r = a.getBoundingClientRect(), h = r.height - window.innerHeight * 0.6;
+                s.style.transform = "scaleX(" + Math.min(1, Math.max(0, -r.top / Math.max(h, 1))) + ")";
+            }
+            window.addEventListener("scroll", p, { passive: true }); p();
+        })();
+    </script>
 </body>
 </html>

@@ -43,7 +43,7 @@ cyberilly/
     ├── css/lajme.css     ← kartat e lajmeve dhe faqja e artikullit
     ├── js/main.js        ← sfondi, terminali, laboratori, kuizi, skedat
     └── img/              ← logoja, ikona (favicon), imazhi për rrjetet sociale
-                            dhe img/lajme/ me fotot e lajmeve
+                            dhe img/lajme/ me fotot e lajmeve (nga Unsplash, me emrin e fotografit te çdo lajm)
 ```
 
 ## 🎨 Dizajni

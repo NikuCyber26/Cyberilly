@@ -24,49 +24,88 @@
 .lexo-me-shume { margin-top: auto; font-family: var(--shkronja-titujsh); font-weight: 600; color: var(--theksi); }
 .te-gjitha-lajmet { margin-top: 2.4rem; text-align: center; }
 
+/* ---------- Faqet e lajmeve: sfond i qetë, pa lëvizje, për lexim të përqendruar ---------- */
+[data-tema] body.faqe-lajmesh {
+    background:
+        radial-gradient(1000px 420px at 50% -120px, rgba(var(--c3), .16), transparent 70%),
+        #0b1730;
+}
+.progresi-leximit {
+    position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60;
+    background: var(--gradient); transform: scaleX(0); transform-origin: left;
+}
+
 /* ---------- Faqja e artikullit ---------- */
-.artikulli { width: min(780px, 100% - 2.5rem); margin: 0 auto; padding: 8.5rem 0 5rem; }
-.shtegu { font-family: var(--shkronja-kodi); font-size: .78rem; color: var(--teksti-zbehte); margin-bottom: 1.6rem; }
+.artikulli { --kolona: 680px; padding: 7.5rem 1.25rem 5rem; }
+.artikulli-koka, .shkurt, .artikulli-teksti, .lajme-te-tjera { max-width: var(--kolona); margin-inline: auto; }
+.shtegu { font-family: var(--shkronja-kodi); font-size: .76rem; color: var(--teksti-zbehte); margin-bottom: 1.4rem; }
 .shtegu a { color: var(--teksti-zbehte); text-decoration: none; }
 .shtegu a:hover { color: var(--theksi); }
-.artikulli h1 { font-size: clamp(2rem, 5vw, 3.1rem); margin: .4rem 0 1rem; }
-.artikulli .hyrja { font-size: 1.2rem; color: var(--teksti); font-weight: 500; line-height: 1.6; }
-.artikulli figure { margin: 2rem 0 2.4rem; }
-.artikulli figure img { width: 100%; height: auto; border-radius: var(--rrumbullakimi); border: 1px solid var(--vija-blu); box-shadow: 0 25px 60px rgba(0, 0, 0, .4); }
-.artikulli figcaption { font-family: var(--shkronja-kodi); font-size: .74rem; color: var(--teksti-zbehte); margin-top: .7rem; }
-.artikulli h2 { font-size: 1.6rem; margin: 2.4rem 0 .8rem; }
-.artikulli p, .artikulli li { color: #c9d8ef; }
-.artikulli strong { color: var(--teksti); }
-.artikulli ul, .artikulli ol { padding-left: 1.3rem; margin: 0 0 1.2rem; }
-.artikulli li { margin-bottom: .55rem; }
-.artikulli li::marker { color: var(--theksi); }
-.kutia-veprimit {
-    margin: 2.4rem 0; padding: 1.6rem 1.8rem; border-radius: var(--rrumbullakimi);
-    background: linear-gradient(160deg, rgba(0, 232, 94, .09), rgba(0, 118, 233, .06));
-    border: 1px solid rgba(var(--c1), .4);
+.artikulli h1 { font-size: clamp(1.9rem, 4.4vw, 2.7rem); line-height: 1.15; margin: .3rem 0 1rem; letter-spacing: -.015em; }
+.artikulli .hyrja { font-size: 1.18rem; line-height: 1.65; color: #b9c9e0; margin-bottom: 0; }
+
+.artikulli-foto { max-width: 920px; margin: 2.2rem auto 0; }
+.artikulli-foto img { width: 100%; height: auto; border-radius: 14px; }
+.artikulli-foto figcaption { font-size: .78rem; color: #7f93b3; margin-top: .6rem; text-align: right; }
+.artikulli-foto figcaption a { color: inherit; }
+
+.shkurt {
+    margin-top: 2.2rem; padding: 1.2rem 1.4rem;
+    border-left: 3px solid var(--theksi); background: rgba(var(--c1), .05); border-radius: 0 10px 10px 0;
 }
-.kutia-veprimit h2 { margin-top: 0; font-size: 1.35rem; }
-.kutia-veprimit ol { margin-bottom: 0; }
+.shkurt .kod-etikete { margin-bottom: .5rem; }
+.shkurt ul { margin: 0; padding-left: 1.1rem; }
+.shkurt li { margin-bottom: .35rem; color: var(--teksti); font-size: 1rem; line-height: 1.55; }
+.shkurt li::marker { color: var(--theksi); }
+
+/* Teksti: shkronja me serifë, rreshta të shkurtër dhe hapësirë e bollshme */
+.artikulli-teksti {
+    margin-top: 2.4rem;
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    font-size: 1.2rem; line-height: 1.75; color: #d6e0ee;
+}
+.artikulli-teksti p { margin: 0 0 1.35em; }
+.artikulli-teksti strong { color: #fff; font-weight: 600; }
+.artikulli-teksti a { color: #5fe0a0; text-underline-offset: 3px; }
+.artikulli-teksti h2 {
+    font-family: var(--shkronja-titujsh); font-size: 1.45rem; line-height: 1.25; color: #fff;
+    margin: 2.6rem 0 .8rem;
+}
+.artikulli-teksti ul, .artikulli-teksti ol { padding-left: 1.4rem; margin: 0 0 1.35em; }
+.artikulli-teksti li { margin-bottom: .6em; padding-left: .2rem; }
+.artikulli-teksti li::marker { color: var(--theksi); }
+
+.kutia-veprimit {
+    margin: 2.8rem 0 0; padding: 1.5rem 1.6rem 1.1rem;
+    border: 1px solid rgba(var(--c1), .35); border-radius: 12px; background: rgba(0, 232, 94, .04);
+}
+.kutia-veprimit h2 { margin-top: 0; font-size: 1.25rem; }
+.kutia-veprimit li { font-size: 1.08rem; }
+
 .kutia-burimit {
-    margin-top: 2.6rem; padding: 1.3rem 1.6rem; border-radius: 14px;
-    background: rgba(0, 13, 41, .55); border: 1px dashed var(--vija-blu);
-    font-size: .95rem;
+    margin-top: 2.4rem; padding-top: 1.4rem; border-top: 1px solid rgba(var(--c3), .25);
+    font-family: var(--shkronja); font-size: .92rem; line-height: 1.6;
 }
 .kutia-burimit .kod-etikete { margin-bottom: .5rem; }
 .kutia-burimit p { margin: 0 0 .4rem; color: var(--teksti-zbehte); }
-.kutia-burimit a { word-break: break-word; }
+.kutia-burimit strong { color: var(--teksti); }
+.kutia-burimit a { color: var(--theksi); word-break: break-word; }
+
 .lajme-te-tjera { margin-top: 3.4rem; }
-.lajme-te-tjera h2 { font-size: 1.3rem; }
-.lajme-te-tjera ul { list-style: none; padding: 0; }
-.lajme-te-tjera li { margin: 0; border-top: 1px solid var(--vija-blu); }
+.lajme-te-tjera h2 { font-size: 1.2rem; }
+.lajme-te-tjera ul { list-style: none; padding: 0; margin: 0; }
+.lajme-te-tjera li { border-top: 1px solid rgba(var(--c3), .22); }
 .lajme-te-tjera a { display: block; padding: .9rem 0; text-decoration: none; color: var(--teksti); font-weight: 600; }
 .lajme-te-tjera a:hover { color: var(--theksi); }
-.lajme-te-tjera small { display: block; font-family: var(--shkronja-kodi); font-weight: 400; font-size: .72rem; color: var(--teksti-zbehte); }
+.lajme-te-tjera small { display: block; font-family: var(--shkronja-kodi); font-weight: 400; font-size: .72rem; color: var(--teksti-zbehte); margin-top: .2rem; }
 
 /* ---------- Faqja e listës së lajmeve ---------- */
 .faqja-lajmeve { padding-top: 8.5rem; }
 
 @media (max-width: 600px) {
-    .artikulli, .faqja-lajmeve { padding-top: 6.5rem; }
+    .faqja-lajmeve { padding-top: 6.5rem; }
+    .artikulli { padding-top: 6rem; }
+    .artikulli-teksti { font-size: 1.12rem; line-height: 1.72; }
+    .artikulli-foto img { border-radius: 10px; }
     .lista-lajmeve { grid-template-columns: 1fr; }
 }
