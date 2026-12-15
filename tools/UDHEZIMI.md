@@ -23,6 +23,7 @@ BleepingComputer, The Hacker News, Security Affairs, The Record, Krebs on Securi
 ## Si shkruhet
 
 - Zëri i kompanisë («ne», «Cyberilly») dhe lexuesi në «ju». Shqip i ngrohtë, i thjeshtë, për të gjitha moshat, pa fjalë të huaja të panevojshme. Kontrollo drejtshkrimin me kujdes.
+- Fjalës «bashkëngjitje» (në çdo formë) i vendosni gjithmonë pas, në kllapa, «(attachment)», p.sh. «bashkëngjitje (attachment)».
 - Struktura: hyrja, «Në pak fjalë» (3 pika), çfarë ndodhi, kë prek, «Çfarë të bëni» (3–5 hapa konkretë), burimi.
 - Pa frikë të tepruar dhe pa pretendime që burimi nuk i bën. Nëse diçka nuk dihet, thuaje.
 - Mos përmend kurrë që teksti është shkruar automatikisht dhe mos vendos të dhëna personale të askujt.

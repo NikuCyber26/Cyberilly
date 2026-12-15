@@ -772,7 +772,7 @@
                 kushti: "Supozojmë se e folët vërtet këtë mëngjes dhe adresa është ajo e kolegut tuaj.",
                 shenjat: [
                     "Vjen nga adresa e njohur e kolegut dhe i referohet një bisede të vërtetë.",
-                    "Nuk ka bashkëngjitje të çuditshme, lidhje të panjohura apo urgjencë.",
+                    "Nuk ka bashkëngjitje (attachment) të çuditshme, lidhje të panjohura apo urgjencë.",
                     "Dokumentin e hapni vetë nga dosja e përbashkët që e njihni."
                 ]
             }
