@@ -27,7 +27,8 @@
 | **Kuriozitete** | Histori të vërteta nga bota e sigurisë, secila me burimin. Te `kuriozitete/`. |
 | **Viruset** | Dhjetë llojet më të zakonshme të programeve të këqija: si përhapen, si dallohen, si hiqen. Te `viruset/`. |
 | **Kod i hapur** | Dhjetë mjete falas me kod të hapur, me lidhjen zyrtare të shkarkimit. Te `kod-i-hapur/`. |
-| **Konfigurimi** | Udhëzime hap pas hapi për Android, iPhone, Windows, router-in, WhatsApp, Google dhe Facebook. Te `konfigurimi/`. |
+| **Konfigurimi** | Udhëzime hap pas hapi për Android, iPhone, Windows, router-in, WhatsApp, Google, Facebook dhe fëmijët online. Te `konfigurimi/`. |
+| **Bizneset** | Kopjet rezervë, qasja, faturat e rreme, pajisjet, faqja web, plani për incidentin dhe ekipi. Te `bizneset/`. |
 | **Rubrikat** | Çfarë është gati dhe çfarë po vjen: kanali në YouTube (videot me AI shënohen qartë) dhe trendet. |
 | **Forma e kontaktit** | Mesazhet vijnë në email përmes Web3Forms; nëse shërbimi nuk përgjigjet, mesazhi hapet gati në email ose WhatsApp. |
 | **Ndihmë** | Protokolli i urgjencës kur hakohet një llogari dhe kanalet e kontaktit. |
@@ -41,7 +42,7 @@ cyberilly/
 ├── index.html            ← faqja kryesore
 ├── 404.html              ← faqja “nuk u gjet”
 ├── lajme/                ← lista e lajmeve (index.html) dhe një faqe për çdo lajm
-├── kuriozitete/, viruset/, kod-i-hapur/, konfigurimi/  ← faqet e njohurive
+├── kuriozitete/, viruset/, kod-i-hapur/, konfigurimi/, bizneset/  ← faqet e njohurive
 ├── sitemap.xml           ← lista e faqeve për motorët e kërkimit
 ├── robots.txt
 ├── .nojekyll             ← GitHub Pages i shërben skedarët siç janë
