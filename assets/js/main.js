@@ -209,7 +209,7 @@
             { t: "  [✓] Përditësimet ................. automatike", k: "t-ok" },
             { t: "  [!] Router-i Wi-Fi ............... fjalëkalim i paracaktuar", k: "t-kujdes" },
             { t: "  [✓] Kopja rezervë ................ sot, 09:00", k: "t-ok" },
-            { t: "> Rekomandim: ndrysho fjalëkalimin e router-it. Merr 3 minuta.", k: "t-info" }
+            { t: "> Rekomandim: ndryshoni fjalëkalimin e router-it. Zgjat 3 minuta.", k: "t-info" }
         ];
 
         const kursori = document.createElement("span");
@@ -392,9 +392,9 @@
             };
             for (const [k, ok] of Object.entries(gjendja)) kontrollet[k].classList.toggle("ok", ok);
 
-            if (!gjendja.modele) keshilla.textContent = "Ka modele që sulmuesit i provojnë të parat (fjalë të njohura, 123, vite). Hiqi ato.";
-            else if (!gjendja.gjatesia) keshilla.textContent = "Gjatësia ka më shumë rëndësi se simbolet: shto fjalë, jo vetëm shenja.";
-            else if (niveli < 4) keshilla.textContent = "Afër! Një frazë me 5–6 fjalë të rastit është më e fortë dhe më e lehtë për t'u mbajtur mend.";
+            if (!gjendja.modele) keshilla.textContent = "Përmban modele që sulmuesit i provojnë të parat (fjalë të njohura, 123, vite). Hiqini.";
+            else if (!gjendja.gjatesia) keshilla.textContent = "Gjatësia ka më shumë rëndësi se simbolet: shtoni fjalë, jo vetëm shenja.";
+            else if (niveli < 4) keshilla.textContent = "Pothuajse! Një frazë me 5–6 fjalë të rastësishme është më e fortë dhe mbahet mend më lehtë.";
             else keshilla.textContent = "";
         }
 
@@ -525,7 +525,7 @@
             niveli.style.color = ngjyra;
             const radhes = kutite.find((k) => !k.checked);
             hapi.classList.toggle("perfundoi", !radhes);
-            hapi.textContent = radhes ? radhes.dataset.hapi : "Je shembull për të tjerët. Ndaje këtë faqe me familjen dhe miqtë.";
+            hapi.textContent = radhes ? radhes.dataset.hapi : "Jeni shembull për të tjerët. Ndajeni këtë faqe me familjen dhe miqtë.";
             numeroDeri(piket);
         }
         kutite.forEach((k) => k.addEventListener("change", perditeso));
@@ -547,8 +547,8 @@
                 pergjigja: "mashtrim",
                 shenjat: [
                     "Adresa e faqes nuk është adresa zyrtare e postës.",
-                    "Urgjenca (“brenda 24 orëve”) është për të të nxituar.",
-                    "Pagesa e vogël është kurth: qëllimi është të dhënat e kartës, jo 1,99 €."
+                    "Urgjenca (“brenda 24 orëve”) është aty për t'ju nxituar.",
+                    "Pagesa e vogël është kurthi: ata synojnë të dhënat e kartës suaj, jo 1,99 €."
                 ]
             },
             {
@@ -556,9 +556,9 @@
                 teksti: 'Kemi vënë re një hyrje të dyshimtë. Llogaria juaj do të mbyllet sot nëse nuk e konfirmoni fjalëkalimin këtu: <span class="lidhja">llogaria-irne.com/konfirmo</span>',
                 pergjigja: "mashtrim",
                 shenjat: [
-                    "Shiko me kujdes: “irne” në vend të “ime” (r + n duken si m).",
-                    "Asnjë shërbim serioz nuk ta kërkon fjalëkalimin me email.",
-                    "Hyr vetë në llogari nga aplikacioni ose duke e shkruar adresën, jo nga lidhja."
+                    "Shikoni me kujdes: “irne” në vend të “ime” (r dhe n bashkë duken si m).",
+                    "Asnjë shërbim serioz nuk jua kërkon fjalëkalimin me email.",
+                    "Hyni vetë në llogari nga aplikacioni ose duke e shkruar adresën, jo nga lidhja."
                 ]
             },
             {
@@ -566,20 +566,20 @@
                 teksti: "Mami, ky është numri im i ri, telefoni më ra në ujë 😩 Më duhen 300 € urgjent për një faturë, ta kthej nesër. Mos i thuaj babit të lutem!",
                 pergjigja: "mashtrim",
                 shenjat: [
-                    "Numër i panjohur që thotë se është dikush nga familja.",
+                    "Një numër i panjohur që thotë se është dikush nga familja.",
                     "Kërkesë urgjente për para dhe “mos i trego askujt”.",
-                    "Telefono numrin e vjetër ose bëj një pyetje që vetëm fëmija yt e di."
+                    "Telefononi numrin e vjetër ose bëni një pyetje që e di vetëm fëmija juaj."
                 ]
             },
             {
                 kanali: "SMS", dergues: "Verify",
                 teksti: "Kodi juaj i verifikimit është 482 913. Mos ia jepni askujt këtë kod, as atyre që thonë se janë nga ne.",
                 pergjigja: "sigurt",
-                kushti: "Supozojmë se sapo provove të hysh vetë në llogarinë tënde.",
+                kushti: "Supozojmë se sapo provuat të hyni vetë në llogarinë tuaj.",
                 shenjat: [
-                    "Nëse e kërkove vetë kodin, ky mesazh është normal.",
-                    "Nuk ka lidhje dhe të paralajmëron të mos e ndash kodin: shenjë e mirë.",
-                    "Por nëse NUK e kërkove ti, dikush e ka fjalëkalimin tënd: ndryshoje menjëherë."
+                    "Nëse e kërkuat vetë kodin, ky mesazh është normal.",
+                    "Nuk ka lidhje dhe ju paralajmëron të mos e ndani kodin: shenjë e mirë.",
+                    "Por nëse NUK e kërkuat ju, dikush e ka fjalëkalimin tuaj: ndryshojeni menjëherë."
                 ]
             },
             {
@@ -587,9 +587,9 @@
                 teksti: "Përshëndetje, takimi me prindërit i së enjtes zhvendoset në orën 17:00, në sallën 3. Faleminderit për mirëkuptimin.",
                 pergjigja: "sigurt",
                 shenjat: [
-                    "Dërguesi është adresa që e njeh dhe e ke marrë edhe më parë.",
+                    "Dërguesi është një adresë që e njihni dhe nga e cila keni marrë mesazhe edhe më parë.",
                     "Nuk kërkon para, fjalëkalime, shkarkime ose klikime.",
-                    "Informacion i zakonshëm, pa urgjencë artificiale."
+                    "Informacion i zakonshëm, pa urgjencë të sajuar."
                 ]
             },
             {
@@ -597,9 +597,9 @@
                 teksti: "Ju telefonojmë nga mbështetja teknike. Kompjuteri juaj po dërgon viruse. Instaloni këtë program që t'ju ndihmojmë nga larg dhe pastaj na jepni kodin që ju shfaqet.",
                 pergjigja: "mashtrim",
                 shenjat: [
-                    "Kompanitë e mëdha nuk të telefonojnë vetë për viruse në kompjuterin tënd.",
-                    "Programi “për ndihmë nga larg” u jep kontroll të plotë mbi pajisjen tënde.",
-                    "Mbyll telefonin. Nëse je në dyshim, kërko ndihmë nga dikush që e njeh."
+                    "Kompanitë e mëdha nuk ju telefonojnë vetë për viruse në kompjuterin tuaj.",
+                    "Programi “për ndihmë nga larg” u jep mashtruesve kontroll të plotë mbi pajisjen tuaj.",
+                    "Mbyllni telefonin. Nëse keni dyshime, kërkoni ndihmë nga dikush që e njihni."
                 ]
             }
         ];
@@ -644,7 +644,7 @@
                 (p.pergjigja === "mashtrim" ? "Ky është mashtrim." : "Ky mesazh është i sigurt.");
             shenjat.innerHTML = "";
             p.shenjat.forEach((s) => { const li = document.createElement("li"); li.textContent = s; shenjat.appendChild(li); });
-            tjetri.textContent = indeksi === PYETJET.length - 1 ? "Shiko rezultatin →" : "Mesazhi tjetër →";
+            tjetri.textContent = indeksi === PYETJET.length - 1 ? "Shikoni rezultatin →" : "Mesazhi tjetër →";
             shpjegimi.hidden = false;
             $("#kuizi-piket").textContent = piket;
             shiriti.style.width = ((indeksi + 1) / PYETJET.length) * 100 + "%";
@@ -659,10 +659,10 @@
             fundi.hidden = false;
             $("#rezultati-final").textContent = `${piket}/${PYETJET.length}`;
             const mesazhet = [
-                "Mashtruesit e kanë të lehtë me ty tani, por kjo ndryshon shpejt. Provoje edhe një herë dhe lexo shenjat.",
-                "Ke instinkt të mirë, por disa kurthe kalojnë. Kujto: urgjenca dhe lidhjet e çuditshme janë alarm.",
-                "Shumë mirë! Ti i dallon shumicën e mashtrimeve. Ndaje kuizin me familjen.",
-                "Perfekt! Je mbrojtës i vërtetë. Tani ndihmo prindërit dhe miqtë ta bëjnë këtë kuiz."
+                "Për momentin mashtruesit e kanë ende të lehtë, por kjo ndryshon shpejt. Provojeni edhe një herë dhe lexoni shenjat.",
+                "Keni instinkt të mirë, por disa kurthe ju kalojnë. Mbani mend: urgjenca dhe lidhjet e çuditshme janë shenjë alarmi.",
+                "Shumë mirë! I dalloni shumicën e mashtrimeve. Ndajeni kuizin me familjen.",
+                "Perfekt! Jeni mbrojtës i vërtetë. Tani ndihmoni prindërit dhe miqtë ta bëjnë këtë kuiz."
             ];
             const r = piket / PYETJET.length;
             $("#rezultati-mesazhi").textContent = mesazhet[r === 1 ? 3 : r >= .66 ? 2 : r >= .4 ? 1 : 0];

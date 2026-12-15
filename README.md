@@ -8,7 +8,7 @@
 
 *Faqe web për teknologjinë dhe sigurinë kibernetike: udhëzime të thjeshta për familjet dhe bizneset e vogla, mjete që provohen menjëherë dhe ndihmë kur pajisjet ose llogaritë kanë probleme.*
 
-`2024 – Aktualisht · në ndërtim`
+`Që nga 2024 · në shërbimin tuaj`
 
 </div>
 
@@ -19,10 +19,11 @@
 | Seksioni | Çfarë bën |
 |---|---|
 | **Hero** | Mburoja e logos me radar, qarqe që lëvizin në sfond dhe një terminal që “skanon” shtëpinë. |
-| **Misioni** | Tri gjërat që bën Cyberilly: ndërtimi i faqes, udhëzimet, ndihma. |
-| **Laboratori** | Analizues fjalëkalimi (forca, koha për ta thyer, entropia), gjenerator frazash të sigurta dhe test 60-sekondësh “Sa e sigurt është shtëpia jote digjitale?”. |
+| **Misioni** | Qëllimi i Cyberilly dhe tri gjërat që bën: faqja, udhëzimet, ndihma. |
+| **Laboratori** | Analizues fjalëkalimi (forca, koha për ta thyer, entropia), gjenerator frazash të sigurta dhe test 60-sekondësh “Sa e sigurt është shtëpia juaj digjitale?”. |
 | **Kuizi** | 6 mesazhe (SMS, email, WhatsApp, thirrje): i sigurt apo mashtrim? Pas çdo përgjigjeje shpjegohen shenjat. |
 | **Udhëzimet** | Këshilla për familjet dhe për bizneset e vogla. Udhëzimet e plota shënohen “së shpejti”. |
+| **Çfarë po vjen** | Lajme në shqip, kanali në YouTube (videot me AI shënohen qartë), trendet, viruset, mjetet me kod të hapur dhe udhëzimet e konfigurimit. |
 | **Ndihmë** | Protokolli i urgjencës kur hakohet një llogari dhe kanalet e kontaktit. |
 
 **Privatësia:** mjetet punojnë vetëm në shfletues. Asgjë nuk dërgohet në internet dhe faqja nuk ka gjurmues ose cookies.
