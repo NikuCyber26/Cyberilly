@@ -353,6 +353,25 @@ faqe('bizneset', 'Siguria për bizneset e vogla: udhëzime hap pas hapi', 'Kopje
      'Shtatë fusha që mbrojnë një biznes të vogël nga shumica e sulmeve, të shpjeguara thjesht dhe hap pas hapi.',
      trupi, permbajtja=[('kopjet', 'Kopjet rezervë'), ('qasja', 'Qasja'), ('faturat', 'Faturat e rreme'), ('pajisjet', 'Pajisjet'), ('faqja-web', 'Faqja web'), ('incidenti', 'Incidenti'), ('ekipi', 'Ekipi')])
 
+# ---------------------------------------------------------------- KANALI (videot e Cyberilly)
+# Shtoni videot e reja në fillim të listës: (skedari në assets/video/ pa .mp4, titulli, përshkrimi, lidhja në YouTube ose '')
+VIDEOT = [
+ ('reel-mashtrim-apo-jo', 'Mashtrim apo jo?', 'Një SMS «nga posta» kërkon 1,99 € për pakon tuaj. Keni 5 sekonda të vendosni, pastaj shihni 3 shenjat që e tradhtojnë mashtrimin.', ''),
+ ('reel-whatsapp-dy-hapa', 'Mbyllni derën e WhatsApp-it', 'Verifikimi me dy hapa në WhatsApp, në një minutë: ku ndodhet në cilësime dhe pse ju mbron kur dikush ju kërkon «kodin me 6 shifra».', ''),
+ ('reel-fjalekalimi-123456', '23,2 milionë llogari me «123456»', 'Çfarë gjeti Qendra Kombëtare e Sigurisë Kibernetike e Britanisë te fjalëkalimet e rrjedhura, dhe si krijoni një fjalëkalim të fortë që e mbani mend.', ''),
+]
+trupi = '''<p>Videot tona janë të shkurtra, në shqip dhe me shembuj nga jeta e përditshme: një SMS i dyshimtë, një kod që nuk duhet ta jepni, një fjalëkalim që gjendet në një sekondë. Animacionet dhe muzika krijohen nga Cyberilly me ndihmën e AI; nuk përdorim zëra ose fytyra të njerëzve të vërtetë.</p>
+<p><a class="butoni-shkarkimit" href="https://www.youtube.com/@Cyberilly" target="_blank" rel="noopener">Ndiqni kanalin në YouTube ↗</a> <a class="butoni-shkarkimit" href="https://www.instagram.com/cyberilly.al/" target="_blank" rel="noopener">Instagram ↗</a></p>
+<div class="videot">
+''' + '\n'.join(f'''<figure class="video-karta" id="{f}">
+    <video controls preload="none" playsinline poster="../assets/video/{f}.jpg" width="720" height="1280"><source src="../assets/video/{f}.mp4" type="video/mp4"></video>
+    <figcaption><strong>{t}</strong><span>{d}</span><small>Krijuar me ndihmën e AI · animacion dhe muzikë origjinale{(' · <a href="' + yt + '" target="_blank" rel="noopener">në YouTube ↗</a>') if yt else ''}</small></figcaption>
+</figure>''' for f, t, d, yt in VIDEOT) + '\n</div>'
+faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 'Video të shkurtra në shqip për mashtrimet, fjalëkalimet dhe llogaritë: shikojini këtu ose në kanalin e Cyberilly në YouTube.',
+     'Kanali', 'VIDEO', 'Kanali i <span class="gradient-teksti">Cyberilly</span>',
+     'Video të shkurtra që shpjegojnë sigurinë me shembuj nga jeta e përditshme. Çdo video e krijuar me ndihmën e AI shënohet qartë.',
+     trupi)
+
 # ---------------------------------------------------------------- kartat në kreu dhe sitemap
 idx = (REPO / 'index.html').read_text(encoding='utf-8')
 def live(tag, href, tekst, pershkrim=None):
@@ -367,6 +386,7 @@ def live(tag, href, tekst, pershkrim=None):
 live('VIRUSET', 'viruset/', 'Tani në faqe: njihni viruset', 'Llojet e viruseve, si funksionojnë dhe si përhapen, si i dalloni dhe si i hiqni. Me grafika të thjeshta; shpjegimi me zë vjen me videot.')
 live('KOD I HAPUR', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
 live('KONFIGURIMI', 'konfigurimi/', 'Tani në faqe: udhëzimet')
+live('YOUTUBE', 'kanali/', 'Tani në faqe: shikoni videot')
 if 'kuriozitete/' not in idx:
     karta_kur = '''                    <article class="karta udhezimi shfaq">
                         <p class="udhezimi-tag">KURIOZITETE</p>
@@ -383,7 +403,7 @@ if '<link rel="canonical"' not in idx:
 idx = idx.replace('<meta property="og:image" content="assets/img/og-cyberilly.jpg">', f'<meta property="og:image" content="{BAZA}assets/img/og-cyberilly.jpg">\n    <meta property="og:url" content="{BAZA}">')
 (REPO / 'index.html').write_text(idx, encoding='utf-8')
 
-faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
+faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset', 'kanali')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
     f'  <url><loc>{BAZA}{f}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for f in faqet) + '</urlset>\n'
 (REPO / 'sitemap.xml').write_text(xml, encoding='utf-8')

@@ -169,3 +169,10 @@
 .mjeti-fillo { border-color: var(--theksi); box-shadow: 0 0 0 1px var(--theksi) inset; }
 .hapat-fillo { padding-left: 1.3rem; margin: .8rem 0 1rem; }
 .hapat-fillo li { margin-bottom: .6rem; line-height: 1.6; }
+.videot { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.4rem; margin: 2rem 0; }
+.video-karta { margin: 0; background: rgba(255,255,255,.03); border: 1px solid var(--vija); border-radius: 18px; overflow: hidden; }
+.video-karta video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; background: #050b1c; }
+.video-karta figcaption { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .45rem; font-family: var(--shkronja); }
+.video-karta strong { font-family: var(--shkronja-titujsh); color: #fff; font-size: 1.05rem; }
+.video-karta span { color: var(--teksti-zbehte); font-size: .92rem; line-height: 1.5; }
+.video-karta small { font-family: var(--shkronja-kodi); font-size: .7rem; color: var(--theksi); letter-spacing: .04em; }
