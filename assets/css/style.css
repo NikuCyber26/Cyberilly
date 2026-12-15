@@ -618,6 +618,9 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
 .fundi { border-top: 1px solid var(--vija); padding: 3.5rem 0 2.5rem; background: rgba(0, 8, 26, .7); text-align: center; }
 .fundi-brenda { display: flex; flex-direction: column; align-items: center; gap: .3rem; }
 .fundi-moto { font-family: var(--shkronja-titujsh); color: var(--teksti-zbehte); margin: .8rem 0 1rem; letter-spacing: .04em; }
+.fundi-rrjetet { font-family: var(--shkronja-titujsh); letter-spacing: .06em; margin-bottom: .4rem; }
+.fundi-rrjetet a { color: var(--theksi); text-decoration: none; }
+.fundi-rrjetet a:hover { text-decoration: underline; }
 .fundi-autori { font-size: .92rem; color: var(--teksti-zbehte); }
 .fundi-kodi { margin-top: .6rem; opacity: .7; }
 

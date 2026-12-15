@@ -1,0 +1,32 @@
+# Përditësimi automatik i Cyberilly (2 herë në ditë)
+
+Ky udhëzim është për detyrën e planifikuar që shton një lajm dhe një kuriozitet në faqe, në mëngjes dhe në mbrëmje. Faqja del direkt, pa miratim nga pronari, ndaj saktësia është rregulli i parë.
+
+## Tema
+
+Vetëm teknologji dhe siguri kibernetike, me fokus te përdoruesi i thjeshtë, familjet dhe bizneset e vogla: mashtrime, rrjedhje të dhënash, dobësi në aplikacione që përdoren shumë (WhatsApp, Android, iPhone, Chrome, Windows, banka), këshilla nga institucionet. Pa politikë, pa thashetheme, pa lajme pa burim.
+
+## Burimet e pranuara
+
+BleepingComputer, The Hacker News, Security Affairs, The Record, Krebs on Security, SecurityWeek, Help Net Security, Dark Reading, Wired, Ars Technica, TechCrunch, BBC Technology, Reuters Technology, si dhe burimet zyrtare: CISA, NCSC (UK), ENISA, Europol, AKCESK (Shqipëri), blogjet zyrtare të Google, Microsoft, Apple, Meta, WhatsApp. Një lajm hyn vetëm nëse e konfirmon një burim i tillë. Mos shpik asnjë fakt, numër, datë apo citim: çdo gjë që shkruan duhet ta kesh lexuar te burimi.
+
+## Hapat
+
+1. `git pull` në `main`. Lexo `tools/lajme_gen.py` (lista `LAJMET`) dhe `tools/faqet_gen.py` (lista `KUR`) që të mos përsëritësh diçka që është publikuar tashmë.
+2. **Lajmi:** gjej lajmin më të rëndësishëm të 24–48 orëve të fundit për përdoruesin e thjeshtë. Lexoje te burimi. Shtoje si `dict(...)` në **fillim** të `LAJMET`, me të njëjtat fusha si lajmet e tjera (`slug`, `foto`, `kredi`, `shkurt`, `etiketa`, `shtegu`, `data_iso`, `data_burimit`, `titulli`, `titulli_kartes`, `pershkrimi`, `hyrja`, `burimi`, `trupi`, `veprimi`) plus `publikuar='16 dhjetor 2026'` (data e sotme, me muajin në shqip).
+3. **Foto:** një foto falas nga Unsplash që përshtatet me temën, kurrë foto e burimit të lajmit. Shkarkoje me `curl -L "https://unsplash.com/photos/<ID>/download?force=true"`, preje në 1200×630 JPEG me Pillow, ruaje te `assets/img/lajme/`. Te `kredi` vendos emrin e fotografit, lidhjen e profilit dhe lidhjen e fotos.
+4. **Kurioziteti:** një fakt i vërtetë, interesant dhe i verifikueshëm nga historia ose aktualiteti i sigurisë kibernetike, me burim serioz. Shtoje te `KUR` si `('viti', 'titulli', 'teksti', 'emri i burimit', 'url')`, duke ruajtur rendin sipas vitit.
+5. Ndërto faqet, në këtë radhë: `python3 tools/lajme_gen.py && python3 tools/faqet_gen.py`.
+6. Kontrollo: `git diff --stat`; hap faqen e re me Playwright dhe sigurohu që titulli, foto dhe burimi duken; kërko gabime drejtshkrimi.
+7. Commit në `main` me mesazh në shqip (p.sh. «Lajm: … · Kuriozitet: …») dhe `git push origin main`. Pas 1–2 minutash kontrollo që faqja e re hapet në https://nikucyber26.github.io/Cyberilly/.
+
+## Si shkruhet
+
+- Zëri i kompanisë («ne», «Cyberilly») dhe lexuesi në «ju». Shqip i ngrohtë, i thjeshtë, për të gjitha moshat, pa fjalë të huaja të panevojshme. Kontrollo drejtshkrimin me kujdes.
+- Struktura: hyrja, «Në pak fjalë» (3 pika), çfarë ndodhi, kë prek, «Çfarë të bëni» (3–5 hapa konkretë), burimi.
+- Pa frikë të tepruar dhe pa pretendime që burimi nuk i bën. Nëse diçka nuk dihet, thuaje.
+- Mos përmend kurrë që teksti është shkruar automatikisht dhe mos vendos të dhëna personale të askujt.
+
+## Nëse nuk ka lajm të mirë
+
+Më mirë asnjë lajm sesa një lajm i dobët ose i pakonfirmuar. Në atë rast shto vetëm kuriozitetin.

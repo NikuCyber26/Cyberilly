@@ -1,0 +1,294 @@
+# Ndërton faqet e lajmeve të Cyberilly (lajme/*.html, lajme/index.html) dhe seksionin e lajmeve në kreu
+import re, html, pathlib
+import sys; sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
+from common import *
+PUBLIKUAR = '15 dhjetor 2026'
+
+LAJMET = [
+dict(
+ slug='wizz-air-rrjedhje-te-dhenash', foto='wizz-air-rrjedhje.jpg',
+ kredi=('felirbe','https://unsplash.com/@felirbe','https://unsplash.com/photos/airplane-window-uvlvl0XqQl0'),
+ shkurt=['Janë prekur adresat e email-it dhe fjalëkalimet në formë «hash», jo vetë fjalëkalimet.','Sipas kompanisë, të dhënat e kartave të pagesës nuk janë prekur.','Ndryshoni fjalëkalimin te Wizz Air dhe kudo ku keni përdorur të njëjtin fjalëkalim.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ data_iso='2026-12-15', data_burimit='12 dhjetor 2026',
+ titulli='Wizz Air: dikush hyri te email-et dhe fjalëkalimet e koduara të klientëve. Ndryshoni fjalëkalimin',
+ titulli_kartes='Rrjedhje të dhënash te Wizz Air: ndryshoni fjalëkalimin',
+ pershkrimi='Wizz Air konfirmoi se një palë e paautorizuar hyri te email-et e klientëve dhe te fjalëkalimet në formë të koduar. Ja çfarë duhet të bëni nëse keni llogari.',
+ hyrja='Wizz Air, linja ajrore me çmime të ulëta që e përdorin edhe shumë shqiptarë, i ka njoftuar klientët se më 10 dhjetor 2026 zbuloi një qasje të paautorizuar te <strong>adresat e email-it</strong> të llogarive dhe te <strong>fjalëkalimet në formë të koduar</strong>.',
+ burimi=dict(emri='Security Affairs', titulli="Ryanair Wasn't Alone: Wizz Air and Jet2 Confirm Data Breaches", autori='Pierluigi Paganini', url='https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html',
+   tjeter=('Ynetnews', 'https://www.ynetnews.com/article/s1u00fg5xqg')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Në njoftimin që u dërgoi klientëve të prekur, Wizz Air shkruan se më 10 dhjetor zbuloi që një palë e tretë e paautorizuar kishte pasur qasje te adresa e email-it e lidhur me llogarinë në wizzair.com dhe te një «varg karakteresh i krijuar nga fjalëkalimi juaj me një proces matematikor njëdrejtimësh», pra te <em>hash</em>-i i fjalëkalimit.</p>
+<p>Sipas kompanisë, vetë fjalëkalimet dhe të dhënat e kartave të pagesës nuk janë prekur. Wizz Air thotë se e ndaloi qasjen, siguroi sistemin dhe njoftoi autoritetet përkatëse. Sa klientë janë prekur nuk është bërë publike.</p>
+<p>Njoftimin e Wizz Air nuk e gjetëm të publikuar në faqen e kompanisë; e citojmë ashtu siç e ka botuar Security Affairs.</p>
+
+<h2>Çfarë është një «hash» dhe pse duhet ta ndryshoni fjalëkalimin</h2>
+<p>Faqet serioze nuk e ruajnë fjalëkalimin tuaj ashtu siç e shkruani. E kthejnë në një varg karakteresh që nuk kthehet dot mbrapsht drejtpërdrejt. Por sulmuesit mund të provojnë miliona fjalëkalime të zakonshme në kompjuterët e tyre, derisa njëri prej tyre të japë të njëjtin hash. Sa më i thjeshtë fjalëkalimi, aq më shpejt gjendet. Wizz Air nuk ka treguar si ishin mbrojtur këto hash-e.</p>
+<p>Rreziku më i madh është për ata që e përdorin <strong>të njëjtin fjalëkalim</strong> edhe për email-in, rrjetet sociale apo bankën.</p>
+
+<h2>Kujdes nga email-et «nga Wizz Air»</h2>
+<p>Tani që sulmuesit kanë adresat e email-it të klientëve, presim mesazhe false në emër të kompanisë: «rimbursim», «problem me rezervimin», «konfirmoni llogarinë». Edhe vetë Wizz Air i paralajmëroi klientët se email-et ose SMS-të që duken sikur vijnë prej saj mund të jenë mashtrim. Hyni në llogari vetëm duke shkruar vetë adresën e faqes, ose nga aplikacioni zyrtar.</p>
+
+<h2>Nuk lidhet me rastin e Ryanair</h2>
+<p>Këto ditë njoftuan rrjedhje të dhënash edhe Ryanair dhe Jet2, të lidhura me platformën e pagesave Apexx. Sipas raportimeve, nuk ka asnjë lidhje të konfirmuar mes rastit të Wizz Air dhe atyre të Ryanair e Jet2.</p>
+''',
+ veprimi=['Ndryshoni fjalëkalimin te Wizz Air, nga faqja ose aplikacioni zyrtar, jo nga lidhjet në email.', 'Nëse të njëjtin fjalëkalim e keni përdorur diku tjetër, ndryshojeni edhe atje, duke filluar nga email-i.', 'Përdorni një menaxher fjalëkalimesh, që çdo llogari të ketë fjalëkalimin e vet.', 'Aktivizoni verifikimin me dy hapa në email dhe në llogaritë e rëndësishme.', 'Mos klikoni lidhje në mesazhe për «rimbursime» ose «probleme me rezervimin». Kontrolloni vetë në aplikacion.'],
+),
+dict(
+ slug='whatsapp-dobesi-adresa-ip', foto='whatsapp-dobesi-ip.jpg',
+ kredi=('Jonas Leupe','https://unsplash.com/@jonasleupe','https://unsplash.com/photos/person-holding-black-android-smartphone-wK-elt11pF0'),
+ shkurt=['Prek WhatsApp dhe WhatsApp Business për Android, para versionit 2.26.17.4.','Një mesazh i përgatitur posaçërisht mund t\'i zbulonte sulmuesit adresën IP të telefonit tuaj.','Mjafton ta përditësoni aplikacionin nga Google Play.'], etiketa='WHATSAPP', shtegu='WhatsApp',
+ data_iso='2026-12-15', data_burimit='9 dhjetor 2026', data_ne_burim='përditësimi i nëntorit 2026',
+ titulli='Një dobësi në WhatsApp për Android zbulonte adresën IP: përditësoni aplikacionin',
+ titulli_kartes='Dobësi në WhatsApp për Android: përditësoni tani',
+ pershkrimi='Një mesazh i përgatitur posaçërisht mund të zbulonte adresën IP të telefonit tuaj. WhatsApp e ka rregulluar në versionin 2.26.17.4. Ja çfarë duhet të bëni.',
+ hyrja='WhatsApp ka rregulluar një dobësi në aplikacionin për Android që mund t\'i tregonte një sulmuesi <strong>adresën IP</strong> të telefonit tuaj, vetëm duke ju dërguar një mesazh të përgatitur posaçërisht. Më 9 dhjetor, agjencia amerikane e sigurisë kibernetike (CISA) e futi këtë dobësi në listën e atyre që dihet se po shfrytëzohen.',
+ burimi=dict(emri='WhatsApp, këshillat e sigurisë', titulli='WhatsApp Security Advisories 2026 (November Update)', autori='Ekipi i sigurisë së WhatsApp', url='https://www.whatsapp.com/security/advisories/2026',
+   tjeter=('Gridinsoft, Brendan Smith', 'https://blog.gridinsoft.com/whatsapp-android-ip-address-cve-2026-23871/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Dobësia ka kodin <strong>CVE-2026-23871</strong>. Sipas WhatsApp, aplikacioni nuk i kontrollonte plotësisht lidhjet e jashtme në mesazhet që vijnë si përgjigje nga reklamat «Click to WhatsApp», pra reklamat në Facebook ose Instagram që hapin një bisedë në WhatsApp. Një sulmues mund të përgatiste një mesazh të tillë me media nga një server i tij. Kur mesazhi shfaqej në bisedë, telefoni mund t\'i zbulonte atij serveri adresën IP.</p>
+<p>WhatsApp shkruan se kjo mund të jetë keqpërdorur bashkë me disa mesazhe spam. Në këshillën e saj nuk thuhet që përdoruesi duhej të klikonte diçka: mjaftonte që mesazhi të shfaqej në bisedë.</p>
+
+<h2>Pse ka rëndësi adresa IP</h2>
+<p>Adresa IP nuk u jep sulmuesve mesazhet, fotot apo fjalëkalimet tuaja. Por ajo tregon afërsisht qytetin ose zonën ku ndodheni dhe kompaninë që ju jep internetin. Për mashtruesit dhe për ata që ndjekin dikë, kjo është një pikënisje: për mesazhe më bindëse, për sulme të tjera ose për të ditur ku jeni.</p>
+
+<h2>Kush preket</h2>
+<ul>
+<li>WhatsApp për Android, para versionit 2.26.17.4</li>
+<li>WhatsApp Business për Android, para versionit 2.26.17.4</li>
+</ul>
+<p>Këshilla e WhatsApp përmend vetëm versionet për Android; aplikacioni për iPhone nuk përmendet.</p>
+
+<h2>Pse po flitet tani</h2>
+<p>WhatsApp e publikoi rregullimin në përditësimin e saj të nëntorit. Më 9 dhjetor, CISA e shtoi dobësinë në katalogun e saj të dobësive që dihet se po shfrytëzohen. Kur një dobësi futet në këtë listë, do të thotë se sulmuesit e kanë përdorur tashmë në praktikë. Prandaj, nëse përditësimet automatike në telefonin tuaj janë të fikura, tani është koha t\'i ndizni.</p>
+''',
+ veprimi=['Hapni Google Play, kërkoni WhatsApp dhe shtypni «Përditëso» nëse ju del.', 'Bëni të njëjtën gjë për WhatsApp Business, nëse e përdorni.', 'Kontrolloni versionin te Cilësimet › Ndihma › Informacioni i aplikacionit: duhet të jetë 2.26.17.4 ose më i ri (emrat mund të ndryshojnë pak sipas versionit).', 'Aktivizoni përditësimet automatike në Google Play.', 'Mos u përgjigjni mesazheve-reklamë nga numra të panjohur dhe raportojini si spam.'],
+),
+dict(
+ slug='google-mashtrimet-e-festave', foto='google-mashtrimet-festave.jpg',
+ kredi=('rupixen','https://unsplash.com/@rupixen','https://unsplash.com/photos/person-using-laptop-computer-holding-card-Q59HmzK38eQ'),
+ shkurt=['Mashtruesit po përdorin AI për dyqane false, mesazhe me kode QR dhe video «deepfake».','Një video-telefonatë nuk vërteton më se personi është ai që thotë.','Mos jepni kurrë kode verifikimi dhe shkoni vetë te faqet zyrtare.'], etiketa='MASHTRIME',
+ data_iso='2026-12-15', data_burimit='10 dhjetor 2026',
+ titulli='Google: 5 mashtrimet që po shtohen këto festa, nga dyqanet false te videot «deepfake»',
+ titulli_kartes='5 mashtrimet që po shtohen këto festa, sipas Google',
+ pershkrimi='Google paralajmëron për mashtrime me kode QR, dashuri false me video «deepfake», numra të rremë ndihme dhe dyqane false festash. Ja si i dalloni.',
+ hyrja='Ekipet e sigurisë së Google kanë publikuar paralajmërimin e tyre të fundit për mashtrimet online. Mashtruesit po përdorin inteligjencën artificiale për të krijuar dyqane false, për të folur me viktimat si «të dashur» dhe madje për t\'u shfaqur në video me fytyrën e dikujt tjetër.',
+ burimi=dict(emri='Google · The Keyword', titulli='Our latest fraud and scams advisory', autori='Laurie Richardson (Vice President, Trust & Safety, Google)', url='https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/'),
+ trupi='''
+<h2>1. Mesazhe nga «banka» me kod QR</h2>
+<p>Mashtruesit krijojnë profile false biznesi në aplikacionet e mesazheve dhe dërgojnë mesazhe urgjente për «kredi bankare» ose detyrime të papaguara, me një kod QR bashkë. Kur e skanoni kodin ose hapni lidhjen, në telefon mund të futet një program që regjistron çfarë shkruani dhe shfaq dritare false të bankës për t\'ju vjedhur hyrjen.</p>
+<p><strong>Si mbroheni:</strong> asnjë bankë apo operator i vërtetë nuk ju kërkon të skanoni një kod QR nga një mesazh i papritur për të «siguruar» llogarinë. Aty ku mundeni, kaloni te <em>passkey</em>-t (çelësat e hyrjes).</p>
+
+<h2>2. Dashuri false dhe video «deepfake»</h2>
+<p>Rrjete mashtruesish përdorin AI për të shkruar mesazhe të personalizuara për javë të tëra, duke përdorur moshën, punën dhe familjen e viktimës. Kur viktima kërkon një video-telefonatë, ata përdorin programe që ndërrojnë fytyrën dhe zërin në kohë reale, për t\'u dukur si personi i rremë.</p>
+<p><strong>Si mbroheni:</strong> sipas Google, një video-telefonatë e shkurtër <strong>nuk është më provë</strong> se dikush është ai që thotë. Ndërpriteni bisedën nëse ju shtyjnë të kaloni në një aplikacion tjetër, të ndani ekranin ose të dërgoni para për «investime».</p>
+
+<h2>3. Numra të rremë të shërbimit të klientit</h2>
+<p>Kur anulohet një fluturim, bllokohet një llogari banke ose vonon një pako, njerëzit kërkojnë në internet numrin e ndihmës. Mashtruesit fusin numra të rremë në faqe të hakuara, në forume dhe në dokumente PDF të fshehura.</p>
+<p><strong>Si mbroheni:</strong> merrni numrin vetëm nga faqja ose aplikacioni zyrtar i kompanisë. Një punonjës i vërtetë nuk ju kërkon kurrë të instaloni program për kontroll nga larg, të blini karta dhuratë ose t\'i jepni kodin e verifikimit në telefon.</p>
+
+<h2>4. Karta juaj në telefonin e dikujt tjetër</h2>
+<p>Faqe false të postës ose të pagesave mbledhin të dhënat e kartës dhe kodin e verifikimit nga banka. Me atë kod, mashtruesi e shton kartën tuaj në portofolin dixhital të telefonit të tij dhe paguan me të në dyqane.</p>
+<p><strong>Si mbroheni:</strong> mos e jepni kurrë kodin njëpërdorimësh (OTP) dhe mos e shkruani në një lidhje që ju erdhi papritur me SMS, email ose telefon.</p>
+
+<h2>5. Mashtrimet e festave</h2>
+<p>Në këtë periudhë, të njëjtat grupe kalojnë te mashtrimet sezonale: dyqane online false për dhuratat më të kërkuara, të ndërtuara shpejt me AI; njoftime false për pako me kod QR; dhe mesazhe që hiqen si zyra e tatimeve ose si kompania që paguan rrogat, për të vjedhur hyrjet dhe rimbursimet.</p>
+<p><strong>Si mbroheni:</strong> shkoni vetë te faqja zyrtare e dyqanit, e korrierit ose e institucionit, në vend që të klikoni lidhje nga mesazhe urgjente. Para se të dhuroni për një fushatë bamirësie, verifikoni organizatën.</p>
+
+<h2>Çfarë thotë Google për veten</h2>
+<p>Google thotë se, pas një padie që ngriti në qershor 2026 bashkë me autoritetet amerikane kundër një rrjeti mashtrimi, u mbyllën mijëra faqe mashtruese dhe ekspozimi ndaj këtyre mesazheve ra me mbi 40%. Këto janë shifra të vetë Google. Kompania përmend edhe mbrojtjet e saj në Android, Gmail, Chrome dhe Google Messages, si zbulimin e mashtrimeve dhe Safe Browsing.</p>
+''',
+ veprimi=['Mos skanoni kode QR nga mesazhe të papritura.', 'Mos ia jepni askujt kodin e verifikimit, as «bankës» në telefon.', 'Numrat e ndihmës merrini vetëm nga faqja ose aplikacioni zyrtar.', 'Një video-telefonatë nuk vërteton se personi është i vërtetë.', 'Aktivizoni passkey-t aty ku ofrohen.'],
+),
+dict(
+ slug='whatsapp-scam-alert', foto='whatsapp-scam-alert.jpg',
+ kredi=('Brett Wharton','https://unsplash.com/@brettwharton','https://unsplash.com/photos/hand-holding-a-smartphone-displaying-a-text-message-conversation-vMuA-OoDReo'),
+ shkurt=['Scam Alert ndalon bisedat e dyshimta nga numra të panjohur dhe ju paralajmëron.','Kontrolli bëhet vetëm në telefonin tuaj; mesazhet mbeten të enkriptuara.','Fillimisht vjen në vendet anglishtfolëse; për gjuhët e tjera pritet vitin e ardhshëm.'], etiketa='WHATSAPP', shtegu='WhatsApp',
+ data_iso='2026-12-15', data_burimit='8 dhjetor 2026',
+ titulli='WhatsApp do t\'ju paralajmërojë kur një i panjohur përpiqet t\'ju mashtrojë',
+ titulli_kartes='WhatsApp do t\'ju paralajmërojë për mashtrimet',
+ pershkrimi='WhatsApp ka nisur Scam Alert, një veçori që ndalon bisedat e dyshimta nga numra të panjohur dhe ju paralajmëron. Ja si funksionon dhe kur vjen.',
+ hyrja='WhatsApp ka nisur të shpërndajë <strong>Scam Alert</strong>, një veçori e re që ju paralajmëron kur një mesazh nga dikush që nuk e njihni mund të jetë mashtrim. Kontrolli bëhet vetëm në telefonin tuaj dhe mesazhet mbeten të enkriptuara.',
+ burimi=dict(emri='Blogu zyrtar i WhatsApp', titulli='Scam Alert: your new scam-spotting sidekick', autori='WhatsApp', url='https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick',
+   tjeter=('The Hacker News, Ravie Lakshmanan', 'https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Më 8 dhjetor 2026, WhatsApp njoftoi se po nis Scam Alert, një veçori që e aktivizoni vetë. Kur ju shkruan një numër që nuk e keni në kontakte dhe mesazhi duket si mashtrim, <strong>biseda ndalet</strong> dhe ju shfaqet një paralajmërim me më shumë informacion: për shembull, nga cili vend po ju shkruan personi dhe nëse keni grupe të përbashkëta me të.</p>
+<p>Pastaj vendosni ju: e <strong>bllokoni dhe e raportoni</strong> bisedën, ose e shënoni si bisedë që doni ta vazhdoni. Nëse paralajmërimi del gabimisht, bisedën mund ta shënoni si të besueshme.</p>
+<p>Si shembuj mashtrimi, vetë WhatsApp përmend një numër të rastësishëm që premton para të lehta, ose një mesazh që thotë se një pako që nuk e keni porositur është bllokuar derisa të paguani një tarifë.</p>
+
+<h2>Po privatësia?</h2>
+<ul>
+<li>Scam Alert punon <strong>tërësisht në telefonin tuaj</strong>.</li>
+<li>Mesazhet mbeten të mbrojtura me enkriptim nga skaji në skaj: sipas WhatsApp, askush jashtë bisedës, as vetë WhatsApp, nuk mund t\'i lexojë.</li>
+<li>Sipas inxhinierëve të Meta, asnjë përmbajtje nuk i dërgohet automatikisht WhatsApp-it, Meta-s apo palëve të treta.</li>
+<li>Personi që ju shkruan <strong>nuk e sheh</strong> paralajmërimin.</li>
+</ul>
+
+<h2>Kur vjen në Shqipëri?</h2>
+<p>WhatsApp po e nis fillimisht në vendet ku flitet gjerësisht anglisht dhe thotë se do ta zgjerojë në gjuhë të tjera vitin e ardhshëm. Pra, në telefonat në shqip mund të mos e shihni ende. Nëse keni të afërm që jetojnë në vende anglishtfolëse, tregojuni për të.</p>
+<p>Për ta aktivizuar, kur t\'ju vijë: <strong>Cilësimet › Llogaria › Scam Alert</strong> (në anglisht: Settings › Account › Scam Alert).</p>
+''',
+ veprimi=['Kontrolloni te Cilësimet › Llogaria nëse e keni Scam Alert, dhe aktivizojeni.', 'Aktivizoni verifikimin me dy hapa te Cilësimet › Llogaria. WhatsApp e rekomandon si mbrojtje shtesë.', 'Te privatësia, zgjidhni kush mund t\'ju shtojë në grupe dhe heshtni thirrjet nga numra të panjohur.', 'Mos klikoni lidhje nga numra të panjohur dhe mos ia jepni askujt kodin 6-shifror të WhatsApp.'],
+),
+dict(
+ slug='sim-swap-numri-i-telefonit', foto='sim-swap.jpg',
+ kredi=('User_Pascal','https://unsplash.com/@user_pascal','https://unsplash.com/photos/a-blue-sim-card-sits-on-a-dark-surface-fcYNLhYAd5k'),
+ shkurt=['Mashtruesit bindin operatorin ta kalojë numrin tuaj në një kartë SIM që e kontrollojnë ata.','Kështu marrin kodet e bankës dhe të email-it që ju vijnë me SMS.','Mbrohuni me passkey ose me aplikacion autentifikimi, dhe telefononi menjëherë operatorin nëse telefoni mbetet papritur pa sinjal.'], etiketa='TELEFONI',
+ data_iso='2026-12-15', data_burimit='8 dhjetor 2026',
+ titulli='Mashtruesit po «vjedhin» numrin e telefonit: si funksionon SIM swap dhe si mbroheni',
+ titulli_kartes='Si e vjedhin mashtruesit numrin e telefonit tuaj',
+ pershkrimi='Qendra Kombëtare e Sigurisë Kibernetike e Britanisë shpjegon si mashtruesit e kalojnë numrin tuaj në kartën e tyre SIM, për të marrë kodet e bankës dhe të email-it.',
+ hyrja='Qendra Kombëtare e Sigurisë Kibernetike e Britanisë së Madhe (NCSC) paralajmëron për një mashtrim që nuk kërkon as që ju të klikoni diçka. Mashtruesit e kalojnë numrin tuaj të telefonit në një kartë SIM ose eSIM që e kontrollojnë ata, dhe kështu marrin kodet që banka dhe email-i jua dërgojnë me SMS.',
+ burimi=dict(emri='NCSC, Qendra Kombëtare e Sigurisë Kibernetike (Mbretëria e Bashkuar)', titulli='SIM swap fraud: how criminals use phone numbers to access your online accounts', autori='Caz M (NCSC Telecoms Security Consultant)', url='https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts'),
+ trupi='''
+<h2>Si funksionon</h2>
+<p>Kalimi i numrit në një kartë të re është një shërbim i zakonshëm i operatorëve, për shembull kur humbni telefonin. Mashtruesit e keqpërdorin këtë proces: <strong>hiqen si ju</strong> te operatori, duke përdorur të dhëna personale që i kanë marrë nga mashtrime të tjera, nga rrjedhje të dhënash ose nga ato që ndani në rrjetet sociale. NCSC përmend edhe sulme ndaj vetë operatorëve.</p>
+
+<h2>Pse është kaq e rrezikshme</h2>
+<p>Kur e kontrollojnë numrin tuaj, mashtruesit marrin thirrjet dhe SMS-të tuaja: kodet njëpërdorimëshe, kodet e verifikimit me dy hapa, mesazhet për rivendosjen e fjalëkalimit dhe njoftimet e bankës. Kështu mund të hyjnë në email, në bankë dhe në rrjetet sociale, të ndryshojnë fjalëkalimet, të miratojnë pagesa dhe t\'ju bllokojnë jashtë llogarive tuaja.</p>
+<p>NCSC thekson veçanërisht <strong>email-in</strong>: kur merret email-i, shpesh merren pas tij edhe shumë llogari të tjera.</p>
+
+<h2>Shenjat paralajmëruese</h2>
+<ul>
+<li>Ju vjen njoftim për ndryshim të kartës SIM që nuk e keni kërkuar.</li>
+<li>Telefoni papritur mbetet pa sinjal ose shfaq «Vetëm SOS», aty ku zakonisht keni rrjet.</li>
+<li>Nuk ju vijnë thirrjet ose mesazhet që prisni.</li>
+<li>Ju vijnë njoftime për ndryshim fjalëkalimi në shërbime ku nuk keni provuar të hyni.</li>
+<li>Dilni papritur nga llogaritë tuaja online.</li>
+</ul>
+
+<h2>Si mbroheni</h2>
+<ul>
+<li><strong>Përdorni passkey-t</strong> (çelësat e hyrjes) aty ku ofrohen. Ato ruhen në pajisjet tuaja dhe nuk dërgohen me SMS, ndaj nuk vidhen me numrin.</li>
+<li>Për verifikimin me dy hapa, zgjidhni një <strong>aplikacion autentifikimi</strong> në vend të kodeve me SMS.</li>
+<li>Përdorni fjalëkalime të ndryshme për llogaritë e rëndësishme, me ndihmën e një menaxheri fjalëkalimesh.</li>
+<li>Kujdes me të dhënat personale që ndani online.</li>
+<li>Mos ia jepni kurrë kodet e sigurisë dikujt që ju kontakton papritur.</li>
+<li>Nëse nuk i bëni dot të gjitha menjëherë, filloni me <strong>bankën dhe email-in</strong>.</li>
+</ul>
+<p>Një sqarim i rëndësishëm nga NCSC: verifikimi me kod në SMS është ende <strong>më i sigurt se vetëm fjalëkalimi</strong>. Mos e çaktivizoni; kur të mundeni, kaloni te passkey-t ose te aplikacioni.</p>
+<p><strong>Këshilla jonë:</strong> pyesni operatorin tuaj celular nëse ofron një fjalëkalim ose PIN shtesë para çdo ndryshimi të kartës SIM. Udhëzimi është britanik, por mashtrimi funksionon njësoj kudo.</p>
+''',
+ veprimi=['Telefononi menjëherë operatorin dhe thoni se dyshoni për SIM swap.', 'Siguroni llogaritë e rëndësishme, duke filluar nga email-i.', 'Ndryshoni fjalëkalimet e llogarive të prekura.', 'Kontrolloni nëse në llogaritë tuaja janë shtuar pajisje që nuk i njihni.', 'Lajmëroni bankën nëse rrezikohen llogaritë financiare, dhe denoncojeni në polici.'],
+ veprimi_titulli='Nëse mendoni se ju ka ndodhur',
+),
+]
+
+def fjale(s): return len(re.sub('<[^>]+>',' ',s).split())
+def meta_lajmi(l):
+    min_ = max(2, round((fjale(l['trupi'])+fjale(l['hyrja']))/200))
+    return min_
+
+
+def karta(l, rel_lajme, h='h3', rel_img=''):
+    return f'''                    <a class="karta karta-lajmi shfaq" href="{rel_lajme}{l['slug']}.html">
+                        <div class="karta-lajmi-foto"><img src="{rel_img}assets/img/lajme/{l['foto']}" alt="" loading="lazy" width="1200" height="630"></div>
+                        <div class="karta-lajmi-trupi">
+                            <p class="lajmi-meta"><span class="etiketa">{l['etiketa']}</span><span>{l['data_burimit']}</span><span>burimi: {html.escape(l['burimi']['emri'].split(',')[0])}</span></p>
+                            <{h}>{html.escape(l['titulli_kartes'])}</{h}>
+                            <p>{html.escape(l['pershkrimi'])}</p>
+                            <span class="lexo-me-shume">Lexoni lajmin <span aria-hidden="true">→</span></span>
+                        </div>
+                    </a>'''
+
+out = REPO/'lajme'; out.mkdir(exist_ok=True)
+for l in LAJMET:
+    url = f"{BAZA}lajme/{l['slug']}.html"
+    b = l['burimi']
+    tjeter = ''
+    if b.get('tjeter'):
+        tjeter = f'''\n            <p>Raportuar edhe nga: <a href="{b['tjeter'][1]}" target="_blank" rel="noopener">{html.escape(b['tjeter'][0])}</a></p>'''
+    te_tjera = '\n'.join(f'''                <li><a href="{o['slug']}.html">{html.escape(o['titulli_kartes'])}<small>{o['data_burimit']} · {html.escape(o['burimi']['emri'].split(',')[0])}</small></a></li>''' for o in [o for o in LAJMET if o is not l][:4])
+    veprimet = '\n'.join(f'                <li>{v}</li>' for v in l['veprimi'])
+    shkurt = '\n'.join(f'                    <li>{v}</li>' for v in l['shkurt'])
+    faqja = head(l['titulli'], l['pershkrimi'], '../', url, 'lajme/'+l['foto'], 'article', l['data_iso']) + koka_faqes('../') + f'''
+    <main id="kryesore">
+        <article class="artikulli">
+            <header class="artikulli-koka">
+                <p class="shtegu"><a href="../">Kreu</a> / <a href="./">Lajme</a> / {l.get('shtegu', l['etiketa'].capitalize())}</p>
+                <p class="lajmi-meta"><span class="etiketa">{l['etiketa']}</span><span>{l['data_burimit']}</span><span>{meta_lajmi(l)} min lexim</span></p>
+                <h1>{html.escape(l['titulli'])}</h1>
+                <p class="hyrja">{l['hyrja']}</p>
+            </header>
+            <figure class="artikulli-foto">
+                <img src="../assets/img/lajme/{l['foto']}" alt="" width="1200" height="630">
+                <figcaption>Foto: <a href="{l['kredi'][2]}" target="_blank" rel="noopener">{html.escape(l['kredi'][0])}</a> / Unsplash</figcaption>
+            </figure>
+            <aside class="shkurt" aria-label="Në pak fjalë">
+                <p class="kod-etikete">// në pak fjalë</p>
+                <ul>
+{shkurt}
+                </ul>
+            </aside>
+            <div class="artikulli-teksti">
+{l['trupi']}
+            <section class="kutia-veprimit">
+                <h2>{l.get('veprimi_titulli','Çfarë të bëni ju')}</h2>
+                <ol>
+{veprimet}
+                </ol>
+            </section>
+
+            <footer class="kutia-burimit">
+                <p class="kod-etikete">// burimi i lajmit</p>
+                <p><strong>{html.escape(b['emri'])}</strong>: «<a href="{b['url']}" target="_blank" rel="noopener">{html.escape(b['titulli'])}</a>», {l.get('data_ne_burim', l['data_burimit'])}.</p>
+                <p>Autori: {html.escape(b['autori'])}. Burimi është në anglisht; përkthimi dhe përmbledhja janë të Cyberilly. Publikuar te Cyberilly më {l.get('publikuar', PUBLIKUAR)}.</p>{tjeter}
+            </footer>
+            </div>
+
+            <nav class="lajme-te-tjera" aria-label="Lajme të tjera">
+                <h2>Lexoni edhe</h2>
+                <ul>
+{te_tjera}
+                </ul>
+            </nav>
+        </article>
+    </main>
+''' + fundi_faqes('../')
+    (out/f"{l['slug']}.html").write_text(faqja, encoding='utf-8')
+
+kartat = '\n'.join(karta(l, '', 'h2', '../') for l in LAJMET)
+lista = head('Lajmet e sigurisë kibernetike, në shqip', 'Lajmet më të rëndësishme të sigurisë kibernetike nga bota, të shpjeguara shkurt në shqip: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju.', '../', BAZA+'lajme/', 'og-cyberilly.jpg') + koka_faqes('../') + f'''
+    <main id="kryesore">
+        <section class="seksion faqja-lajmeve">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// lajme</p>
+                    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Lajmet e <span class="gradient-teksti">sigurisë</span>, në shqip</h1>
+                    <p class="seksion-hyrja">Lajmet më të rëndësishme nga bota e sigurisë kibernetike, të shpjeguara shkurt: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju. Për çdo lajm tregojmë burimin.</p>
+                </header>
+                <div class="lista-lajmeve">
+{kartat}
+                </div>
+            </div>
+        </section>
+    </main>
+''' + fundi_faqes('../')
+(out/'index.html').write_text(lista, encoding='utf-8')
+
+# Seksioni në kreu
+seksioni = '''        <!-- ===================== LAJME ===================== -->
+        <section class="seksion" id="lajme">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// 05 · lajme</p>
+                    <h2>Lajmet e <span class="gradient-teksti">sigurisë</span></h2>
+                    <p class="seksion-hyrja">Çfarë ndodh në botën e sigurisë kibernetike, e shpjeguar shkurt në shqip: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju. Për çdo lajm tregojmë burimin.</p>
+                </header>
+                <div class="lista-lajmeve">
+''' + '\n'.join(karta(l, 'lajme/') for l in LAJMET[:3]) + '''
+                </div>
+                <p class="te-gjitha-lajmet shfaq"><a class="btn btn-skeleti" href="lajme/">Të gjitha lajmet <span aria-hidden="true">→</span></a></p>
+            </div>
+        </section>
+
+'''
+idx = (REPO/'index.html').read_text(encoding='utf-8')
+idx = re.sub(r'        <!-- ===================== LAJME ===================== -->.*?</section>\n\n', '', idx, flags=re.S)
+anchor = '        <!-- ===================== ÇFARË PO VJEN ===================== -->'
+assert idx.count(anchor) == 1
+idx = idx.replace(anchor, seksioni + anchor)
+(REPO/'index.html').write_text(idx, encoding='utf-8')
+print('gati:', [l['slug'] for l in LAJMET])

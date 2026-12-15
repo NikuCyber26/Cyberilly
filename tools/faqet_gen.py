@@ -1,0 +1,380 @@
+# Ndërton faqet e njohurive: kuriozitete/, viruset/, kod-i-hapur/, konfigurimi/, plus sitemap.xml
+import sys, re, html
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
+from common import *
+
+def m(s):  # shtegu i menysë në telefon/kompjuter
+    return f'<span class="shtegu-menuse">{s}</span>'
+
+def faqe(dosja, titulli, pershkrimi, shtegu, etiketa, h1, hyrja, trupi, permbajtja=None, foto=None, kredi=None, fundi=''):
+    url = f'{BAZA}{dosja}/'
+    tab = ''
+    if permbajtja:
+        tab = '\n            <nav class="permbajtja" aria-label="Përmbajtja">\n' + '\n'.join(
+            f'                <a href="#{a}">{html.escape(t)}</a>' for a, t in permbajtja) + '\n            </nav>'
+    fig = ''
+    if foto:
+        fig = f'''
+            <figure class="artikulli-foto">
+                <img src="../assets/img/{foto}" alt="" width="1200" height="630">
+                <figcaption>Foto: <a href="{kredi[1]}" target="_blank" rel="noopener">{html.escape(kredi[0])}</a> / Unsplash</figcaption>
+            </figure>'''
+    faqja = head(titulli, pershkrimi, '../', url, foto or 'og-cyberilly.jpg') + koka_faqes('../', False) + f'''
+    <main id="kryesore">
+        <article class="artikulli">
+            <header class="artikulli-koka">
+                <p class="shtegu"><a href="../">Kreu</a> / {shtegu}</p>
+                <p class="lajmi-meta"><span class="etiketa">{etiketa}</span><span>përditësuar më 15 dhjetor 2026</span></p>
+                <h1>{h1}</h1>
+                <p class="hyrja">{hyrja}</p>
+            </header>{fig}{tab}
+            <div class="artikulli-teksti">
+{trupi}
+{fundi}
+            </div>
+        </article>
+    </main>
+''' + fundi_faqes('../')
+    d = REPO / dosja; d.mkdir(exist_ok=True)
+    (d / 'index.html').write_text(faqja, encoding='utf-8')
+
+# ---------------------------------------------------------------- KURIOZITETE
+KUR = [
+ ('1947', 'Defekti i parë «i vërtetë» ishte një molë', 'Rreth vitit 1947, inxhinierët e kompjuterit Harvard Mark II gjetën një molë të ngecur në makinë. E ngjitën në ditarin e punës me shënimin «First actual case of bug being found», pra «rasti i parë i vërtetë që u gjet një bug». Shakaja qëndron te fjala «i vërtetë»: inxhinierët i quanin «bug» defektet edhe më parë. Historinë e bëri të njohur admiralja e Marinës amerikane Grace Hopper, një nga pionieret e programimit.', 'Wikipedia: Software bug', 'https://en.wikipedia.org/wiki/Software_bug'),
+ ('1971', 'Programi i parë që udhëtoi nëpër rrjet: «Më kap po munde»', 'Në vitin 1971, Bob Thomas nga kompania BBN shkroi Creeper, një program që lëvizte nga një kompjuter te tjetri në ARPANET, paraardhësin e internetit. Në ekran shfaqte mesazhin «I\'M THE CREEPER : CATCH ME IF YOU CAN». Nuk dëmtonte asgjë. Një vit më vonë, Ray Tomlinson krijoi Reaper, një program që udhëtonte në rrjet për ta fshirë Creeper-in. Mund ta quajmë paraardhësin e antiviruseve.', 'Wikipedia: Creeper and Reaper', 'https://en.wikipedia.org/wiki/Creeper_and_Reaper'),
+ ('1988', 'Krimbi që «ndali» internetin e hershëm', 'Më 2 nëntor 1988, studenti Robert Tappan Morris lëshoi një program që kopjonte veten nga një kompjuter te tjetri. Për shkak të një gabimi, ai i infektonte të njëjtat makina shumë herë dhe i ngadalësonte deri sa nuk punonin më. Zakonisht thuhet se u prekën rreth 6 000 kompjuterë, një pjesë e madhe e internetit të asaj kohe. Morris u bë i pari që u dënua në SHBA sipas ligjit të vitit 1986 për krimet kompjuterike.', 'Wikipedia: Morris worm', 'https://en.wikipedia.org/wiki/Morris_worm'),
+ ('1996', 'Pse «phishing» shkruhet me «ph»', 'Fjala vjen nga «fishing», peshkim: mashtruesi hedh grepin dhe pret kush do ta kapë. Sipas fjalorit Merriam-Webster, përdorimi i parë i njohur është në vitin 1996, dhe «ph» ka shumë mundësi të jetë marrë nga «phreaking», hakimi i linjave telefonike në vitet \'70 dhe \'80.', 'Merriam-Webster: Phishing', 'https://www.merriam-webster.com/dictionary/phishing'),
+ ('2000', '«Të dua»: virusi që hapën miliona njerëz', 'Më 4 maj 2000, nga Manila e Filipineve, u përhap ILOVEYOU: një email me titullin «ILOVEYOU» dhe një bashkëngjitje që dukej si letër dashurie. Kush e hapte, i dërgonte vetë virusin të gjithë kontakteve. Ai infektoi dhjetëra miliona kompjuterë me Windows; vlerësohet se u prek rreth 10% e kompjuterëve të lidhur me internetin në botë. Mësimi vlen edhe sot: kurioziteti është arma më e fortë e mashtruesve.', 'Wikipedia: ILOVEYOU', 'https://en.wikipedia.org/wiki/ILOVEYOU'),
+ ('2003', 'Çfarë do të thotë CAPTCHA', 'Ato kutitë «Nuk jam robot» kanë një emër të gjatë: «Completely Automated Public Turing test to tell Computers and Humans Apart», pra një test automatik dhe publik për të dalluar kompjuterët nga njerëzit. Termin e krijuan në vitin 2003 Luis von Ahn, Manuel Blum, Nicholas Hopper dhe John Langford.', 'Wikipedia: CAPTCHA', 'https://en.wikipedia.org/wiki/CAPTCHA'),
+ ('2016', 'Kamerat dhe router-at që rrëzuan faqe të mëdha', 'Programi Mirai kërkonte në internet pajisje «smart», si kamera dhe router-a, dhe provonte mbi 60 emra përdoruesi e fjalëkalime fabrike. Ato që nuk ishin ndryshuar, i merrte nën kontroll. Më 21 tetor 2016, një ushtri e tillë pajisjesh sulmoi kompaninë Dyn, që u shërben shumë faqeve të njohura, dhe për orë të tëra shumë njerëz nuk hapnin dot faqe të mëdha. Prandaj ju themi gjithmonë: ndryshoni fjalëkalimin e fabrikës.', 'Wikipedia: Mirai (malware)', 'https://en.wikipedia.org/wiki/Mirai_(malware)'),
+ ('2017', 'WannaCry dhe «çelësi i fikjes»', 'Më 12 maj 2017, ransomware-i WannaCry u përhap në gjithë botën dhe kodoi skedarët e kompjuterëve. Vetëm në Angli u prekën të paktën 81 nga 236 institucione spitalore të shërbimit shëndetësor, dhe sipas zyrës britanike të auditimit u anuluan mbi 6 900 takime me mjekun. Sulmi u ndal kur një studiues aktivizoi pa dashje një «çelës fikjeje» që ishte fshehur në kodin e vetë virusit.', 'NAO, Zyra Kombëtare e Auditimit (Mbretëria e Bashkuar)', 'https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/'),
+ ('2019', '23 milionë llogari me fjalëkalimin «123456»', 'Kur Qendra Kombëtare e Sigurisë Kibernetike e Britanisë analizoi llogaritë e rrjedhura në internet, gjeti se 23,2 milionë llogari në botë përdornin fjalëkalimin «123456». Një fjalëkalim i tillë gjendet nga sulmuesit për më pak se një sekondë. Tri fjalë të rastësishme bashkë, për shembull «mollë-ura-kitarë», janë shumë më të forta dhe më të lehta për t\'u mbajtur mend.', 'NCSC (Mbretëria e Bashkuar)', 'https://www.ncsc.gov.uk/news/most-hacked-passwords-revealed-as-uk-cyber-survey-exposes-gaps-in-online-security'),
+]
+trupi = '\n'.join(f'''<section class="kuriozitet">
+    <p class="kuriozitet-viti">{v}</p>
+    <div>
+        <h2>{t}</h2>
+        <p>{p}</p>
+        <p class="burimi-faktit">Burimi: <a href="{u}" target="_blank" rel="noopener">{b}</a></p>
+    </div>
+</section>''' for v, t, p, b, u in KUR)
+faqe('kuriozitete', 'Kuriozitete nga bota e sigurisë kibernetike', 'Molla që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456: histori të vërteta nga bota e sigurisë kibernetike, me burimet.',
+     'Kuriozitete', 'KURIOZITETE', 'Kuriozitete nga bota e <span class="gradient-teksti">sigurisë</span>',
+     'Histori të vërteta, disa qesharake e disa të frikshme, nga 75 vitet e para të kompjuterëve dhe të internetit. Pas secilës ka një mësim që vlen edhe sot. Për çdo fakt tregojmë burimin.',
+     trupi, foto='faqet/kuriozitete.jpg', kredi=('Niklas König', 'https://unsplash.com/photos/vintage-computer-with-a-crt-monitor-and-floppy-drives-1cTFuvI14J4'),
+     fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:3rem">Burimet janë në anglisht; përkthimi dhe përshtatja janë të Cyberilly.</p>')
+
+# ---------------------------------------------------------------- VIRUSET
+IK = {
+ 'virus': '<circle cx="16" cy="16" r="6.5"/><path d="M16 9.5V4M16 28v-5.5M9.5 16H4M28 16h-5.5M11.4 11.4 7.5 7.5M24.5 24.5l-3.9-3.9M11.4 20.6l-3.9 3.9M24.5 7.5l-3.9 3.9"/><circle cx="14" cy="14.5" r="1"/><circle cx="18" cy="17.5" r="1.3"/>',
+ 'krimb': '<circle cx="6" cy="23" r="3"/><circle cx="12.5" cy="18" r="3"/><circle cx="19" cy="14.5" r="3"/><circle cx="25.5" cy="9" r="3.4"/><path d="M27 5.5l1.5-2M24 5.5 23 3"/>',
+ 'trojan': '<rect x="6" y="14" width="20" height="13" rx="1.5"/><path d="M4.5 9.5h23v4.5h-23zM16 9.5V27M16 9.5c-2-4-7-5-7-1.5 0 2 4 1.5 7 1.5zM16 9.5c2-4 7-5 7-1.5 0 2-4 1.5-7 1.5z"/>',
+ 'ransom': '<rect x="7" y="14" width="18" height="13" rx="2"/><path d="M11 14v-3.5a5 5 0 0 1 10 0V14"/><circle cx="16" cy="19.5" r="1.8"/><path d="M16 21.3V24"/>',
+ 'spy': '<path d="M3 16s4.8-8 13-8 13 8 13 8-4.8 8-13 8S3 16 3 16z"/><circle cx="16" cy="16" r="4"/><circle cx="16" cy="16" r="1.2"/>',
+ 'stealer': '<circle cx="10" cy="16" r="5"/><circle cx="10" cy="16" r="1.5"/><path d="M15 16h13M24 16v4M28 16v3"/>',
+ 'stalker': '<path d="M16 28.5s-8.5-8.2-8.5-14.5a8.5 8.5 0 0 1 17 0c0 6.3-8.5 14.5-8.5 14.5z"/><circle cx="16" cy="14" r="3"/>',
+ 'adware': '<path d="M5 13v6h4.5L20 25V7L9.5 13z"/><path d="M24 12.5a5 5 0 0 1 0 7M27 9.5a9 9 0 0 1 0 13"/>',
+ 'bot': '<circle cx="16" cy="6.5" r="3"/><circle cx="6.5" cy="24.5" r="3"/><circle cx="25.5" cy="24.5" r="3"/><circle cx="16" cy="18" r="3.2"/><path d="M16 9.5v5.3M9 22.8l4.4-3M23 22.8l-4.4-3M9.5 24.5h13"/>',
+ 'root': '<path d="M16 4.5 4 10.5l12 6 12-6zM4 16l12 6 12-6M4 21.5l12 6 12-6"/>',
+}
+def ikona(k, rrezik=True):
+    return f'<span class="ikona-njohurie{" rrezik" if rrezik else ""}" aria-hidden="true"><svg viewBox="0 0 32 32">{IK[k]}</svg></span>'
+
+VIR = [
+ ('virusi', 'virus', 'Virusi', 'virus', 'Ngjitet pas një skedari ose programi të vërtetë dhe hyn në punë kur ju e hapni atë. Pastaj kopjon veten në skedarë të tjerë, ashtu si një virus biologjik.',
+  'Programe të shkarkuara nga faqe jozyrtare, USB të huazuara, bashkëngjitje në email.',
+  'Programe që mbyllen vetë, skedarë që nuk hapen më, kompjuter që ngadalësohet pa arsye.',
+  'Bëni një skanim të plotë me antivirusin (në Windows mjafton Microsoft Defender, që e keni falas). Fshini programin nga erdhi.'),
+ ('krimbi', 'krimb', 'Krimbi', 'worm', 'Ndryshe nga virusi, krimbi nuk ka nevojë që ju të hapni diçka. Kalon vetë nga një pajisje te tjetra nëpër rrjet, duke shfrytëzuar dobësi në sisteme që nuk janë përditësuar.',
+  'Rrjeti i shtëpisë ose i zyrës, sisteme pa përditësime, pajisje «smart» me fjalëkalim fabrike.',
+  'Rrjeti dhe pajisjet ngadalësohen papritur; disa kompjuterë në të njëjtin rrjet kanë të njëjtin problem njëherësh.',
+  'Shkëputeni pajisjen nga interneti, instaloni të gjitha përditësimet dhe skanoni. Në zyrë, kontrolloni çdo kompjuter të rrjetit.'),
+ ('trojani', 'trojan', 'Kali i Trojës', 'trojan', 'Si në legjendë: duket si dhuratë, por brenda ka armikun. Paraqitet si program i dobishëm (lojë falas, «përditësim», aplikacion «i krisur») dhe pasi e instaloni, hap derën për sulmuesit.',
+  'Programe e aplikacione «falas» nga faqe jozyrtare, reklama që thonë «telefoni juaj ka virus», APK të dërguara në WhatsApp.',
+  'Pas instalimit të një programi të ri shfaqen dritare të çuditshme, lejet e aplikacioneve ndryshojnë, bateria mbaron shpejt.',
+  'Çinstaloni programin. Nëse nuk çinstalohet, kërkoni ndihmë. Ndryshoni fjalëkalimet nga një pajisje tjetër e pastër.'),
+ ('ransomware', 'ransom', 'Ransomware', 'kodim me shpërblim', 'Kodon (enkripton) fotot, dokumentet dhe skedarët tuaj, pastaj kërkon para, zakonisht në kriptovaluta, për t\'jua kthyer. Pagesa nuk garanton asgjë: shumë viktima paguajnë dhe nuk i marrin skedarët.',
+  'Email me bashkëngjitje ose lidhje, programe të «krisura», server-a dhe kompjuterë pa përditësime.',
+  'Skedarët nuk hapen dhe kanë një mbaresë të re të çuditshme; në ekran ose në çdo dosje del një mesazh me kërkesë për para.',
+  'Shkëputeni menjëherë kompjuterin nga rrjeti, mos paguani dhe kërkoni ndihmë. Mbrojtja e vërtetë është kopja rezervë e skedarëve, e mbajtur jashtë kompjuterit.'),
+ ('spyware', 'spy', 'Spyware dhe keylogger', 'spiunim', 'Spiunojnë në heshtje: çfarë shkruani, cilat faqe hapni, çfarë thoni. Keylogger-i regjistron çdo tast që shtypni, pra edhe fjalëkalimet dhe të dhënat e kartës.',
+  'Aplikacione jashtë dyqaneve zyrtare, lidhje në mesazhe, programe «falas» me shumë leje.',
+  'Bateria dhe interneti harxhohen më shumë se zakonisht; një aplikacion ka leje që nuk i duhen (mikrofon, SMS, ekran).',
+  'Kontrolloni lejet e aplikacioneve dhe fshini ato që nuk i njihni. Skanoni pajisjen. Ndryshoni fjalëkalimet nga një pajisje tjetër.'),
+ ('infostealer', 'stealer', 'Vjedhësit e të dhënave', 'infostealer', 'Sot janë ndër më të përhapurit. Në pak sekonda mbledhin fjalëkalimet e ruajtura në shfletues, sesionet e hapura të llogarive, kuletat e kriptovalutave, dhe ia dërgojnë sulmuesit. Shpesh fshihen vetë pas punës.',
+  'Programe «të krisura», «cheat»-e për lojëra, reklama të rreme në kërkim që të çojnë te faqe false shkarkimi.',
+  'Papritur dilni nga llogaritë, ose ju vijnë njoftime hyrjeje nga vende ku nuk keni qenë.',
+  'Pastroni kompjuterin, pastaj nga një pajisje e pastër ndryshoni të gjitha fjalëkalimet dhe dilni nga të gjitha sesionet (email, rrjete sociale, bankë).'),
+ ('stalkerware', 'stalker', 'Stalkerware', 'përgjim i fshehtë', 'Aplikacion përgjimi që zakonisht ia instalon fshehurazi dikush që e ka pasur telefonin në dorë, shpesh një partner ose ish-partner. I tregon atij vendndodhjen, mesazhet, fotot dhe thirrjet tuaja.',
+  'Dikush ka pasur qasje fizike në telefonin tuaj, ose e di kodin e tij.',
+  'Personi di gjëra që nuk ia keni thënë; cilësimet e telefonit kanë ndryshuar; bateria mbaron shpejt; ka një aplikacion me emër të çuditshëm ose pa ikonë.',
+  'Kujdes: nëse e fshini menjëherë, personi mund ta kuptojë. Nëse ndiheni në rrezik, flisni fillimisht me dikë që e besoni ose me policinë, nga një telefon tjetër. Në iPhone, Safety Check ju ndihmon të shihni kush ka qasje.'),
+ ('adware', 'adware', 'Adware', 'reklama', 'Mbush pajisjen me reklama: dritare që hapen vetë, faqja kryesore e shfletuesit që ndryshon, kërkimet që ju çojnë diku tjetër. Shpesh nuk është i rrezikshëm vetë, por ju çon te faqe mashtruese.',
+  'Programe falas që instalojnë «edhe diçka tjetër», shtojca shfletuesi, aplikacione me reklama.',
+  'Reklama edhe kur aplikacioni është i mbyllur; njoftime nga faqe që nuk i keni hapur kurrë.',
+  'Fshini shtojcat e panjohura të shfletuesit dhe hiqni lejen e njoftimeve për faqet e panjohura. Çinstaloni aplikacionin e fundit që keni shtuar para se të fillonte problemi.'),
+ ('botnet', 'bot', 'Botnet', 'ushtri pajisjesh', 'Pajisja juaj bëhet «ushtar» në një ushtri me mijëra pajisje të tjera të infektuara, që sulmuesi i drejton nga larg për të rrëzuar faqe, për të dërguar spam ose për të fshehur gjurmët e tij.',
+  'Router-a, kamera dhe pajisje «smart» me fjalëkalim fabrike ose pa përditësime.',
+  'Shpesh nuk vërehet fare. Ndonjëherë interneti ngadalësohet ose operatori ju njofton për trafik të dyshimtë.',
+  'Rindizni pajisjen, ndryshoni fjalëkalimin e fabrikës dhe përditësoni firmware-in. Pajisjet shumë të vjetra që nuk marrin më përditësime, zëvendësojini.'),
+ ('rootkit', 'root', 'Rootkit', 'i fshehur thellë', 'Fshihet thellë në sistem, aty ku antivirusët e zakonshëm nuk shohin, dhe shpesh fsheh edhe programe të tjera të këqija. Është më i rrallë, por nga më të vështirët për t\'u hequr.',
+  'Zakonisht vjen bashkë me një trojan ose përmes një dobësie të sistemit.',
+  'Antivirusi fiket vetë ose nuk përditësohet; sistemi sillet çuditshëm edhe pas pastrimit.',
+  'Në Windows, përdorni skanimin «offline» të Microsoft Defender. Nëse problemi mbetet, zgjidhja më e sigurt është rikthimi i sistemit në gjendjen e fabrikës, pasi të keni ruajtur skedarët.'),
+]
+trupi = '<p>Në gjuhën e përditshme, çdo program i keq quhet «virus». Specialistët i thonë <strong>malware</strong> (program dashakeq), dhe viruset janë vetëm një nga llojet e tij. Ja dhjetë më të zakonshmit: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni.</p>\n'
+trupi += '\n'.join(f'''<section class="njohuri" id="{a}">
+    <div class="njohuri-koka">{ikona(k)}<div><h2>{t}</h2><small>{sub}</small></div></div>
+    <p>{p}</p>
+    <dl class="fakte">
+        <dt>Si përhapet</dt><dd>{per}</dd>
+        <dt>Si e dalloni</dt><dd>{dal}</dd>
+        <dt>Si e hiqni</dt><dd>{hiq}</dd>
+    </dl>
+</section>''' for a, k, t, sub, p, per, dal, hiq in VIR)
+trupi += f'''
+<section class="njohuri" id="pastrimi">
+    <div class="njohuri-koka">{ikona('virus', False)}<div><h2>Si e skanoni pajisjen</h2><small>hap pas hapi</small></div></div>
+    <p><strong>Windows:</strong> hapni {m('Windows Security › Virus &amp; threat protection › Scan options')}, zgjidhni <em>Full scan</em> (skanim i plotë). Nëse dyshoni për diçka të fshehur thellë, zgjidhni <em>Microsoft Defender Antivirus (offline scan)</em>: kompjuteri rindizet dhe skanohet para se të nisë Windows-i.</p>
+    <p><strong>Android:</strong> hapni Google Play, shtypni ikonën e profilit, pastaj {m('Play Protect › Skano')}. Aplikacionin që nuk fshihet dot, provoni ta çinstaloni në «Safe mode» (mënyra e sigurt), që zakonisht hapet duke mbajtur shtypur «Fik» në ekran.</p>
+    <p><strong>iPhone:</strong> përditësoni iOS-in te {m('Settings › General › Software Update')}. Te {m('Settings › General › VPN &amp; Device Management')} nuk duhet të ketë profile që nuk i njihni, përveç nëse telefoni është i punës.</p>
+    <p><strong>Pas pastrimit:</strong> ndryshoni fjalëkalimet e rëndësishme nga një pajisje tjetër e pastër, duke filluar nga email-i dhe banka. Nëse asgjë nuk ndihmon, rikthimi në gjendjen e fabrikës është zgjidhja më e sigurt, por ruani më parë fotot dhe dokumentet.</p>
+</section>'''
+faqe('viruset', 'Njihni viruset: llojet, si përhapen dhe si i hiqni', 'Virusi, krimbi, kali i Trojës, ransomware, spyware, stalkerware dhe të tjerë: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni. Shpjeguar thjesht në shqip.',
+     'Viruset', 'VIRUSET', 'Njihni <span class="gradient-teksti">viruset</span>',
+     'Çfarë është në të vërtetë një virus, si ndryshon nga një krimb apo nga një kalë i Trojës, dhe çfarë të bëni kur dyshoni se pajisja juaj është infektuar.',
+     trupi, permbajtja=[(a, t) for a, k, t, *_ in VIR] + [('pastrimi', 'Si e skanoni pajisjen')],
+     fundi='<section class="kutia-veprimit"><h2>Pesë rregulla që ndalojnë shumicën e tyre</h2><ol><li>Përditësoni sistemin dhe aplikacionet sapo ju del njoftimi.</li><li>Shkarkoni programe vetëm nga faqet zyrtare ose nga dyqanet zyrtare të aplikacioneve.</li><li>Mos hapni bashkëngjitje dhe lidhje që nuk i prisnit, edhe kur vijnë nga dikush që e njihni.</li><li>Mbani kopje rezervë të fotove dhe dokumenteve jashtë pajisjes.</li><li>Ndryshoni fjalëkalimin e fabrikës te router-i dhe te çdo pajisje «smart».</li></ol></section>')
+
+# ---------------------------------------------------------------- KOD I HAPUR
+MJ = [
+ ('bitwarden', 'Bitwarden', 'menaxher fjalëkalimesh', 'Ruan të gjitha fjalëkalimet tuaja të enkriptuara dhe i sinkronizon në telefon, kompjuter dhe shfletues. Krijon fjalëkalime të forta për çdo llogari, që ju të mbani mend vetëm një.', 'Bitwarden, Inc. (SHBA)', 'Android, iPhone, Windows, macOS, Linux, shfletues', 'https://bitwarden.com/download/', 'bitwarden.com', 'Versioni falas mjafton për shumicën e njerëzve.'),
+ ('keepassxc', 'KeePassXC', 'menaxher fjalëkalimesh pa cloud', 'Për ata që nuk duan t\'i mbajnë fjalëkalimet në internet: i ruan në një skedar të enkriptuar në kompjuterin tuaj. Ju vendosni ku e mbani dhe si e kopjoni.', 'KeePassXC Team, komunitet vullnetarësh', 'Windows, macOS, Linux', 'https://keepassxc.org/download/', 'keepassxc.org', 'Ruani një kopje rezervë të skedarit: nëse e humbni, humbni fjalëkalimet.'),
+ ('signal', 'Signal', 'mesazhe dhe thirrje', 'Mesazhe, thirrje dhe video-thirrje me enkriptim nga skaji në skaj për gjithçka, edhe për të dhënat që shumica e aplikacioneve i mbledhin. Mbledh shumë pak informacion për përdoruesit.', 'Signal Technology Foundation, organizatë jofitimprurëse', 'Android, iPhone, Windows, macOS, Linux', 'https://signal.org/download/', 'signal.org', 'Mund ta mbroni me PIN dhe me «Registration Lock», ngjashëm me verifikimin me dy hapa të WhatsApp.'),
+ ('firefox', 'Firefox', 'shfletues', 'Shfletues interneti që bllokon vetë shumë gjurmues reklamash dhe ju paralajmëron për faqe të rrezikshme.', 'Mozilla', 'Android, iPhone, Windows, macOS, Linux', 'https://www.firefox.com/', 'firefox.com', 'Shtoni edhe uBlock Origin, më poshtë.'),
+ ('ublock', 'uBlock Origin', 'bllokues reklamash', 'Shtojcë shfletuesi që bllokon reklamat, gjurmuesit dhe shumë faqe mashtruese e të rrezikshme. Shumë reklama të rreme në kërkim janë mënyra se si hyjnë viruset; kjo shtojcë i ndal.', 'Raymond Hill (gorhill) dhe kontribuues vullnetarë', 'Firefox, Edge, Opera', 'https://addons.mozilla.org/addon/ublock-origin/', 'addons.mozilla.org (Firefox)', 'Në Chrome nuk ofrohet më që nga gushti 2026. Për Edge, shkarkojeni nga dyqani zyrtar i shtojcave të Microsoft.'),
+ ('veracrypt', 'VeraCrypt', 'enkriptim diskesh dhe USB', 'Enkripton një USB, një disk të jashtëm ose një «kasafortë» skedarësh, që askush pa fjalëkalimin të mos i lexojë, edhe nëse i humbni.', 'IDRIX (Francë)', 'Windows, macOS, Linux', 'https://veracrypt.io/', 'veracrypt.io', 'Për diskun e brendshëm, Windows dhe macOS kanë edhe enkriptimin e tyre (BitLocker/Device encryption dhe FileVault).'),
+ ('aegis', 'Aegis Authenticator', 'kode verifikimi (2FA) për Android', 'Aplikacion për kodet 6-shifrore të verifikimit me dy hapa, në vend të SMS-ve. Kodet ruhen të enkriptuara dhe mund të bëni kopje rezervë.', 'Beem Development', 'Android', 'https://getaegis.app/', 'getaegis.app (lidhje për Google Play dhe F-Droid)', 'Bëni një kopje rezervë të eksportuar: nëse humbni telefonin pa të, humbni kodet.'),
+ ('ente-auth', 'Ente Auth', 'kode verifikimi (2FA) për iPhone dhe Android', 'Si Aegis, por punon edhe në iPhone dhe në kompjuter, me kopje rezervë të enkriptuar nga skaji në skaj në cloud.', 'Ente', 'iPhone, Android, Windows, macOS, Linux, web', 'https://ente.com/auth/', 'ente.com/auth', 'E dobishme nëse ndërroni shpesh telefon.'),
+ ('tor', 'Tor Browser', 'shfletim anonim', 'Shfletues që e kalon lidhjen tuaj nëpër disa server-a në botë, që faqja të mos e dijë kush jeni dhe ku ndodheni. Përdoret nga gazetarë, aktivistë dhe kushdo që do privatësi të plotë.', 'The Tor Project, organizatë jofitimprurëse (SHBA)', 'Android, Windows, macOS, Linux', 'https://www.torproject.org/download/', 'torproject.org', 'Është më i ngadaltë se shfletuesit e zakonshëm; nuk ju duhet për përdorim të përditshëm.'),
+ ('thunderbird', 'Thunderbird', 'email', 'Program email-i për kompjuter dhe telefon, që mbledh disa llogari email-i në një vend dhe bllokon imazhet gjurmuese në email-e.', 'Thunderbird, pjesë e familjes Mozilla', 'Windows, macOS, Linux, Android, iPhone', 'https://www.thunderbird.net/', 'thunderbird.net', ''),
+]
+trupi = '''<h2>Çfarë do të thotë «kod i hapur»</h2>
+<p>Çdo aplikacion është i ndërtuar me kod. Te programet me <strong>kod të hapur</strong> (open source), ky kod është publik: çdo specialist në botë mund ta lexojë dhe të kontrollojë që programi bën vetëm atë që thotë. Shumë prej tyre janë falas dhe mbahen nga organizata jofitimprurëse ose nga komunitete vullnetarësh.</p>
+<p>Kod i hapur nuk do të thotë automatikisht «pa gabime». Do të thotë që gabimet dhe sjelljet e dyshimta gjenden më lehtë, sepse shumë sy e shohin. Mjetet më poshtë janë të njohura, përdoren nga miliona njerëz dhe zhvillohen prej vitesh.</p>
+<p><strong>Kujdes nga faqet false.</strong> Mashtruesit blejnë reklama në kërkim me emrat e këtyre programeve dhe ju çojnë te kopje me virus. Shkruani vetë adresën zyrtare që japim këtu, ose shkarkoni nga dyqani zyrtar i telefonit.</p>
+'''
+trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
+    <h3>{n}</h3>
+    <p class="mjeti-lloji">{lloji}</p>
+    <p>{p}</p>
+    <p class="mjeti-te-dhena"><strong>Kush e krijon:</strong> {kush}<br><strong>Ku punon:</strong> {ku}{('<br><strong>Këshillë:</strong> ' + k) if k else ''}</p>
+    <a class="butoni-shkarkimit" href="{u}" target="_blank" rel="noopener">Shkarkojeni nga {ut} ↗</a>
+</section>''' for a, n, lloji, p, kush, ku, u, ut, k in MJ)
+faqe('kod-i-hapur', 'Mjete falas dhe të besueshme me kod të hapur', 'Menaxherë fjalëkalimesh, aplikacione mesazhesh, bllokues reklamash dhe mjete enkriptimi me kod të hapur: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
+     'Kod i hapur', 'KOD I HAPUR', 'Mjete falas dhe të <span class="gradient-teksti">besueshme</span>',
+     'Dhjetë aplikacione me kod të hapur që ju mbrojnë çdo ditë: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
+     trupi, permbajtja=[(a, n) for a, n, *_ in MJ],
+     fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Lidhjet çojnë te faqet zyrtare të secilit projekt dhe u kontrolluan më 15 dhjetor 2026. Cyberilly nuk merr para nga asnjë prej tyre.</p>')
+
+# ---------------------------------------------------------------- KONFIGURIMI
+def udhezim(a, k, t, sub, hyr, hapat, shenim=''):
+    li = '\n'.join(f'        <li>{h}</li>' for h in hapat)
+    sh = f'\n    <p>{shenim}</p>' if shenim else ''
+    return f'''<section class="njohuri" id="{a}">
+    <div class="njohuri-koka">{ikona(k, False)}<div><h2>{t}</h2><small>{sub}</small></div></div>
+    <p>{hyr}</p>
+    <ol class="hapat-udhezimi">
+{li}
+    </ol>{sh}
+</section>'''
+IK.update({
+ 'android': '<rect x="9" y="3.5" width="14" height="25" rx="3"/><path d="M14 25h4"/><path d="M12.5 9.5h7"/>',
+ 'pc': '<rect x="3.5" y="5.5" width="25" height="16" rx="2"/><path d="M12 27h8M16 21.5V27"/>',
+ 'router': '<rect x="4" y="18" width="24" height="8" rx="2"/><path d="M9 22h.01M13 22h.01M22 18l3-9M10 18 7 9"/><path d="M12.5 11.5a5 5 0 0 1 7 0M10 8.5a9 9 0 0 1 12 0"/>',
+ 'chat': '<path d="M5 25.5l1.8-5.2A11 11 0 1 1 11 24.3z"/><path d="M12 14h8M12 18h5"/>',
+ 'llogari': '<circle cx="16" cy="11" r="5"/><path d="M6 27c1-5.5 5-8 10-8s9 2.5 10 8"/>',
+})
+DEV = [
+ udhezim('android', 'android', 'Telefoni Android', 'rreth 10 minuta', 'Emrat e menyve ndryshojnë pak sipas markës (Samsung, Xiaomi, Pixel…), por hapat janë të njëjtë.', [
+  f'<strong>Përditësimet.</strong> {m("Cilësimet › Sistemi › Përditësimi i sistemit")} (te Samsung: {m("Cilësimet › Përditësimi i softuerit")}). Instaloni çdo përditësim sigurie sapo t\'ju dalë.',
+  '<strong>Bllokimi i ekranit.</strong> Përdorni PIN me të paktën 6 shifra, bashkë me gjurmën e gishtit ose fytyrën. Vizatimet e thjeshta (si «L» ose «Z») merren me mend lehtë.',
+  f'<strong>Google Play Protect.</strong> Në Google Play shtypni ikonën e profilit, pastaj {m("Play Protect")}, dhe sigurohuni që skanimi i aplikacioneve është aktiv.',
+  f'<strong>Mos lejoni aplikacione nga jashtë.</strong> Te {m("Cilësimet › Aplikacionet › Qasje e veçantë › Instalo aplikacione të panjohura")}, asnjë aplikacion nuk duhet të ketë leje, sidomos shfletuesi dhe WhatsApp-i. Shumica e viruseve në Android vijnë si skedarë APK.',
+  f'<strong>Lejet.</strong> Te {m("Cilësimet › Siguria dhe privatësia › Menaxheri i lejeve")} shikoni kush ka qasje te vendndodhja, mikrofoni, kamera dhe SMS-të. Hiqni lejet që nuk kanë kuptim.',
+  f'<strong>Gjetja e telefonit.</strong> Aktivizoni Find Hub (më parë «Find My Device») te {m("Cilësimet › Google")}, që ta gjeni, ta bllokoni ose ta fshini nga larg nëse e humbni.',
+  f'<strong>Mbrojtja nga vjedhja.</strong> Te {m("Cilësimet › Google › Të gjitha shërbimet › Mbrojtja nga vjedhja")} aktivizoni bllokimin automatik kur telefoni rrëmbehet nga dora.',
+ ]),
+ udhezim('iphone', 'android', 'iPhone', 'rreth 10 minuta', 'iPhone-i nuk ka menu në shqip, ndaj shtigjet i japim në anglisht, siç i shihni në telefon.', [
+  f'<strong>Përditësimet automatike.</strong> {m("Settings › General › Software Update › Automatic Updates")}: aktivizoni të gjitha opsionet.',
+  f'<strong>Kodi.</strong> Te {m("Settings › Face ID &amp; Passcode")} përdorni kod me 6 shifra ose më të gjatë.',
+  f'<strong>Mbrojtja e telefonit të vjedhur.</strong> Te {m("Settings › Face ID &amp; Passcode › Stolen Device Protection")} aktivizojeni. Kështu, edhe kush e di kodin tuaj nuk ndryshon dot fjalëkalimin e Apple Account pa fytyrën ose gjurmën tuaj.',
+  f'<strong>Find My.</strong> {m("Settings › [emri juaj] › Find My › Find My iPhone")}: aktiv.',
+  f'<strong>Verifikimi me dy hapa.</strong> Te {m("Settings › [emri juaj] › Sign-In &amp; Security")} kontrolloni që Two-Factor Authentication është aktiv dhe numri i besuar është i sakti.',
+  f'<strong>Safety Check.</strong> {m("Settings › Privacy &amp; Security › Safety Check")} ju tregon me kë ndani vendndodhjen dhe kush ka qasje, dhe ju lejon t\'i ndërprisni të gjitha njëherësh.',
+ ]),
+ udhezim('windows', 'pc', 'Kompjuteri me Windows', 'rreth 15 minuta', 'Windows 10 dhe 11 kanë gjithçka që ju duhet; nuk keni nevojë të blini antivirus.', [
+  f'<strong>Përditësimet.</strong> {m("Settings › Windows Update")}: instaloni gjithçka dhe mos i shtyni përditësimet për javë të tëra.',
+  f'<strong>Antivirusi.</strong> Hapni {m("Windows Security › Virus &amp; threat protection")} dhe kontrolloni që mbrojtja në kohë reale (Real-time protection) është aktive.',
+  '<strong>Hyrja.</strong> Përdorni Windows Hello (PIN, fytyrë ose gjurmë) dhe mos e lini kompjuterin pa fjalëkalim.',
+  f'<strong>Enkriptimi.</strong> Te {m("Settings › Privacy &amp; security › Device encryption")} (ose BitLocker në Windows Pro) aktivizojeni dhe ruani çelësin e rikuperimit në një vend të sigurt.',
+  '<strong>Llogaria e përditshme.</strong> Për punën e zakonshme përdorni një llogari të thjeshtë (Standard), jo llogarinë e administratorit. Kështu programet e këqija nuk ndryshojnë dot sistemin pa pyetur.',
+  '<strong>Kopja rezervë.</strong> Ruani dokumentet dhe fotot në OneDrive ose në një disk të jashtëm që e lidhni vetëm kur bëni kopjen.',
+  '<strong>Programet.</strong> Shkarkoni vetëm nga faqet zyrtare ose nga Microsoft Store. Programet «e krisura» janë rruga kryesore e vjedhësve të të dhënave.',
+ ]),
+ udhezim('router', 'router', 'Router-i i shtëpisë', 'rreth 15 minuta', 'Router-i është dera e gjithë shtëpisë në internet. Nëse ju e ka dhënë operatori, mund t\'u kërkoni atyre t\'ju ndihmojnë me këto hapa.', [
+  '<strong>Hyni në panelin e router-it.</strong> Adresa dhe të dhënat e hyrjes zakonisht janë në etiketën poshtë router-it, shpesh <code>192.168.1.1</code> ose <code>192.168.0.1</code>.',
+  '<strong>Ndryshoni fjalëkalimin e administratorit</strong> (jo atë të Wi-Fi-së). Fjalëkalimet e fabrikës janë ato që shfrytëzoi botnet-i Mirai për të marrë nën kontroll qindra mijëra pajisje.',
+  '<strong>Siguria e Wi-Fi-së.</strong> Zgjidhni WPA3, ose WPA2 (AES) nëse pajisjet tuaja nuk e mbështesin WPA3. Kurrë WEP ose rrjet të hapur. Fjalëkalimi i Wi-Fi-së: të paktën 12 karaktere.',
+  '<strong>Fikni WPS-në.</strong> Butoni dhe kodi WPS e bëjnë më të lehtë hyrjen në rrjet, edhe për të huajt.',
+  '<strong>Përditësoni firmware-in</strong>, ose aktivizoni përditësimin automatik nëse router-i e ka.',
+  '<strong>Rrjet për mysafirët.</strong> Krijoni një rrjet Guest për vizitorët dhe për pajisjet «smart» (TV, kamera, llamba), që të mos jenë në të njëjtin rrjet me kompjuterët tuaj.',
+  '<strong>Fikni menaxhimin nga larg</strong> (Remote management) nëse nuk ju duhet.',
+ ], 'Router-ët shumë të vjetër që nuk marrin më përditësime duhet zëvendësuar. Pyesni operatorin: shpesh e ndërrojnë falas.'),
+ udhezim('whatsapp', 'chat', 'WhatsApp', 'rreth 5 minuta', 'Llogaria e WhatsApp është nga më të vjedhurat në Shqipëri dhe Kosovë. Këto hapa e mbyllin derën.', [
+  f'<strong>Verifikimi me dy hapa.</strong> {m("Cilësimet › Llogaria › Verifikimi me dy hapa")} (Settings › Account › Two-step verification): vendosni një PIN 6-shifror dhe një email rikuperimi.',
+  f'<strong>Passkey.</strong> Te {m("Cilësimet › Llogaria › Passkeys")} krijoni një passkey, që hyrja të kërkojë fytyrën, gjurmën ose kodin e telefonit tuaj.',
+  f'<strong>Pajisjet e lidhura.</strong> Te {m("Cilësimet › Pajisjet e lidhura")} (Linked devices) kontrolloni rregullisht dhe dilni nga çdo pajisje që nuk e njihni.',
+  f'<strong>Grupet.</strong> {m("Cilësimet › Privatësia › Grupet")}: zgjidhni «Kontaktet e mia», që të panjohurit të mos ju shtojnë në grupe mashtruese.',
+  f'<strong>Thirrjet.</strong> {m("Cilësimet › Privatësia › Thirrjet")}: aktivizoni heshtjen e thirrësve të panjohur.',
+  f'<strong>Adresa IP.</strong> Te {m("Cilësimet › Privatësia › Të avancuara")} aktivizoni mbrojtjen e adresës IP në thirrje.',
+  '<strong>Kodi 6-shifror</strong> që ju vjen me SMS nuk i jepet askujt, as «shokut», as «WhatsApp-it». Kush e kërkon, po përpiqet t\'jua marrë llogarinë.',
+ ]),
+ udhezim('google', 'llogari', 'Llogaria Google (Gmail)', 'rreth 10 minuta', 'Email-i është çelësi i të gjitha llogarive të tjera: kush e merr atë, rivendos fjalëkalimet e gjithçkaje.', [
+  f'<strong>Kontrolli i sigurisë.</strong> Hapni {m("myaccount.google.com/security-checkup")} dhe ndiqni çdo rekomandim.',
+  f'<strong>Verifikimi me 2 hapa.</strong> Te {m("myaccount.google.com › Siguria")} aktivizoni «Verifikimi me 2 hapa». Zgjidhni njoftimet në telefon ose një aplikacion autentifikimi, jo vetëm SMS.',
+  f'<strong>Passkey.</strong> Në të njëjtën faqe, te «Çelësat e kalimit» (passkeys), krijoni një të tillë: hyrja bëhet me fytyrë ose gjurmë dhe nuk vidhet dot me një faqe false.',
+  '<strong>Rikuperimi.</strong> Kontrolloni që numri i telefonit dhe email-i i rikuperimit janë të sakta dhe tuajat.',
+  '<strong>Pajisjet tuaja.</strong> Te «Pajisjet tuaja» dilni nga çdo pajisje që nuk e njihni.',
+  '<strong>Aplikacionet e lidhura.</strong> Hiqni qasjen e aplikacioneve dhe faqeve që nuk i përdorni më.',
+ ]),
+ udhezim('facebook', 'llogari', 'Facebook dhe Instagram', 'rreth 5 minuta', 'Të dyja menaxhohen nga e njëjta qendër llogarish e Meta-s.', [
+  f'<strong>Verifikimi me dy hapa.</strong> {m("Accounts Center › Password and security › Two-factor authentication")}: zgjidhni aplikacion autentifikimi ose passkey.',
+  f'<strong>Ku jeni të lidhur.</strong> Te {m("Password and security › Where you\'re logged in")} dilni nga pajisjet që nuk i njihni.',
+  f'<strong>Njoftimet e hyrjes.</strong> Te {m("Password and security › Login alerts")} aktivizoni njoftimet kur dikush hyn nga një pajisje e re.',
+  f'<strong>Security Checkup.</strong> Te {m("Password and security › Security Checkup")} kontrolloni gjithçka me një kalim.',
+  '<strong>Mesazhet «nga Meta».</strong> Meta nuk ju shkruan në Messenger ose me email për t\'ju thënë se faqja do t\'ju mbyllet brenda 24 orësh. Këto janë mashtrime për të vjedhur llogarinë.',
+ ]),
+ udhezim('femijet', 'llogari', 'Fëmijët online', 'rreth 20 minuta, bashkë me fëmijën', 'Kontrollet prindërore ndihmojnë, por mbrojtja më e fortë është një fëmijë që ju tregon kur diçka nuk shkon. Bëjini këto hapa bashkë me të, jo fshehurazi.', [
+  '<strong>Android:</strong> instaloni aplikacionin zyrtar <strong>Google Family Link</strong> në telefonin tuaj dhe lidhni llogarinë e fëmijës. Me të vendosni kohën e ekranit, miratoni aplikacionet e reja dhe shihni ku ndodhet telefoni.',
+  f'<strong>iPhone:</strong> te {m("Settings › Screen Time")} zgjidhni që telefoni është i fëmijës, ose konfigurojeni nga iPhone-i juaj përmes Family Sharing. Aktivizoni «Ask to Buy», që çdo blerje ose aplikacion i ri të kërkojë miratimin tuaj.',
+  '<strong>Kompjuteri me Windows:</strong> krijoni për fëmijën një llogari të veçantë dhe lidheni me <strong>Microsoft Family Safety</strong>.',
+  '<strong>YouTube:</strong> për fëmijët e vegjël përdorni YouTube Kids; për më të rriturit, aktivizoni llogarinë e mbikëqyrur.',
+  '<strong>Lojërat dhe bisedat:</strong> në lojërat online, mbyllni bisedat me të panjohurit dhe kontrolloni kush mund t\'i shkruajë.',
+  '<strong>Rregullat e shtëpisë:</strong> askush nuk kërkon foto, adresa apo fjalëkalime; asnjë takim me dikë të njohur vetëm online; dhe mbi të gjitha: «nëse diçka të tremb ose të bën të ndihesh keq, ma trego, dhe nuk do të zemërohem».',
+ ], 'Nëse një i rritur i panjohur i kërkon fëmijës foto ose e kërcënon, mos e fshini bisedën: ruani pamjet e ekranit dhe lajmëroni policinë.'),
+]
+trupi = '<p>Shumica e sulmeve nuk kalojnë falë hakerëve gjenialë. Kalojnë sepse një cilësim i thjeshtë ka mbetur ashtu siç doli nga fabrika. Zgjidhni pajisjen tuaj dhe ndiqni hapat me radhë. Nuk ju duhet asnjë program shtesë.</p>\n' + '\n'.join(DEV)
+faqe('konfigurimi', 'Pajisjet, të rregulluara siç duhet: udhëzime hap pas hapi', 'Udhëzime hap pas hapi për sigurinë e telefonit Android, iPhone-it, kompjuterit me Windows, router-it, WhatsApp-it, llogarisë Google, Facebook-ut dhe për fëmijët online.',
+     'Konfigurimi', 'KONFIGURIMI', 'Pajisjet, të rregulluara <span class="gradient-teksti">siç duhet</span>',
+     'Udhëzime hap pas hapi për telefonin, kompjuterin, router-in dhe aplikacionet që përdorni çdo ditë. Rreth një orë për të gjitha, dhe i keni bërë për vite.',
+     trupi, permbajtja=[('android', 'Android'), ('iphone', 'iPhone'), ('windows', 'Windows'), ('router', 'Router-i'), ('whatsapp', 'WhatsApp'), ('google', 'Google'), ('facebook', 'Facebook dhe Instagram'), ('femijet', 'Fëmijët online')],
+     fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Menytë ndryshojnë nga një version në tjetrin. Nëse nuk e gjeni një cilësim, kërkojeni me emër te kërkimi i Cilësimeve, ose <a href="../#ndihme">na shkruani</a>.</p>')
+
+
+# ---------------------------------------------------------------- BIZNESET
+IK.update({
+ 'arkiv': '<rect x="4" y="5" width="24" height="7" rx="1.5"/><path d="M6 12v14h20V12M13 17h6"/>',
+ 'fature': '<path d="M8 3.5h16v25l-3-2-2.7 2-2.6-2-2.7 2-2.6-2-2.4 2z"/><path d="M12 10h8M12 14.5h8M12 19h5"/>',
+ 'web': '<circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4c3.5 3.5 3.5 20.5 0 24M16 4c-3.5 3.5-3.5 20.5 0 24"/>',
+ 'alarm': '<path d="M16 4 3 27h26z"/><path d="M16 12v7M16 23h.01"/>',
+ 'ekip': '<circle cx="11" cy="11" r="4"/><circle cx="22" cy="12" r="3.2"/><path d="M3.5 26c.8-5 3.8-7.5 7.5-7.5s6.7 2.5 7.5 7.5M18.5 19.5c3.6-.6 7.2 1.3 8.5 6"/>',
+})
+BIZ = [
+ udhezim('kopjet', 'arkiv', 'Kopjet rezervë', 'mbrojtja nr. 1 kundër ransomware', 'Nëse një ditë nuk hapet asnjë skedar, pyetja e vetme që ka rëndësi është: a kemi kopje? Ndiqni rregullin <strong>3-2-1</strong>.', [
+  '<strong>3 kopje</strong> të të dhënave të rëndësishme: origjinali dhe dy kopje.',
+  '<strong>2 vende të ndryshme</strong>: për shembull një disk i jashtëm dhe një shërbim cloud.',
+  '<strong>1 kopje jashtë zyrës dhe jashtë rrjetit</strong>: një disk që e lidhni vetëm kur bëni kopjen dhe pastaj e hiqni. Ransomware-i kodon edhe kopjet që janë gjithmonë të lidhura.',
+  '<strong>Automatizojeni.</strong> Kopjet që varen nga kujtesa e dikujt, harrohen. Vendosni kopje automatike çdo ditë ose çdo javë.',
+  '<strong>Provojeni rikthimin.</strong> Një herë në tre muaj, rikthejeni një skedar nga kopja. Një kopje që nuk është provuar kurrë nuk është kopje.',
+  '<strong>Mos harroni:</strong> programin e kontabilitetit, email-et, kontaktet e klientëve dhe faqen web.',
+ ]),
+ udhezim('qasja', 'llogari', 'Qasja dhe llogaritë', 'kush hyn ku', 'Shumica e sulmeve ndaj bizneseve të vogla fillojnë me një fjalëkalim të vjedhur. Mbyllni dyert që nuk ju duhen.', [
+  '<strong>Çdo punonjës me llogarinë e vet.</strong> Asnjë llogari të përbashkët si «zyra@» me një fjalëkalim që e dinë të gjithë.',
+  '<strong>Verifikimi me dy hapa kudo</strong>, në radhë të parë te email-i, banka online dhe programi i kontabilitetit.',
+  '<strong>Administratorë sa më pak.</strong> Të drejtat e plota u jepen vetëm atyre që i duhen vërtet.',
+  '<strong>Menaxher fjalëkalimesh për ekipin</strong>, si <a href="../kod-i-hapur/#bitwarden">Bitwarden</a>, në vend që fjalëkalimet të ndahen në WhatsApp ose në letra.',
+  '<strong>Kur ikën dikush</strong>, mbyllni llogaritë e tij të njëjtën ditë dhe ndryshoni fjalëkalimet që i dinte.',
+  '<strong>Një herë në tre muaj</strong>, shikoni listën e llogarive dhe hiqni ato që nuk përdoren.',
+ ]),
+ udhezim('faturat', 'fature', 'Faturat e rreme dhe ndryshimi i IBAN-it', 'mashtrimi që kushton më shumë', 'Një email nga «furnitori» thotë: «Kemi ndryshuar bankë, paguani faturën në këtë IBAN të ri». Email-i duket i saktë, sepse shpesh vjen nga llogaria e vërtetë e furnitorit, e hakuar. Paratë shkojnë te mashtruesit dhe rrallë kthehen.', [
+  '<strong>Çdo ndryshim IBAN-i verifikohet me telefon</strong>, në numrin që e keni nga më parë, kurrë në numrin që jepet në vetë email-in.',
+  '<strong>Dy persona</strong> miratojnë pagesat mbi një shumë të caktuar.',
+  '<strong>Urgjenca është shenjë alarmi.</strong> «Drejtori» që nga mbledhja kërkon një transfertë urgjente ose karta dhuratë: pyeteni me telefon.',
+  '<strong>Shikoni adresën e dërguesit</strong> shkronjë për shkronjë: <code>furnitori-al.com</code> nuk është <code>furnitori.al</code>.',
+  '<strong>Nëse paguat në llogarinë e gabuar</strong>, telefononi menjëherë bankën: në orët e para paratë ndonjëherë mund të ndalen.',
+ ]),
+ udhezim('pajisjet', 'pc', 'Pajisjet e zyrës', 'kompjuterë, telefona, printerë', 'Çdo pajisje e lidhur me internetin është një derë. Mbajini të gjitha të mbyllura njësoj.', [
+  '<strong>Listë e pajisjeve:</strong> dijeni sa kompjuterë, telefona pune, printerë, kamera dhe router-a keni, dhe kush i përdor.',
+  '<strong>Përditësime automatike</strong> në të gjitha; pajisjet që nuk marrin më përditësime, zëvendësojini.',
+  '<strong>Enkriptim dhe kyçje e ekranit</strong> në çdo laptop dhe telefon pune. Laptopi i humbur pa enkriptim do të thotë të dhënat e klientëve në duart e kujtdo.',
+  '<strong>Antivirusi:</strong> Microsoft Defender mjafton për shumicën e zyrave të vogla, nëse është aktiv dhe i përditësuar.',
+  '<strong>Wi-Fi i veçantë për klientët</strong>, i ndarë nga rrjeti ku punojnë kompjuterët e zyrës.',
+  '<strong>Printerët dhe kamerat:</strong> ndryshoni fjalëkalimet e fabrikës.',
+ ], 'Hapat e detajuar për çdo pajisje i gjeni te <a href="../konfigurimi/">Konfigurimi</a>.'),
+ udhezim('faqja-web', 'web', 'Faqja web dhe domeni', 'vitrina juaj në internet', 'Një faqe e hakuar mund të shpërndajë viruse te klientët tuaj, dhe një domen i skaduar mund të blihet nga dikush tjetër.', [
+  '<strong>HTTPS</strong> kudo: faqja duhet të hapet me drynin në shfletues.',
+  '<strong>Përditësoni</strong> WordPress-in, temën dhe shtojcat, dhe fshini shtojcat që nuk i përdorni.',
+  '<strong>Llogaria e administratorit</strong> me fjalëkalim të gjatë dhe verifikim me dy hapa.',
+  '<strong>Kopje rezervë e faqes</strong>, të ruajtur jashtë serverit ku ndodhet faqja.',
+  '<strong>Domeni:</strong> rinovim automatik, verifikim me dy hapa te kompania ku e keni regjistruar, dhe një email kontakti që e lexoni.',
+  '<strong>Email-i i biznesit:</strong> kërkojini atij që ju menaxhon domenin të vendosë SPF, DKIM dhe DMARC. Këto rregulla e bëjnë shumë më të vështirë që dikush të dërgojë email-e false në emrin tuaj.',
+ ]),
+ udhezim('incidenti', 'alarm', 'Kur ndodh incidenti', 'plani që e shkruani sot', 'Në momentin e sulmit nuk ka kohë për të menduar. Shkruajeni planin sot, në letër, dhe mbajeni diku ku e gjen kushdo.', [
+  '<strong>Shkëputeni pajisjen nga rrjeti</strong>: hiqni kabllon e internetit dhe fikni Wi-Fi-në. Kjo ndalon përhapjen te pajisjet e tjera.',
+  '<strong>Telefononi personin përgjegjës</strong>: kush është, cili është numri i tij dhe kush e zëvendëson kur mungon.',
+  '<strong>Mos paguani shpërblim</strong> dhe mos negocioni vetë me sulmuesit.',
+  '<strong>Ruani provat:</strong> fotografoni ekranin, mesazhet dhe email-et e dyshimta. Mos fshini asgjë.',
+  '<strong>Ndryshoni fjalëkalimet</strong> nga një pajisje e pastër, duke filluar nga email-i dhe banka.',
+  '<strong>Njoftoni:</strong> bankën nëse ka para në mes; policinë; dhe autoritetin kombëtar të sigurisë kibernetike (në Shqipëri, AKCESK). Nëse janë prekur të dhëna personale të klientëve, ligji mund t\'ju detyrojë të njoftoni edhe Komisionerin për mbrojtjen e të dhënave personale.',
+  '<strong>Rikthejeni nga kopjet</strong>, vetëm pasi të jeni të sigurt që sulmuesi nuk është më brenda.',
+ ], 'Nuk e dini nga t\'ia filloni? <a href="../#ndihme">Na shkruani</a>.'),
+ udhezim('ekipi', 'ekip', 'Ekipi juaj', 'mbrojtja më e lirë dhe më e fortë', 'Programet më të shtrenjta nuk ndihmojnë nëse dikush i jep fjalëkalimin një telefonate. Ekipi duhet të dijë dy gjëra: si duken mashtrimet dhe që nuk ndëshkohet kur gabon.', [
+  '<strong>Bëni bashkë kuizin</strong> <a href="../#kuizi">«I sigurt apo mashtrim?»</a>: çdo herë dalin mesazhe të reja.',
+  '<strong>Një rregull i vetëm:</strong> «Ndal dhe verifiko». Çdo kërkesë për para, fjalëkalime apo kode verifikohet me një rrugë tjetër.',
+  '<strong>Raportimi pa frikë:</strong> kush klikoi gabim dhe e tregon menjëherë, ju kursen ditë pune. Kush fshihet nga frika, ju kushton shumë më shumë.',
+  '<strong>Pesë minuta në muaj:</strong> ndani me ekipin një lajm nga <a href="../lajme/">Lajmet</a> dhe flisni për të.',
+ ]),
+]
+trupi = '<p>Bizneset e vogla mendojnë shpesh se janë «shumë të vogla» për sulmuesit. Në të vërtetë janë objektivi i preferuar: kanë para, të dhëna klientësh dhe më pak mbrojtje se kompanitë e mëdha. Këto shtatë fusha mbulojnë pjesën më të madhe të rrezikut, pa ju kërkuar një departament IT.</p>\n' + '\n'.join(BIZ)
+faqe('bizneset', 'Siguria për bizneset e vogla: udhëzime hap pas hapi', 'Kopjet rezervë, qasja, faturat e rreme, pajisjet, faqja web, plani për incidentin dhe ekipi: udhëzime të thjeshta sigurie për bizneset e vogla.',
+     'Bizneset', 'BIZNESET', 'Siguria për <span class="gradient-teksti">bizneset e vogla</span>',
+     'Shtatë fusha që mbrojnë një biznes të vogël nga shumica e sulmeve, të shpjeguara thjesht dhe hap pas hapi.',
+     trupi, permbajtja=[('kopjet', 'Kopjet rezervë'), ('qasja', 'Qasja'), ('faturat', 'Faturat e rreme'), ('pajisjet', 'Pajisjet'), ('faqja-web', 'Faqja web'), ('incidenti', 'Incidenti'), ('ekipi', 'Ekipi')])
+
+# ---------------------------------------------------------------- kartat në kreu dhe sitemap
+idx = (REPO / 'index.html').read_text(encoding='utf-8')
+def live(tag, href, tekst, pershkrim=None):
+    global idx
+    blloku = re.search(r'<p class="udhezimi-tag">' + re.escape(tag) + r'</p>.*?</article>', idx, re.S)
+    assert blloku, tag
+    b = blloku.group(0)
+    b2 = re.sub(r'<span class="se-shpejti">Në përgatitje</span>', f'<a class="lexo-me-shume" href="{href}">{tekst} <span aria-hidden="true">→</span></a>', b)
+    if pershkrim:
+        b2 = re.sub(r'(</h3>\s*<p>).*?(</p>)', lambda mm: mm.group(1) + pershkrim + mm.group(2), b2, flags=re.S)
+    idx = idx.replace(b, b2)
+live('VIRUSET', 'viruset/', 'Tani në faqe: njihni viruset', 'Llojet e viruseve, si funksionojnë dhe si përhapen, si i dalloni dhe si i hiqni. Me grafika të thjeshta; shpjegimi me zë vjen me videot.')
+live('KOD I HAPUR', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
+live('KONFIGURIMI', 'konfigurimi/', 'Tani në faqe: udhëzimet')
+if 'kuriozitete/' not in idx:
+    karta_kur = '''                    <article class="karta udhezimi shfaq">
+                        <p class="udhezimi-tag">KURIOZITETE</p>
+                        <h3>Histori të vërteta nga siguria</h3>
+                        <p>Molla që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456. Me mësimin që vlen edhe sot.</p>
+                        <a class="lexo-me-shume" href="kuriozitete/">Tani në faqe: lexoni kuriozitetet <span aria-hidden="true">→</span></a>
+                    </article>
+'''
+    a = '                    <article class="karta udhezimi shfaq">\n                        <p class="udhezimi-tag">YOUTUBE</p>'
+    assert idx.count(a) == 1
+    idx = idx.replace(a, karta_kur + a)
+if '<link rel="canonical"' not in idx:
+    idx = idx.replace('    <meta name="color-scheme" content="dark">\n', f'    <meta name="color-scheme" content="dark">\n    <link rel="canonical" href="{BAZA}">\n', 1)
+idx = idx.replace('<meta property="og:image" content="assets/img/og-cyberilly.jpg">', f'<meta property="og:image" content="{BAZA}assets/img/og-cyberilly.jpg">\n    <meta property="og:url" content="{BAZA}">')
+(REPO / 'index.html').write_text(idx, encoding='utf-8')
+
+faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
+xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
+    f'  <url><loc>{BAZA}{f}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for f in faqet) + '</urlset>\n'
+(REPO / 'sitemap.xml').write_text(xml, encoding='utf-8')
+(REPO / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {BAZA}sitemap.xml\n', encoding='utf-8')
+print('gati', len(faqet), 'faqe në sitemap')
