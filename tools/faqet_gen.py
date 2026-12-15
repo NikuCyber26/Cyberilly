@@ -19,7 +19,7 @@ def faqe(dosja, titulli, pershkrimi, shtegu, etiketa, h1, hyrja, trupi, permbajt
                 <img src="../assets/img/{foto}" alt="" width="1200" height="630">
                 <figcaption>Foto: <a href="{kredi[1]}" target="_blank" rel="noopener">{html.escape(kredi[0])}</a> / Unsplash</figcaption>
             </figure>'''
-    faqja = head(titulli, pershkrimi, '../', url, foto or 'og-cyberilly.jpg') + koka_faqes('../', False) + f'''
+    faqja = head(titulli, pershkrimi, '../', url, foto or 'og-cyberilly.jpg') + koka_faqes('../', False, dosja) + f'''
     <main id="kryesore">
         <article class="artikulli">
             <header class="artikulli-koka">
@@ -436,47 +436,9 @@ faqe('trendet', 'Trendet: çfarë po ndodh në botë te siguria kibernetike', 'T
      'Trendet më të reja të teknologjisë dhe sigurisë, me lidhjen te burimi dhe një përmbledhje të shkurtër në shqip.',
      trupi)
 
-# ---------------------------------------------------------------- RUBRIKAT (faqja me të gjitha rubrikat)
-RUBRIKAT = [
- ('lajme', 'LAJME', 'Lajmet e sigurisë, në shqip', 'Çfarë ndodh në botën e sigurisë kibernetike, e shpjeguar shkurt: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju.', 'img/lajme/wizz-air-rrjedhje.jpg', 'Lexoni lajmet'),
- ('trendet', 'TRENDET', 'Çfarë po ndodh në botë', 'Trendet më të reja të teknologjisë dhe sigurisë, me lidhje te burime të besuara dhe një përmbledhje të shkurtër në shqip.', 'img/trendet/passkeys-perdorim.jpg', 'Shikoni trendet'),
- ('kuriozitete', 'KURIOZITETE', 'Histori të vërteta nga siguria', 'Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456. Me mësimin që vlen edhe sot.', 'img/kuriozitete/foto-1947.jpg', 'Lexoni kuriozitetet'),
- ('kanali', 'YOUTUBE', 'Kanali i Cyberilly', 'Video të shkurtra që shpjegojnë sigurinë me shembuj nga jeta e përditshme. Çdo video e krijuar me ndihmën e AI shënohet qartë.', 'video/reel-mashtrim-apo-jo.jpg', 'Shikoni videot'),
- ('viruset', 'VIRUSET', 'Njihni viruset', 'Llojet e viruseve, si funksionojnë dhe si përhapen, si i dalloni dhe si i hiqni.', 'img/viruset/trojani.jpg', 'Njihni viruset'),
- ('kod-i-hapur', 'KOD I HAPUR', 'Mjete falas dhe të besueshme', 'Aplikacione me kod të hapur: çfarë bën secili, kush e ka krijuar dhe nga e shkarkoni në mënyrë të sigurt.', 'img/mjetet/bitwarden.jpg', 'Shikoni mjetet'),
- ('konfigurimi', 'KONFIGURIMI', 'Pajisjet, të rregulluara siç duhet', 'Udhëzime hap pas hapi për telefonin, kompjuterin, router-in dhe aplikacionet që përdorni çdo ditë.', 'img/viruset/spyware.jpg', 'Hapni udhëzimet'),
- ('bizneset', 'BIZNESET', 'Siguria për bizneset e vogla', 'Kopjet rezervë, qasja e punonjësve, faturat e rreme, pajisjet e zyrës dhe plani kur ndodh një incident.', 'img/viruset/infostealer.jpg', 'Hapni udhëzimet'),
-]
-kartat = '\n'.join(f"""                    <a class="karta karta-lajmi shfaq" href="../{d}/">
-                        <div class="karta-lajmi-foto"><img src="../assets/{f}" alt="" loading="lazy" width="1200" height="630"></div>
-                        <div class="karta-lajmi-trupi">
-                            <p class="lajmi-meta"><span class="etiketa">{tag}</span></p>
-                            <h2>{t}</h2>
-                            <p>{p}</p>
-                            <span class="lexo-me-shume">{l} <span aria-hidden="true">→</span></span>
-                        </div>
-                    </a>""" for d, tag, t, p, f, l in RUBRIKAT)
-faqja = head('Rubrikat e Cyberilly: lajme, trende, viruse, mjete dhe udhëzime', 'Të gjitha rubrikat e Cyberilly në një vend: lajme, trende, kuriozitete, video, viruset, mjete me kod të hapur dhe udhëzime për familjet e bizneset.', '../', f'{BAZA}rubrikat/', 'og-cyberilly.jpg') + koka_faqes('../', False, True) + f"""
-    <main id="kryesore">
-        <section class="seksion faqja-lajmeve">
-            <div class="enve">
-                <header class="seksion-koka shfaq">
-                    <p class="kod-etikete">// rubrikat</p>
-                    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Rubrikat e <span class="gradient-teksti">Cyberilly</span></h1>
-                    <p class="seksion-hyrja">Çdo rubrikë ka faqen e vet: klikoni kartën dhe ajo hapet më vete. Të gjitha janë në shqip, të thjeshta për çdo moshë, dhe përditësohen rregullisht.</p>
-                </header>
-                <div class="lista-lajmeve">
-{kartat}
-                </div>
-            </div>
-        </section>
-    </main>
-""" + fundi_faqes('../')
-(REPO / 'rubrikat').mkdir(exist_ok=True)
-(REPO / 'rubrikat' / 'index.html').write_text(faqja, encoding='utf-8')
-
 # ---------------------------------------------------------------- kartat në kreu dhe sitemap
 idx = (REPO / 'index.html').read_text(encoding='utf-8')
+idx = re.sub(r'<a href="rubrikat/">Rubrikat</a>|<div class="menuja-grupi">.*?</div>\n                </div>', lambda m: grupi_rubrikave(''), idx, count=1, flags=re.S)
 def live(tag, href, tekst, pershkrim=None):
     global idx
     blloku = re.search(r'<p class="udhezimi-tag">' + re.escape(tag) + r'</p>.*?</article>', idx, re.S)
@@ -507,7 +469,7 @@ if '<link rel="canonical"' not in idx:
 idx = idx.replace('<meta property="og:image" content="assets/img/og-cyberilly.jpg">', f'<meta property="og:image" content="{BAZA}assets/img/og-cyberilly.jpg">\n    <meta property="og:url" content="{BAZA}">')
 (REPO / 'index.html').write_text(idx, encoding='utf-8')
 
-faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset', 'kanali', 'trendet', 'rubrikat')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
+faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset', 'kanali', 'trendet')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
     f'  <url><loc>{BAZA}{f}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for f in faqet) + '</urlset>\n'
 (REPO / 'sitemap.xml').write_text(xml, encoding='utf-8')
