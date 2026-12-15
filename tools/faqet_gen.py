@@ -56,7 +56,7 @@ def foto_fig(dosja, f, k):
     # Foto 1200×630 me kredinë poshtë: k = ('Autori', 'lidhja'[, 'Burimi, p.sh. Wikimedia Commons']) ose None për ilustrimet tona
     if not f or not (REPO / 'assets/img' / dosja / f).exists():
         return ''
-    kr = f'Foto: <a href="{k[1]}" target="_blank" rel="noopener">{html.escape(k[0])}</a> / {k[2] if len(k) > 2 else "Unsplash"}' if k else 'Ilustrim: Cyberilly'
+    kr = f'{"Burimi" if ":" in k[0] else "Foto"}: <a href="{k[1]}" target="_blank" rel="noopener">{html.escape(k[0])}</a> / {k[2] if len(k) > 2 else "Unsplash"}' if k else 'Ilustrim: Cyberilly'
     return f'''<figure class="kuriozitet-foto"><span><img src="../assets/img/{dosja}/{f}" alt="" width="1200" height="630" loading="lazy"></span><figcaption>{kr}</figcaption></figure>
         '''
 
@@ -136,7 +136,18 @@ VIR = [
 ]
 trupi = '<p>Në gjuhën e përditshme, çdo program i keq quhet «virus». Specialistët i thonë <strong>malware</strong> (program keqdashës), dhe viruset janë vetëm një nga llojet e tij. Ja dhjetë më të zakonshmit: si funksionojnë, si përhapen, si i dalloni dhe si i hiqni.</p>\n'
 # Fotot e viruseve: id → (skedari te assets/img/viruset/, kredia ose None për ilustrim)
-VIR_FOTO = {}
+VIR_FOTO = {
+ 'virusi': ('virusi.jpg', ('Ed Hardie', 'https://unsplash.com/photos/1C5F88Af9ZU')),
+ 'krimbi': ('krimbi.jpg', ('Kirill Sh', 'https://unsplash.com/photos/eVWWr6nmDf8')),
+ 'trojani': ('trojani.jpg', ('Mtheletter, CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Trojan_Horse_in_the_town_square.jpg', 'Wikimedia Commons')),
+ 'ransomware': ('ransomware.jpg', None),
+ 'spyware': ('spyware.jpg', ('Vitaly Gariev', 'https://unsplash.com/photos/lMScFOdgRNg')),
+ 'infostealer': ('infostealer.jpg', ('Vitaly Gariev', 'https://unsplash.com/photos/ygVEIaDM6DE')),
+ 'stalkerware': ('stalkerware.jpg', ('Bernd Dittrich', 'https://unsplash.com/photos/WOeiFjKnl-I')),
+ 'adware': ('adware.jpg', None),
+ 'botnet': ('botnet.jpg', None),
+ 'rootkit': ('rootkit.jpg', ('Félix Girault', 'https://unsplash.com/photos/QyhfOCA_ldM')),
+}
 trupi += '\n'.join(f'''<section class="njohuri" id="{a}">
     <div class="njohuri-koka">{ikona(k)}<div><h2>{t}</h2><small>{sub}</small></div></div>
     {foto_fig('viruset', *VIR_FOTO.get(a, (None, None)))}<p>{p}</p>
@@ -190,7 +201,18 @@ trupi += '''<section class="karta-mjeti mjeti-fillo" id="fillo">
 </section>
 '''
 # Fotot e mjeteve: id → (skedari te assets/img/mjetet/, kredia ose None për ilustrim)
-MJ_FOTO = {}
+MJ_FOTO = {
+ 'bitwarden': ('bitwarden.jpg', ('pamje ekrani: VulcanSphere, GPLv3', 'https://commons.wikimedia.org/wiki/File:Bitwarden_Desktop_2025.7.0_screenshot.webp', 'Wikimedia Commons')),
+ 'keepassxc': ('keepassxc.jpg', ('pamje ekrani: VulcanSphere, GPL', 'https://commons.wikimedia.org/wiki/File:KeePassXC_2.7.10_entries_screenshot.webp', 'Wikimedia Commons')),
+ 'signal': ('signal.jpg', ('logo: Signal, domen publik', 'https://commons.wikimedia.org/wiki/File:Signal-Logo.svg', 'Wikimedia Commons')),
+ 'firefox': ('firefox.jpg', ('pamje ekrani: VulcanSphere, MPL 2.0 / CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Firefox_133.0.3_on_Linux_screenshot.webp', 'Wikimedia Commons')),
+ 'ublock': ('ublock.jpg', ('logo: Raymond Hill, domen publik', 'https://commons.wikimedia.org/wiki/File:UBlock_Origin.svg', 'Wikimedia Commons')),
+ 'veracrypt': ('veracrypt.jpg', None),
+ 'aegis': ('aegis.jpg', ('pamje ekrani: VulcanSphere, GPLv3', 'https://commons.wikimedia.org/wiki/File:Aegis_Authenticator_3.2_screenshot.png', 'Wikimedia Commons')),
+ 'ente-auth': ('ente-auth.jpg', None),
+ 'tor': ('tor.jpg', ('ikona: Usertoop, CC0', 'https://commons.wikimedia.org/wiki/File:Tor-browser-icon.svg', 'Wikimedia Commons')),
+ 'thunderbird': ('thunderbird.jpg', ('pamje ekrani: Victor Matheus Amaral, CC0', 'https://commons.wikimedia.org/wiki/File:Mozilla_Thunderbird_140_ESR_on_Debian_13_(Trixie)_and_KDE_Plasma_6.png', 'Wikimedia Commons')),
+}
 trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
     <h3>{n}</h3>
     <p class="mjeti-lloji">{lloji}</p>
@@ -414,6 +436,45 @@ faqe('trendet', 'Trendet: çfarë po ndodh në botë te siguria kibernetike', 'T
      'Trendet më të reja të teknologjisë dhe sigurisë, me lidhjen te burimi dhe një përmbledhje të shkurtër në shqip.',
      trupi)
 
+# ---------------------------------------------------------------- RUBRIKAT (faqja me të gjitha rubrikat)
+RUBRIKAT = [
+ ('lajme', 'LAJME', 'Lajmet e sigurisë, në shqip', 'Çfarë ndodh në botën e sigurisë kibernetike, e shpjeguar shkurt: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju.', 'img/lajme/wizz-air-rrjedhje.jpg', 'Lexoni lajmet'),
+ ('trendet', 'TRENDET', 'Çfarë po ndodh në botë', 'Trendet më të reja të teknologjisë dhe sigurisë, me lidhje te burime të besuara dhe një përmbledhje të shkurtër në shqip.', 'img/trendet/passkeys-perdorim.jpg', 'Shikoni trendet'),
+ ('kuriozitete', 'KURIOZITETE', 'Histori të vërteta nga siguria', 'Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456. Me mësimin që vlen edhe sot.', 'img/kuriozitete/foto-1947.jpg', 'Lexoni kuriozitetet'),
+ ('kanali', 'YOUTUBE', 'Kanali i Cyberilly', 'Video të shkurtra që shpjegojnë sigurinë me shembuj nga jeta e përditshme. Çdo video e krijuar me ndihmën e AI shënohet qartë.', 'video/reel-mashtrim-apo-jo.jpg', 'Shikoni videot'),
+ ('viruset', 'VIRUSET', 'Njihni viruset', 'Llojet e viruseve, si funksionojnë dhe si përhapen, si i dalloni dhe si i hiqni.', 'img/viruset/trojani.jpg', 'Njihni viruset'),
+ ('kod-i-hapur', 'KOD I HAPUR', 'Mjete falas dhe të besueshme', 'Aplikacione me kod të hapur: çfarë bën secili, kush e ka krijuar dhe nga e shkarkoni në mënyrë të sigurt.', 'img/mjetet/bitwarden.jpg', 'Shikoni mjetet'),
+ ('konfigurimi', 'KONFIGURIMI', 'Pajisjet, të rregulluara siç duhet', 'Udhëzime hap pas hapi për telefonin, kompjuterin, router-in dhe aplikacionet që përdorni çdo ditë.', 'img/viruset/spyware.jpg', 'Hapni udhëzimet'),
+ ('bizneset', 'BIZNESET', 'Siguria për bizneset e vogla', 'Kopjet rezervë, qasja e punonjësve, faturat e rreme, pajisjet e zyrës dhe plani kur ndodh një incident.', 'img/viruset/infostealer.jpg', 'Hapni udhëzimet'),
+]
+kartat = '\n'.join(f"""                    <a class="karta karta-lajmi shfaq" href="../{d}/">
+                        <div class="karta-lajmi-foto"><img src="../assets/{f}" alt="" loading="lazy" width="1200" height="630"></div>
+                        <div class="karta-lajmi-trupi">
+                            <p class="lajmi-meta"><span class="etiketa">{tag}</span></p>
+                            <h2>{t}</h2>
+                            <p>{p}</p>
+                            <span class="lexo-me-shume">{l} <span aria-hidden="true">→</span></span>
+                        </div>
+                    </a>""" for d, tag, t, p, f, l in RUBRIKAT)
+faqja = head('Rubrikat e Cyberilly: lajme, trende, viruse, mjete dhe udhëzime', 'Të gjitha rubrikat e Cyberilly në një vend: lajme, trende, kuriozitete, video, viruset, mjete me kod të hapur dhe udhëzime për familjet e bizneset.', '../', f'{BAZA}rubrikat/', 'og-cyberilly.jpg') + koka_faqes('../', False, True) + f"""
+    <main id="kryesore">
+        <section class="seksion faqja-lajmeve">
+            <div class="enve">
+                <header class="seksion-koka shfaq">
+                    <p class="kod-etikete">// rubrikat</p>
+                    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Rubrikat e <span class="gradient-teksti">Cyberilly</span></h1>
+                    <p class="seksion-hyrja">Çdo rubrikë ka faqen e vet: klikoni kartën dhe ajo hapet më vete. Të gjitha janë në shqip, të thjeshta për çdo moshë, dhe përditësohen rregullisht.</p>
+                </header>
+                <div class="lista-lajmeve">
+{kartat}
+                </div>
+            </div>
+        </section>
+    </main>
+""" + fundi_faqes('../')
+(REPO / 'rubrikat').mkdir(exist_ok=True)
+(REPO / 'rubrikat' / 'index.html').write_text(faqja, encoding='utf-8')
+
 # ---------------------------------------------------------------- kartat në kreu dhe sitemap
 idx = (REPO / 'index.html').read_text(encoding='utf-8')
 def live(tag, href, tekst, pershkrim=None):
@@ -446,7 +507,7 @@ if '<link rel="canonical"' not in idx:
 idx = idx.replace('<meta property="og:image" content="assets/img/og-cyberilly.jpg">', f'<meta property="og:image" content="{BAZA}assets/img/og-cyberilly.jpg">\n    <meta property="og:url" content="{BAZA}">')
 (REPO / 'index.html').write_text(idx, encoding='utf-8')
 
-faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset', 'kanali', 'trendet')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
+faqet = [''] + [f'{d}/' for d in ('lajme', 'kuriozitete', 'viruset', 'kod-i-hapur', 'konfigurimi', 'bizneset', 'kanali', 'trendet', 'rubrikat')] + sorted(f'lajme/{p.name}' for p in (REPO / 'lajme').glob('*.html') if p.name != 'index.html')
 xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
     f'  <url><loc>{BAZA}{f}</loc><lastmod>{__import__('datetime').date.today().isoformat()}</lastmod></url>\n' for f in faqet) + '</urlset>\n'
 (REPO / 'sitemap.xml').write_text(xml, encoding='utf-8')

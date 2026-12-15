@@ -78,6 +78,26 @@ const SKENAT = {
     <p class="mire">✓ «mollë-ura-kitarë»</p>
   </div>
   <div class="anash"><p class="viti">2019</p><p class="tit">23,2 milionë</p><p class="nen">llogari me «123456»</p></div>`,
+  // ---- viruset (çelësi «viruset/<id>» → assets/img/viruset/<id>.jpg)
+  'viruset/ransomware': `
+  <div class="wc" style="width:600px">
+    <div class="wc-koka">Skedarët tuaj janë kyçur!</div>
+    <div class="skedare">${['foto-familje.jpg','fatura.pdf','kontrata.docx','video.mp4'].map(f=>`<span>🔒 ${f}</span>`).join('')}</div>
+    <div class="celesi" style="border-color:#ffb020;color:#ffb020"><span>Paguani për t'i hapur</span><b style="font-family:Anton;font-size:34px">72:00:00</b></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:80px">Ransomware</p><p class="nen">skedarët peng për pagesë</p></div>`,
+  'viruset/adware': `
+  <div style="position:relative;width:600px;height:460px">
+    <div class="dritare" style="position:absolute;inset:0;width:auto"><div class="shir"><i></i><i></i><i></i><span>faqja-juaj.al</span></div><div style="padding:30px"><div style="height:18px;width:70%;background:#2b4677;border-radius:6px;margin-bottom:14px"></div><div style="height:18px;width:90%;background:#2b4677;border-radius:6px;margin-bottom:14px"></div><div style="height:18px;width:60%;background:#2b4677;border-radius:6px"></div></div></div>
+    ${[['FITUAT një iPhone!','#ff3d5a',40,120,-6],['Ofertë −90% 🔥','#ffb020',300,60,5],['Shkarkoni TANI','#3dff8c',260,250,-3],['Telefoni juaj është i ngadaltë!','#ff3d5a',30,330,4]].map(([t,c,x,y,r])=>`<div style="position:absolute;left:${x}px;top:${y}px;transform:rotate(${r}deg);background:#fff;color:#0d1a36;border:4px solid ${c};border-radius:14px;padding:16px 20px 14px;font-family:Montserrat;font-weight:600;font-size:24px;box-shadow:0 18px 40px rgba(0,0,0,.35)"><b style="position:absolute;right:-12px;top:-14px;width:30px;height:30px;border-radius:50%;background:${c};color:#fff;font-size:18px;text-align:center;line-height:30px">×</b>${t}</div>`).join('')}
+  </div>
+  <div class="anash"><p class="viti" style="font-size:100px">Adware</p><p class="nen">reklama që nuk i keni kërkuar</p></div>`,
+  'viruset/botnet': `
+  <svg class="iot" viewBox="0 0 700 460">
+    <g transform="translate(290,170)"><rect width="120" height="120" rx="20" fill="#2a0710" stroke="#ff3d5a" stroke-width="4"/><text x="60" y="78" text-anchor="middle" font-family="Anton" font-size="54" fill="#ff3d5a">C&amp;C</text></g>
+    ${[[40,30,'💻'],[40,200,'📷'],[40,370,'📱'],[580,30,'📡'],[580,200,'🖨️'],[580,370,'💻'],[310,10,'📺'],[310,390,'⌚']].map(([x,y,e])=>`<line x1="${x+40}" y1="${y+30}" x2="350" y2="230" stroke="#ff3d5a" stroke-width="3" stroke-dasharray="10 8"/><g transform="translate(${x},${y})"><rect width="80" height="60" rx="14" fill="#0d1a36" stroke="#eafff3" stroke-width="3"/><text x="40" y="42" text-anchor="middle" font-size="30">${e}</text></g>`).join('')}
+  </svg>
+  <div class="anash"><p class="viti" style="font-size:110px">Botnet</p><p class="nen">pajisje të pushtuara që sulmojnë së bashku</p></div>`,
 };
 
 const CSS = `
@@ -152,9 +172,11 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
     if (vetem && vetem !== id) continue;
     await p.setContent(`<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
-<style>${CSS}</style></head><body><div class="sfond"></div><div class="rrjeta"></div><div class="skena">${html}</div><div class="marka">CYBERILLY · KURIOZITET</div></body></html>`, { waitUntil: 'networkidle' });
+<style>${CSS}</style></head><body><div class="sfond"></div><div class="rrjeta"></div><div class="skena">${html}</div><div class="marka">CYBERILLY · ${id.startsWith('viruset/') ? 'VIRUSET' : 'KURIOZITET'}</div></body></html>`, { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
-    await p.screenshot({ path: path.join(dosja, `kur-${id}.jpg`), type: 'jpeg', quality: 86 });
+    const dalja = id.includes('/') ? path.join(REPO, 'assets/img', id + '.jpg') : path.join(dosja, `kur-${id}.jpg`);
+    fs.mkdirSync(path.dirname(dalja), { recursive: true });
+    await p.screenshot({ path: dalja, type: 'jpeg', quality: 86 });
     console.log('gati', id);
   }
   await b.close();
