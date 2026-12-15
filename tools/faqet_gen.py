@@ -406,7 +406,7 @@ trupi = '''<p>Videot tona janë të shkurtra, në shqip dhe me shembuj nga jeta 
     <figcaption><strong>{t}</strong><span>{d}</span><small>Krijuar me ndihmën e AI · animacion dhe muzikë origjinale{(' · <a href="' + yt + '" target="_blank" rel="noopener">në YouTube ↗</a>') if yt else ''}</small></figcaption>
 </figure>''' for f, t, d, yt in VIDEOT) + '\n</div>'
 faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 'Video të shkurtra në shqip për mashtrimet, fjalëkalimet dhe llogaritë: shikojini këtu ose në kanalin e Cyberilly në YouTube.',
-     'Kanali', 'VIDEO', 'Kanali i <span class="gradient-teksti">Cyberilly</span>',
+     'YouTube', 'VIDEO', 'Kanali i <span class="gradient-teksti">Cyberilly</span>',
      'Video të shkurtra që shpjegojnë sigurinë me shembuj nga jeta e përditshme. Çdo video e krijuar me ndihmën e AI shënohet qartë.',
      trupi)
 
