@@ -772,3 +772,11 @@ code { font-family: var(--shkronja-kodi); font-size: .88em; color: var(--theksi)
 .forma-sukses { margin-top: 1.5rem; border-color: rgba(var(--ok-rgb), .45); }
 .forma-sukses:focus { outline: none; }
 .karta[hidden], form[hidden] { display: none !important; }
+
+/* Kartat e rubrikave: e gjithë karta hap faqen e vet */
+#se-shpejti .karta { position: relative; cursor: pointer; }
+#se-shpejti .karta .lexo-me-shume::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+#se-shpejti .karta:focus-within { border-color: rgba(var(--c1), .6); }
+.fundi-rubrikat { font-family: var(--shkronja); font-size: .9rem; line-height: 1.9; text-align: center; }
+.fundi-rubrikat a { color: var(--teksti-zbehte); text-decoration: none; }
+.fundi-rubrikat a:hover { color: var(--theksi); }
