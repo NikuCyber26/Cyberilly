@@ -164,6 +164,17 @@ trupi = '''<h2>Çfarë do të thotë «kod i hapur»</h2>
 <p>Kod i hapur nuk do të thotë automatikisht «pa gabime». Do të thotë që gabimet dhe sjelljet e dyshimta gjenden më lehtë, sepse shumë sy e shohin. Mjetet më poshtë janë të njohura, përdoren nga miliona njerëz dhe zhvillohen prej vitesh.</p>
 <p><strong>Kujdes nga faqet false.</strong> Mashtruesit blejnë reklama në kërkim me emrat e këtyre programeve dhe ju çojnë te kopje me virus. Shkruani vetë adresën zyrtare që japim këtu, ose shkarkoni nga dyqani zyrtar i telefonit.</p>
 '''
+trupi += '''<section class="karta-mjeti mjeti-fillo" id="fillo">
+    <h3>Nuk dini nga t'ia nisni? Filloni me këto tre</h3>
+    <p class="mjeti-lloji">3 programe falas · rreth 15 minuta</p>
+    <ol class="hapat-fillo">
+        <li><a href="#bitwarden"><strong>Bitwarden</strong></a> për fjalëkalimet: instaloni aplikacionin, krijoni një fjalëkalim kryesor të fortë, dhe të gjitha të tjerat i krijon dhe i mban mend ai.</li>
+        <li><a href="#ublock"><strong>uBlock Origin</strong></a> në shfletues: bllokon reklamat dhe shumë faqe të rrezikshme. Shkarkojeni vetëm nga dyqani zyrtar i shtojcave; punon më mirë në Firefox.</li>
+        <li><a href="#aegis"><strong>Aegis</strong></a> në Android ose <a href="#ente-auth"><strong>Ente Auth</strong></a> në iPhone, për kodet e verifikimit me dy hapa, në vend të SMS-ve që mund të vidhen.</li>
+    </ol>
+    <p><strong>Një këshillë, seriozisht:</strong> kur aktivizoni verifikimin me dy hapa, ruani kodet rezervë që ju jep secila llogari, dhe mos e harroni fjalëkalimin kryesor të Bitwarden. Pa to, mund të mbeteni jashtë llogarive tuaja.</p>
+</section>
+'''
 trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
     <h3>{n}</h3>
     <p class="mjeti-lloji">{lloji}</p>

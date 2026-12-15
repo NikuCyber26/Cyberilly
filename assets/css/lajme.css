@@ -166,3 +166,6 @@
     .kuriozitet { grid-template-columns: 1fr; }
     .kuriozitet-viti { padding-top: 0; margin-bottom: .2rem; }
 }
+.mjeti-fillo { border-color: var(--theksi); box-shadow: 0 0 0 1px var(--theksi) inset; }
+.hapat-fillo { padding-left: 1.3rem; margin: .8rem 0 1rem; }
+.hapat-fillo li { margin-bottom: .6rem; line-height: 1.6; }
