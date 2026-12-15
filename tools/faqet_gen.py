@@ -50,15 +50,24 @@ KUR = [
  ('2017', 'WannaCry dhe «çelësi i fikjes»', 'Më 12 maj 2017, ransomware-i WannaCry u përhap në gjithë botën dhe kodoi skedarët e kompjuterëve. Vetëm në Angli u prekën të paktën 81 nga 236 institucione spitalore të shërbimit shëndetësor, dhe sipas zyrës britanike të auditimit u anuluan mbi 6 900 takime me mjekun. Sulmi u ndal kur një studiues aktivizoi pa dashje një «çelës fikjeje» që ishte fshehur në kodin e vetë virusit.', 'NAO, Zyra Kombëtare e Auditimit (Mbretëria e Bashkuar)', 'https://www.nao.org.uk/reports/investigation-wannacry-cyber-attack-and-the-nhs/'),
  ('2019', '23 milionë llogari me fjalëkalimin «123456»', 'Kur Qendra Kombëtare e Sigurisë Kibernetike e Britanisë analizoi llogaritë e rrjedhura në internet, gjeti se 23,2 milionë llogari në botë përdornin fjalëkalimin «123456». Një fjalëkalim i tillë gjendet nga sulmuesit për më pak se një sekondë. Tri fjalë të rastësishme bashkë, për shembull «mollë-ura-kitarë», janë shumë më të forta dhe më të lehta për t\'u mbajtur mend.', 'NCSC (Mbretëria e Bashkuar)', 'https://www.ncsc.gov.uk/news/most-hacked-passwords-revealed-as-uk-cyber-survey-exposes-gaps-in-online-security'),
 ]
+# Foto: assets/img/kuriozitete/kur-<viti>.jpg (ilustrim nga tools/kur_foto.js), ose shtoni si fushë të 6-të
+# emrin e skedarit dhe si të 7-të kredinë ('Fotografi', 'lidhja e fotos') për një foto nga Unsplash.
+def kur_foto(e):
+    v = e[0]; f = e[5] if len(e) > 5 else f'kur-{v}.jpg'; k = e[6] if len(e) > 6 else None
+    if not (REPO / 'assets/img/kuriozitete' / f).exists():
+        return ''
+    kr = f'Foto: <a href="{k[1]}" target="_blank" rel="noopener">{html.escape(k[0])}</a> / Unsplash' if k else 'Ilustrim: Cyberilly'
+    return f'''<figure class="kuriozitet-foto"><span><img src="../assets/img/kuriozitete/{f}" alt="" width="1200" height="630" loading="lazy"></span><figcaption>{kr}</figcaption></figure>
+        '''
 trupi = '\n'.join(f'''<section class="kuriozitet">
-    <p class="kuriozitet-viti">{v}</p>
+    <p class="kuriozitet-viti">{e[0]}</p>
     <div>
-        <h2>{t}</h2>
-        <p>{p}</p>
-        <p class="burimi-faktit">Burimi: <a href="{u}" target="_blank" rel="noopener">{b}</a></p>
+        {kur_foto(e)}<h2>{e[1]}</h2>
+        <p>{e[2]}</p>
+        <p class="burimi-faktit">Burimi: <a href="{e[4]}" target="_blank" rel="noopener">{e[3]}</a></p>
     </div>
-</section>''' for v, t, p, b, u in KUR)
-faqe('kuriozitete', 'Kuriozitete nga bota e sigurisë kibernetike', 'Molla që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456: histori të vërteta nga bota e sigurisë kibernetike, me burimet.',
+</section>''' for e in KUR)
+faqe('kuriozitete', 'Kuriozitete nga bota e sigurisë kibernetike', 'Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456: histori të vërteta nga bota e sigurisë kibernetike, me burimet.',
      'Kuriozitete', 'KURIOZITETE', 'Kuriozitete nga bota e <span class="gradient-teksti">sigurisë</span>',
      'Histori të vërteta, disa qesharake e disa të frikshme, nga 75 vitet e para të kompjuterëve dhe të internetit. Pas secilës ka një mësim që vlen edhe sot. Për çdo fakt tregojmë burimin.',
      trupi, foto='faqet/kuriozitete.jpg', kredi=('Niklas König', 'https://unsplash.com/photos/vintage-computer-with-a-crt-monitor-and-floppy-drives-1cTFuvI14J4'),
@@ -418,7 +427,7 @@ if 'kuriozitete/' not in idx:
     karta_kur = '''                    <article class="karta udhezimi shfaq">
                         <p class="udhezimi-tag">KURIOZITETE</p>
                         <h3>Histori të vërteta nga siguria</h3>
-                        <p>Molla që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456. Me mësimin që vlen edhe sot.</p>
+                        <p>Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456. Me mësimin që vlen edhe sot.</p>
                         <a class="lexo-me-shume" href="kuriozitete/">Tani në faqe: lexoni kuriozitetet <span aria-hidden="true">→</span></a>
                     </article>
 '''

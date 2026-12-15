@@ -1,0 +1,161 @@
+// Ilustrimet e kurioziteteve (1200×630), në stilin e Cyberilly.
+// Përdorimi: node tools/kur_foto.js            → krijon të gjitha
+//            node tools/kur_foto.js 1988       → vetëm një
+// Del: assets/img/kuriozitete/kur-<viti>.jpg
+// Për një kuriozitet të ri, shtoni një skenë te SKENAT (HTML i lirë brenda kornizës 1200×630),
+// ose përdorni një foto falas nga Unsplash si te lajmet.
+const { chromium } = require('playwright');
+const path = require('path'), fs = require('fs');
+const REPO = path.resolve(__dirname, '..');
+
+const SKENAT = {
+  '1947': `
+  <div class="leter">
+    <div class="rr"><b>1545</b> Relay #70 Panel F</div>
+    <div class="rr dore">(moth) in relay.</div>
+    <div class="mole-vend"><div class="shirit"></div>
+      <svg class="mole" viewBox="0 0 200 120"><g fill="#5b4632"><ellipse cx="100" cy="60" rx="9" ry="34"/><path d="M96 40 C60 5 15 10 10 45 C8 70 50 80 94 66Z" opacity=".85"/><path d="M104 40 C140 5 185 10 190 45 C192 70 150 80 106 66Z" opacity=".85"/><path d="M95 70 C70 90 45 110 30 112 C55 95 80 82 95 74Z" opacity=".7"/><path d="M105 70 C130 90 155 110 170 112 C145 95 120 82 105 74Z" opacity=".7"/><path d="M98 28 L80 6 M102 28 L120 6" stroke="#5b4632" stroke-width="2"/></g></svg>
+    </div>
+    <div class="rr dore">First actual case of bug being found.</div>
+    <div class="rr"><b>1600</b> Arctangent started.</div>
+  </div>
+  <div class="anash"><p class="viti">1947</p><p class="tit">Harvard Mark II</p><p class="nen">mola, «bug»-u i parë</p></div>`,
+  '1971': `
+  <div class="crt"><div class="ekr">
+    <p>BBN-TENEX 1.25, BBN EXEC 1.30</p><p>@</p>
+    <p class="shk">I'M THE CREEPER : CATCH ME IF YOU CAN<span class="kursor"></span></p>
+  </div></div>
+  <div class="anash"><p class="viti">1971</p><p class="tit">Creeper</p><p class="nen">udhëtoi nëpër ARPANET</p></div>`,
+  '1988': `
+  <svg class="rrjet" viewBox="0 0 700 460">${(() => {
+    const N = [[80,80],[250,60],[420,90],[600,70],[140,220],[330,210],[520,230],[90,380],[270,370],[450,390],[630,360]];
+    const L = [[0,1],[1,2],[2,3],[0,4],[1,5],[2,5],[3,6],[4,5],[5,6],[4,7],[5,8],[6,9],[6,10],[7,8],[8,9],[9,10]];
+    const kuq = new Set([1,2,4,5,6,8,9]);
+    return L.map(([a,b]) => `<line x1="${N[a][0]}" y1="${N[a][1]}" x2="${N[b][0]}" y2="${N[b][1]}" stroke="${kuq.has(a)&&kuq.has(b)?'#ff3d5a':'#2b4677'}" stroke-width="3" ${kuq.has(a)&&kuq.has(b)?'stroke-dasharray="10 8"':''}/>`).join('') +
+      N.map(([x,y],i) => `<g transform="translate(${x-34},${y-26})"><rect width="68" height="46" rx="6" fill="#0d1a36" stroke="${kuq.has(i)?'#ff3d5a':'#00e85e'}" stroke-width="3"/><rect x="24" y="46" width="20" height="8" fill="#2b4677"/>${kuq.has(i)?'<text x="34" y="32" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="22" fill="#ff3d5a">×3</text>':'<circle cx="34" cy="23" r="6" fill="#00e85e"/>'}</g>`).join('');
+  })()}</svg>
+  <div class="anash"><p class="viti">1988</p><p class="tit">Krimbi Morris</p><p class="nen">kopje mbi kopje, derisa u bllokuan</p></div>`,
+  '1996': `
+  <div class="peshk">
+    <svg viewBox="0 0 260 420" class="grep"><path d="M130 0 V250 C130 330 60 340 50 280" fill="none" stroke="#a9bfdc" stroke-width="10" stroke-linecap="round"/><path d="M50 280 L34 300 L66 296Z" fill="#a9bfdc"/></svg>
+    <div class="karte-fj"><span>••••••••</span><small>fjalëkalimi</small></div>
+  </div>
+  <div class="anash"><p class="viti">1996</p><p class="tit"><em>PH</em>ISHING</p><p class="nen">«peshkimi» me «ph» nga «phreaking»</p></div>`,
+  '2000': `
+  <div class="dritare">
+    <div class="shir"><i></i><i></i><i></i><span>Inbox</span></div>
+    <div class="em"><p><small>Nga:</small> një mik i njohur</p><p><small>Subjekti:</small> <b>ILOVEYOU</b></p><p class="tx">kindly check the attached LOVELETTER coming from me.</p>
+    <div class="bashk"><span class="ik">📄</span> LOVE-LETTER-FOR-YOU.TXT<em class="r">.vbs</em></div></div>
+  </div>
+  <div class="anash"><p class="viti">2000</p><p class="tit">«Të dua»</p><p class="nen">bashkëngjitja (attachment) që dukej si letër</p></div>`,
+  '2003': `
+  <div class="captcha">
+    <div class="tekst-cap"><span style="transform:rotate(-12deg) translateY(6px)">s</span><span style="transform:rotate(8deg)">m</span><span style="transform:rotate(-6deg) translateY(-8px)">w</span><span style="transform:rotate(14deg) translateY(4px)">m</span><svg viewBox="0 0 520 160"><path d="M0 90 C120 30 220 150 330 70 S480 40 520 100" stroke="#0076e9" stroke-width="5" fill="none"/></svg></div>
+    <div class="robot"><span class="kut"></span> Nuk jam robot</div>
+  </div>
+  <div class="anash"><p class="viti">2003</p><p class="tit">CAPTCHA</p><p class="nen">testi që ndan njerëzit nga robotët</p></div>`,
+  '2016': `
+  <svg class="iot" viewBox="0 0 700 460">
+    ${[[70,60],[70,200],[70,340],[250,40],[250,380]].map(([x,y],i)=> i%2===0
+      ? `<g transform="translate(${x},${y})"><rect width="90" height="52" rx="12" fill="#0d1a36" stroke="#ff3d5a" stroke-width="3"/><circle cx="45" cy="26" r="14" fill="none" stroke="#ff3d5a" stroke-width="4"/><circle cx="45" cy="26" r="5" fill="#ff3d5a"/></g><line x1="${x+90}" y1="${y+26}" x2="520" y2="230" stroke="#ff3d5a" stroke-width="3" stroke-dasharray="10 8"/>`
+      : `<g transform="translate(${x},${y})"><rect y="20" width="100" height="36" rx="8" fill="#0d1a36" stroke="#ff3d5a" stroke-width="3"/><line x1="22" y1="20" x2="12" y2="0" stroke="#ff3d5a" stroke-width="4"/><line x1="78" y1="20" x2="88" y2="0" stroke="#ff3d5a" stroke-width="4"/><circle cx="25" cy="38" r="4" fill="#ff3d5a"/><circle cx="42" cy="38" r="4" fill="#ff3d5a"/></g><line x1="${x+100}" y1="${y+38}" x2="520" y2="230" stroke="#ff3d5a" stroke-width="3" stroke-dasharray="10 8"/>`).join('')}
+    <g transform="translate(520,150)"><rect width="130" height="160" rx="12" fill="#0d1a36" stroke="#2b4677" stroke-width="3"/><rect x="18" y="22" width="94" height="14" rx="4" fill="#2b4677"/><rect x="18" y="50" width="94" height="14" rx="4" fill="#2b4677"/><text x="65" y="125" text-anchor="middle" font-family="Anton" font-size="40" fill="#ff3d5a">DOWN</text></g>
+  </svg>
+  <div class="anash"><p class="viti">2016</p><p class="tit">Mirai</p><p class="nen">kamera dhe router-a me fjalëkalimin e fabrikës</p></div>`,
+  '2017': `
+  <div class="wc">
+    <div class="wc-koka">Ooops, your files have been encrypted!</div>
+    <div class="skedare">${['foto.jpg','raporti.docx','pacientet.xlsx','takimet.pdf'].map(f=>`<span>🔒 ${f}<em>.WNCRY</em></span>`).join('')}</div>
+    <div class="celesi"><span>kill switch</span><b class="toggle"><i></i></b></div>
+  </div>
+  <div class="anash"><p class="viti">2017</p><p class="tit">WannaCry</p><p class="nen">u ndal nga «çelësi i fikjes»</p></div>`,
+  '2019': `
+  <div class="login">
+    <p class="et">Fjalëkalimi</p>
+    <div class="fusha">123456<span class="kursor"></span></div>
+    <div class="matesi"><i></i></div>
+    <p class="gjet">⚠ gjendet për më pak se 1 sekondë</p>
+    <p class="mire">✓ «mollë-ura-kitarë»</p>
+  </div>
+  <div class="anash"><p class="viti">2019</p><p class="tit">23,2 milionë</p><p class="nen">llogari me «123456»</p></div>`,
+};
+
+const CSS = `
+*{margin:0;box-sizing:border-box}
+body{width:1200px;height:630px;overflow:hidden;background:#050b1c;color:#eef4ff;position:relative;font-family:'Chakra Petch'}
+.sfond{position:absolute;inset:0;background:radial-gradient(ellipse 60% 70% at 32% 50%,rgba(0,118,233,.26),transparent 70%),radial-gradient(ellipse 40% 50% at 95% 100%,rgba(0,232,94,.14),transparent 70%)}
+.rrjeta{position:absolute;inset:0;background-image:linear-gradient(rgba(0,232,94,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,118,233,.06) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 40% 50%,#000 30%,transparent 85%)}
+.skena{position:absolute;inset:0;display:flex;align-items:center;padding:0 60px;gap:50px}
+.skena>:first-child{flex:none}
+.anash{flex:1}
+.viti{font-family:Anton;font-size:120px;line-height:1;background:linear-gradient(90deg,#00e85e,#00a5af 50%,#0076e9);-webkit-background-clip:text;color:transparent}
+.tit{font-size:46px;font-weight:700;margin-top:8px}
+.tit em{font-style:normal;color:#00e85e}
+.nen{font-family:'JetBrains Mono';font-size:21px;color:#a9bfdc;margin-top:10px;line-height:1.4}
+.marka{position:absolute;right:40px;bottom:30px;font-weight:700;font-size:18px;letter-spacing:4px;background:linear-gradient(90deg,#00e85e,#0076e9);-webkit-background-clip:text;color:transparent}
+.kursor{display:inline-block;width:.55em;height:1em;background:currentColor;vertical-align:-.12em;margin-left:4px}
+/* 1947 */
+.leter{width:560px;height:500px;background:#efe6cf;border-radius:6px;padding:40px 44px;color:#2e3a59;font-family:'JetBrains Mono';font-size:22px;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(0,0,0,.5);background-image:repeating-linear-gradient(transparent 0 43px,rgba(46,58,89,.18) 43px 44px)}
+.leter .rr{height:44px;line-height:44px}.leter b{color:#7a2b2b;margin-right:14px}
+.leter .dore{font-family:Caveat;font-size:32px;color:#1e2b55}
+.mole-vend{position:relative;height:150px;display:flex;justify-content:center;align-items:center}
+.mole{width:230px}.shirit{position:absolute;width:300px;height:90px;background:rgba(255,255,255,.45);border:1px solid rgba(0,0,0,.08);transform:rotate(-3deg)}
+/* 1971 */
+.crt{width:640px;height:440px;border-radius:34px;background:#1a2438;padding:30px;box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 0 4px #2b4677}
+.ekr{height:100%;border-radius:20px;background:radial-gradient(ellipse at center,#06260f,#010a04);padding:40px 36px;font-family:'JetBrains Mono';font-size:24px;color:#38ff7a;text-shadow:0 0 10px rgba(56,255,122,.7);line-height:1.7}
+.ekr .shk{font-weight:700;margin-top:20px;font-size:27px}
+/* 1988, 2016 */
+.rrjet,.iot{width:640px;height:auto}
+/* 1996 */
+.peshk{width:520px;height:520px;position:relative}
+.grep{position:absolute;left:150px;top:-60px;width:220px}
+.karte-fj{position:absolute;left:150px;top:205px;width:330px;padding:22px 26px;border-radius:16px;background:#0d1a36;border:3px solid #00e85e;transform:rotate(-8deg);font-family:'JetBrains Mono'}
+.karte-fj span{display:block;font-size:40px;letter-spacing:6px;color:#00e85e}.karte-fj small{color:#a9bfdc;font-size:18px}
+/* 2000 */
+.dritare{width:620px;border-radius:16px;overflow:hidden;background:#0d1a36;border:3px solid #2b4677;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.shir{display:flex;gap:8px;align-items:center;padding:14px 18px;background:#081227;color:#7f97ba;font-family:'JetBrains Mono';font-size:18px}
+.shir i{width:14px;height:14px;border-radius:50%;background:#2b4677}.shir span{margin-left:12px}
+.em{padding:28px 30px;font-family:Montserrat;font-size:23px;line-height:1.6}
+.em small{color:#7f97ba;font-size:20px}.em b{color:#ff3d5a;font-family:'Chakra Petch';font-size:28px}
+.em .tx{color:#c9d8ee;font-size:20px;margin:12px 0 22px}
+.bashk{display:inline-flex;gap:10px;align-items:center;padding:14px 20px;border-radius:12px;border:3px dashed #ff3d5a;background:rgba(255,61,90,.08);font-family:'JetBrains Mono';font-size:21px}
+.bashk em.r{color:#ff3d5a;font-style:normal;font-weight:700}
+/* 2003 */
+.captcha{width:560px;padding:34px;border-radius:18px;background:#0d1a36;border:3px solid #2b4677}
+.tekst-cap{position:relative;height:170px;border-radius:12px;background:repeating-linear-gradient(45deg,#13254a 0 12px,#0f1f40 12px 24px);display:flex;justify-content:center;align-items:center;gap:6px;font-family:'Chakra Petch';font-weight:700;font-size:96px;color:#eef4ff;font-style:italic}
+.tekst-cap span{display:inline-block}.tekst-cap svg{position:absolute;inset:0;width:100%;height:100%}
+.robot{margin-top:26px;display:flex;align-items:center;gap:18px;font-family:Montserrat;font-size:28px;font-weight:600}
+.robot .kut{width:44px;height:44px;border-radius:8px;border:3px solid #00e85e;position:relative}
+.robot .kut::after{content:'';position:absolute;left:12px;top:4px;width:12px;height:24px;border:solid #00e85e;border-width:0 5px 5px 0;transform:rotate(45deg)}
+/* 2017 */
+.wc{width:640px;border-radius:16px;overflow:hidden;border:3px solid #ff3d5a;background:#2a0710;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.wc-koka{background:#b3122e;padding:22px 26px;font-weight:700;font-size:30px}
+.skedare{padding:24px 26px;display:grid;grid-template-columns:1fr 1fr;gap:12px;font-family:'JetBrains Mono';font-size:19px;color:#ffc2cc}
+.skedare em{color:#ff3d5a;font-style:normal;font-weight:700}
+.celesi{margin:6px 26px 26px;padding:18px 22px;border-radius:12px;background:#0d1a36;border:3px solid #00e85e;display:flex;align-items:center;justify-content:space-between;font-family:'JetBrains Mono';font-size:26px;font-weight:700;color:#00e85e}
+.toggle{width:86px;height:44px;border-radius:22px;background:#00e85e;position:relative}.toggle i{position:absolute;right:5px;top:5px;width:34px;height:34px;border-radius:50%;background:#04101f}
+/* 2019 */
+.login{width:540px;padding:38px;border-radius:18px;background:#0d1a36;border:3px solid #2b4677;font-family:Montserrat}
+.login .et{color:#a9bfdc;font-size:22px;font-weight:600}
+.fusha{margin-top:12px;padding:18px 22px;border-radius:12px;border:3px solid #ff3d5a;font-family:'JetBrains Mono';font-size:48px;font-weight:700;letter-spacing:4px}
+.matesi{margin-top:18px;height:14px;border-radius:7px;background:#2b4677}.matesi i{display:block;width:12%;height:100%;border-radius:7px;background:#ff3d5a}
+.gjet{margin-top:16px;color:#ff3d5a;font-weight:700;font-size:22px}
+.mire{margin-top:14px;color:#00e85e;font-family:'JetBrains Mono';font-size:24px;font-weight:700}
+`;
+
+(async () => {
+  const vetem = process.argv[2];
+  const dosja = path.join(REPO, 'assets/img/kuriozitete'); fs.mkdirSync(dosja, { recursive: true });
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
+  for (const [id, html] of Object.entries(SKENAT)) {
+    if (vetem && vetem !== id) continue;
+    await p.setContent(`<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<style>${CSS}</style></head><body><div class="sfond"></div><div class="rrjeta"></div><div class="skena">${html}</div><div class="marka">CYBERILLY · KURIOZITET</div></body></html>`, { waitUntil: 'networkidle' });
+    await p.evaluate(() => document.fonts.ready);
+    await p.screenshot({ path: path.join(dosja, `kur-${id}.jpg`), type: 'jpeg', quality: 86 });
+    console.log('gati', id);
+  }
+  await b.close();
+})();
