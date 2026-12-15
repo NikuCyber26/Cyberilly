@@ -660,7 +660,7 @@
                     <input type="hidden" name="access_key" value="45bedd43-5bea-4449-bff9-465ac29f8e3d">
                     <input type="checkbox" name="botcheck" class="fshehur" tabindex="-1" autocomplete="off" aria-hidden="true">
                     <div class="forma-butonat">
-                        <button class="btn btn-neon" type="submit" id="butoni-dergimit">Dërgojeni mesazhin <span aria-hidden="true">→</span></button>
+                        <button class="btn btn-neon" type="submit" id="butoni-dergimit">Dërgo <span aria-hidden="true">→</span></button>
                     </div>
                     <p class="forma-shenim forma-privatesia">Mesazhi dërgohet në email-in e Cyberilly përmes shërbimit Web3Forms. Të dhënat tuaja përdoren vetëm për t'ju kthyer përgjigje.</p>
                     <div class="forma-rezerva" id="forma-rezerva" hidden>
@@ -732,7 +732,7 @@
                         f.hidden = true; sukses.hidden = false; sukses.focus();
                     })
                     .catch(function () { rezerva.hidden = false; })
-                    .then(function () { clearTimeout(afati); butoni.disabled = false; butoni.innerHTML = 'Dërgojeni mesazhin <span aria-hidden="true">→</span>'; });
+                    .then(function () { clearTimeout(afati); butoni.disabled = false; butoni.innerHTML = 'Dërgo <span aria-hidden="true">→</span>'; });
             });
             document.getElementById("mesazh-i-ri").addEventListener("click", function () {
                 f.reset(); f.hidden = false; sukses.hidden = true; f.elements.emri.focus();
