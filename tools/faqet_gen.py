@@ -221,7 +221,7 @@ trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
     <a class="butoni-shkarkimit" href="{u}" target="_blank" rel="noopener">Shkarkojeni nga {ut} ↗</a>
 </section>''' for a, n, lloji, p, kush, ku, u, ut, k in MJ)
 faqe('kod-i-hapur', 'Mjete falas dhe të besueshme me kod të hapur', 'Menaxherë fjalëkalimesh, aplikacione mesazhesh, bllokues reklamash dhe mjete enkriptimi me kod të hapur: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
-     'Kod i hapur', 'KOD I HAPUR', 'Mjete falas dhe të <span class="gradient-teksti">besueshme</span>',
+     'Mjete falas', 'MJETE FALAS', 'Mjete falas dhe të <span class="gradient-teksti">besueshme</span>',
      'Dhjetë aplikacione me kod të hapur që ju mbrojnë çdo ditë: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
      trupi, permbajtja=[(a, n) for a, n, *_ in MJ],
      fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Lidhjet çojnë te faqet zyrtare të secilit projekt dhe u kontrolluan më 15 dhjetor 2026. Cyberilly nuk merr para nga asnjë prej tyre.</p>')
@@ -449,7 +449,7 @@ def live(tag, href, tekst, pershkrim=None):
         b2 = re.sub(r'(</h3>\s*<p>).*?(</p>)', lambda mm: mm.group(1) + pershkrim + mm.group(2), b2, flags=re.S)
     idx = idx.replace(b, b2)
 live('VIRUSET', 'viruset/', 'Tani në faqe: njihni viruset', 'Llojet e viruseve, si funksionojnë dhe si përhapen, si i dalloni dhe si i hiqni. Me grafika të thjeshta; shpjegimi me zë vjen me videot.')
-live('KOD I HAPUR', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
+live('MJETE FALAS', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
 live('KONFIGURIMI', 'konfigurimi/', 'Tani në faqe: udhëzimet')
 live('YOUTUBE', 'kanali/', 'Tani në faqe: shikoni videot')
 live('TRENDET', 'trendet/', 'Tani në faqe: shikoni trendet', 'Trendet më të reja të teknologjisë dhe sigurisë, me lidhje te burime të besuara dhe një përmbledhje të shkurtër në shqip.')

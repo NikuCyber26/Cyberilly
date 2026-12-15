@@ -50,7 +50,7 @@ body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:'Ch
     else if (m.lloji === 'telefon') s = `<img class="tel" src="${dataUrl(m.skedari)}">${anash}`;
     else if (m.lloji === 'logo') s = `<div class="logo"><img src="${dataUrl(m.skedari)}"></div>${anash}`;
     else s = `${m.html}${anash}`;
-    await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet"><style>${CSS}</style></head><body><div class="sfond"></div><div class="rrjeta"></div><div class="skena">${s}</div><div class="marka">CYBERILLY · KOD I HAPUR</div></body></html>`, { waitUntil: 'networkidle' });
+    await p.setContent(`<!doctype html><html><head><meta charset="utf-8"><link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet"><style>${CSS}</style></head><body><div class="sfond"></div><div class="rrjeta"></div><div class="skena">${s}</div><div class="marka">CYBERILLY · MJETE FALAS</div></body></html>`, { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
     await p.screenshot({ path: path.join(dosja, m.id + '.jpg'), type: 'jpeg', quality: 86 });
     console.log('gati', m.id);
