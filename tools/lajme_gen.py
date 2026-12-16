@@ -274,7 +274,7 @@ seksioni = '''        <!-- ===================== LAJME ===================== -->
             <div class="enve">
                 <header class="seksion-koka shfaq">
                     <p class="kod-etikete">// 05 · lajme</p>
-                    <h2>Lajmet E <span class="gradient-teksti">Sigurisë</span></h2>
+                    <h2>Lajmet e <span class="gradient-teksti">sigurisë</span></h2>
                     <p class="seksion-hyrja">Çfarë ndodh në botën e sigurisë kibernetike, e shpjeguar shkurt në shqip: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju. Për çdo lajm tregojmë burimin.</p>
                 </header>
                 <div class="lista-lajmeve">
