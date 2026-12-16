@@ -71,7 +71,7 @@ trupi = '\n'.join(f'''<section class="kuriozitet">
     </div>
 </section>''' for e in KUR)
 faqe('kuriozitete', 'Kuriozitete nga bota e sigurisë kibernetike', 'Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456: histori të vërteta nga bota e sigurisë kibernetike, me burimet.',
-     'Kuriozitete', 'KURIOZITETE', 'Kuriozitete nga Bota e <span class="gradient-teksti">Sigurisë</span>',
+     'Kuriozitete', 'KURIOZITETE', 'Kuriozitete Nga Bota E <span class="gradient-teksti">Sigurisë</span>',
      'Histori të vërteta, disa qesharake e disa të frikshme, nga 75 vitet e para të kompjuterëve dhe të internetit. Pas secilës ka një mësim që vlen edhe sot. Për çdo fakt tregojmë burimin.',
      trupi, foto='faqet/kuriozitete.jpg', kredi=('Niklas König', 'https://unsplash.com/photos/vintage-computer-with-a-crt-monitor-and-floppy-drives-1cTFuvI14J4'),
      fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:3rem">Burimet janë në anglisht; përkthimi dhe përshtatja janë të Cyberilly.</p>')
@@ -221,8 +221,8 @@ trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
     <p class="mjeti-te-dhena"><strong>Kush e krijon:</strong> {kush}<br><strong>Ku punon:</strong> {ku}{(('<br><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> ' + k[1:]) if k.startswith('!') else ('<br><strong>Këshillë:</strong> ' + k)) if k else ''}</p>
     <a class="butoni-shkarkimit" href="{u}" target="_blank" rel="noopener">Shkarkojeni nga {ut} ↗</a>
 </section>''' for a, n, lloji, p, kush, ku, u, ut, k in MJ)
-faqe('kod-i-hapur', 'Mjete Sigurie Falas dhe të Besueshme, me kod të hapur', 'Menaxherë fjalëkalimesh, aplikacione mesazhesh, bllokues reklamash dhe mjete enkriptimi me kod të hapur: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
-     'Mjete Sigurie Falas', 'MJETE FALAS', 'Mjete Sigurie Falas dhe të <span class="gradient-teksti">Besueshme</span>',
+faqe('kod-i-hapur', 'Mjete Sigurie Falas Dhe Të Besueshme, me kod të hapur', 'Menaxherë fjalëkalimesh, aplikacione mesazhesh, bllokues reklamash dhe mjete enkriptimi me kod të hapur: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
+     'Mjete Sigurie Falas', 'MJETE SIGURIE FALAS', 'Mjete Sigurie Falas Dhe Të <span class="gradient-teksti">Besueshme</span>',
      'Dhjetë aplikacione me kod të hapur që ju mbrojnë çdo ditë: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
      trupi, permbajtja=[(a, n) for a, n, *_ in MJ],
      fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Lidhjet çojnë te faqet zyrtare të secilit projekt dhe u kontrolluan më 15 dhjetor 2026. Cyberilly nuk merr para nga asnjë prej tyre.</p>')
@@ -316,7 +316,7 @@ DEV = [
 ]
 trupi = '<p>Shumica e sulmeve nuk kalojnë falë hakerëve gjenialë. Kalojnë sepse një cilësim i thjeshtë ka mbetur ashtu siç doli nga fabrika. Zgjidhni pajisjen tuaj dhe ndiqni hapat me radhë. Nuk ju duhet asnjë program shtesë.</p>\n' + '\n'.join(DEV)
 faqe('konfigurimi', 'Pajisjet, të rregulluara siç duhet: udhëzime hap pas hapi', 'Udhëzime hap pas hapi për sigurinë e telefonit Android, iPhone-it, kompjuterit me Windows, router-it, WhatsApp-it, llogarisë Google, Facebook-ut dhe për fëmijët online.',
-     'Konfigurimi', 'KONFIGURIMI', 'Pajisjet, të Rregulluara <span class="gradient-teksti">Siç Duhet</span>',
+     'Konfigurimi', 'KONFIGURIMI', 'Pajisjet, Të Rregulluara <span class="gradient-teksti">Siç Duhet</span>',
      'Udhëzime hap pas hapi për telefonin, kompjuterin, router-in dhe aplikacionet që përdorni çdo ditë. Rreth një orë për të gjitha, dhe i keni bërë për vite.',
      trupi, permbajtja=[('android', 'Android'), ('iphone', 'iPhone'), ('windows', 'Windows'), ('router', 'Router-i'), ('whatsapp', 'WhatsApp'), ('google', 'Google'), ('facebook', 'Facebook dhe Instagram'), ('femijet', 'Fëmijët online')],
      fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Menytë ndryshojnë nga një version në tjetrin. Nëse nuk e gjeni një cilësim, kërkojeni me emër te kërkimi i Cilësimeve, ose <a href="../#ndihme">na shkruani</a>.</p>')
@@ -388,7 +388,7 @@ BIZ = [
 ]
 trupi = '<p>Bizneset e vogla mendojnë shpesh se janë «shumë të vogla» për sulmuesit. Në të vërtetë janë objektivi i preferuar: kanë para, të dhëna klientësh dhe më pak mbrojtje se kompanitë e mëdha. Këto shtatë fusha mbulojnë pjesën më të madhe të rrezikut, pa ju kërkuar një departament IT.</p>\n' + '\n'.join(BIZ)
 faqe('bizneset', 'Siguria për bizneset e vogla: udhëzime hap pas hapi', 'Kopjet rezervë, qasja, faturat e rreme, pajisjet, faqja web, plani për incidentin dhe ekipi: udhëzime të thjeshta sigurie për bizneset e vogla.',
-     'Bizneset', 'BIZNESET', 'Siguria për <span class="gradient-teksti">Bizneset e Vogla</span>',
+     'Bizneset', 'BIZNESET', 'Siguria Për <span class="gradient-teksti">Bizneset E Vogla</span>',
      'Shtatë fusha që mbrojnë një biznes të vogël nga shumica e sulmeve, të shpjeguara thjesht dhe hap pas hapi.',
      trupi, permbajtja=[('kopjet', 'Kopjet rezervë'), ('qasja', 'Qasja'), ('faturat', 'Faturat e rreme'), ('pajisjet', 'Pajisjet'), ('faqja-web', 'Faqja web'), ('incidenti', 'Incidenti'), ('ekipi', 'Ekipi')])
 
@@ -407,7 +407,7 @@ trupi = '''<p>Videot tona janë të shkurtra, në shqip dhe me shembuj nga jeta 
     <figcaption><strong>{t}</strong><span>{d}</span><small>Krijuar me ndihmën e AI · animacion dhe muzikë origjinale{(' · <a href="' + yt + '" target="_blank" rel="noopener">në YouTube ↗</a>') if yt else ''}</small></figcaption>
 </figure>''' for f, t, d, yt in VIDEOT) + '\n</div>'
 faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 'Video të shkurtra në shqip për mashtrimet, fjalëkalimet dhe llogaritë: shikojini këtu ose në kanalin e Cyberilly në YouTube.',
-     'YouTube', 'VIDEO', 'Kanali i <span class="gradient-teksti">Cyberilly</span>',
+     'YouTube', 'VIDEO', 'Kanali I <span class="gradient-teksti">Cyberilly</span>',
      'Video të shkurtra që shpjegojnë sigurinë me shembuj nga jeta e përditshme. Çdo video e krijuar me ndihmën e AI shënohet qartë.',
      trupi)
 
@@ -433,7 +433,7 @@ trupi = """<p>Këtu mbledhim çfarë po ndodh në botë te teknologjia dhe sigur
     <div><p class="trendi-meta">{d} · {html.escape(b)}</p><h2><a href="{u}" target="_blank" rel="noopener">{t}</a></h2><p>{p}</p><a class="trendi-burimi" href="{u}" target="_blank" rel="noopener">Lexoni burimin ↗</a>{(f'<small class="trendi-kredi">Foto: <a href="{k[1]}" target="_blank" rel="noopener">{html.escape(k[0])}</a> / Unsplash</small>') if k else ''}</div>
 </article>""" for i, d, t, p, b, u, k in TRENDET) + '\n</div>'
 faqe('trendet', 'Trendet: çfarë po ndodh në botë te siguria kibernetike', 'Trendet më të reja të teknologjisë dhe sigurisë kibernetike, me lidhje te burime të besuara dhe përmbledhje të shkurtër në shqip.',
-     'Trendet', 'TRENDET', 'Çfarë Po Ndodh <span class="gradient-teksti">në Botë</span>',
+     'Trendet', 'TRENDET', 'Çfarë Po Ndodh <span class="gradient-teksti">Në Botë</span>',
      'Trendet më të reja të teknologjisë dhe sigurisë, me lidhjen te burimi dhe një përmbledhje të shkurtër në shqip.',
      trupi)
 
@@ -450,14 +450,14 @@ def live(tag, href, tekst, pershkrim=None):
         b2 = re.sub(r'(</h3>\s*<p>).*?(</p>)', lambda mm: mm.group(1) + pershkrim + mm.group(2), b2, flags=re.S)
     idx = idx.replace(b, b2)
 live('VIRUSET', 'viruset/', 'Tani në faqe: njihni viruset', 'Llojet e viruseve, si funksionojnë dhe si përhapen, si i dalloni dhe si i hiqni. Me grafika të thjeshta; shpjegimi me zë vjen me videot.')
-live('MJETE FALAS', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
+live('MJETE SIGURIE FALAS', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
 live('KONFIGURIMI', 'konfigurimi/', 'Tani në faqe: udhëzimet')
 live('YOUTUBE', 'kanali/', 'Tani në faqe: shikoni videot')
 live('TRENDET', 'trendet/', 'Tani në faqe: shikoni trendet', 'Trendet më të reja të teknologjisë dhe sigurisë, me lidhje te burime të besuara dhe një përmbledhje të shkurtër në shqip.')
 if 'kuriozitete/' not in idx:
     karta_kur = '''                    <article class="karta udhezimi shfaq">
                         <p class="udhezimi-tag">KURIOZITETE</p>
-                        <h3>Histori të Vërteta nga Siguria</h3>
+                        <h3>Histori Të Vërteta Nga Siguria</h3>
                         <p>Mola që u bë «bug», virusi «Të dua» dhe 23 milionë llogari me fjalëkalimin 123456. Me mësimin që vlen edhe sot.</p>
                         <a class="lexo-me-shume" href="kuriozitete/">Tani në faqe: lexoni kuriozitetet <span aria-hidden="true">→</span></a>
                     </article>

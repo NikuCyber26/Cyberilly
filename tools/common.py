@@ -5,7 +5,7 @@ BAZA = 'https://nikucyber26.github.io/Cyberilly/'
 SVG = (pathlib.Path(__file__).resolve().parent / 'svg-defs.html').read_text(encoding='utf-8')
 
 RUBRIKAT_MENU = [('kuriozitete', 'Kuriozitete'), ('trendet', 'Trendet'), ('kanali', 'YouTube'), ('viruset', 'Viruset'),
-                 ('kod-i-hapur', 'Mjete Sigurie Falas dhe të Besueshme'), ('konfigurimi', 'Konfigurimi'), ('bizneset', 'Bizneset')]
+                 ('kod-i-hapur', 'Mjete Sigurie Falas Dhe Të Besueshme'), ('konfigurimi', 'Konfigurimi'), ('bizneset', 'Bizneset')]
 
 def grupi_rubrikave(rel, aktiv=None):
     nen = '\n'.join(f'                    <a href="{rel}{d}/"{' class="aktiv"' if d == aktiv else ''}>{t}</a>' for d, t in RUBRIKAT_MENU)

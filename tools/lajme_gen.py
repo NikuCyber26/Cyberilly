@@ -164,7 +164,7 @@ dict(
 <li><strong>Përdorni passkey-t</strong> (çelësat e hyrjes) aty ku ofrohen. Ato ruhen në pajisjet tuaja dhe nuk dërgohen me SMS, ndaj nuk vidhen me numrin.</li>
 <li>Për verifikimin me dy hapa, zgjidhni një <strong>aplikacion autentifikimi</strong> në vend të kodeve me SMS.</li>
 <li>Përdorni fjalëkalime të ndryshme për llogaritë e rëndësishme, me ndihmën e një menaxheri fjalëkalimesh.</li>
-<li>Kujdes me të dhënat personale që ndani online.</li>
+<li><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mendohuni mirë para se të ndani të dhëna personale online.</li>
 <li>Mos ia jepni kurrë kodet e sigurisë dikujt që ju kontakton papritur.</li>
 <li>Nëse nuk i bëni dot të gjitha menjëherë, filloni me <strong>bankën dhe email-in</strong>.</li>
 </ul>
@@ -256,7 +256,7 @@ lista = head('Lajmet e sigurisë kibernetike, në shqip', 'Lajmet më të rënd�
             <div class="enve">
                 <header class="seksion-koka shfaq">
                     <p class="kod-etikete">// lajme</p>
-                    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Lajmet e <span class="gradient-teksti">Sigurisë</span>, në Shqip</h1>
+                    <h1 style="font-size:clamp(2.2rem,5vw,3.4rem)">Lajmet E <span class="gradient-teksti">Sigurisë</span>, Në Shqip</h1>
                     <p class="seksion-hyrja">Lajmet më të rëndësishme nga bota e sigurisë kibernetike, të shpjeguara shkurt: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju. Për çdo lajm tregojmë burimin.</p>
                 </header>
                 <div class="lista-lajmeve">
@@ -274,7 +274,7 @@ seksioni = '''        <!-- ===================== LAJME ===================== -->
             <div class="enve">
                 <header class="seksion-koka shfaq">
                     <p class="kod-etikete">// 05 · lajme</p>
-                    <h2>Lajmet e <span class="gradient-teksti">sigurisë</span></h2>
+                    <h2>Lajmet E <span class="gradient-teksti">Sigurisë</span></h2>
                     <p class="seksion-hyrja">Çfarë ndodh në botën e sigurisë kibernetike, e shpjeguar shkurt në shqip: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju. Për çdo lajm tregojmë burimin.</p>
                 </header>
                 <div class="lista-lajmeve">
