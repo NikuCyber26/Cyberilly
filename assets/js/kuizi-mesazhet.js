@@ -85,7 +85,7 @@
             pergjigja: "mashtrim", shenjat: ["Faqet false të tarifave të rrugës dhe të gjobave janë ndër mashtrimet më të përhapura.", S.karta, "Gjobat i kontrolloni vetë në faqen zyrtare të institucionit."]
         }),
         () => ({
-            kanali: "THIRRJE", dergues: z(["“Mbështetja Teknike”", "“Departamenti i Sigurisë”", "“Mbështetja e Windows”", "“Ofruesi i internetit”"]),
+            kanali: "THIRRJE", dergues: z(["«Mbështetja Teknike»", "«Departamenti i Sigurisë»", "«Mbështetja e Windows»", "«Ofruesi i internetit»"]),
             teksti: `«${z(["Kompjuteri juaj po dërgon viruse", "Ruteri juaj është hakuar", "Llogaria juaj po përdoret nga hakerë", "Licenca juaj e Windows ka skaduar"])}. Instaloni ${z(["këtë program", "aplikacionin që po ju dërgojmë", "programin për ndihmë nga larg"])} dhe pastaj na jepni kodin që ju shfaqet.»`,
             pergjigja: "mashtrim", shenjat: ["Kompanitë e mëdha nuk ju telefonojnë vetë për viruse ose licenca.", "Programi «për ndihmë nga larg» u jep mashtruesve kontroll të plotë mbi pajisjen.", "Mbyllni telefonin. Nëse keni dyshime, pyesni dikë që e njihni."]
         }),

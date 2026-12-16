@@ -557,7 +557,7 @@
                 pergjigja: "mashtrim",
                 shenjat: [
                     "Adresa e faqes nuk është adresa zyrtare e postës.",
-                    "Urgjenca (“brenda 24 orëve”) është aty për t'ju nxituar.",
+                    "Urgjenca («brenda 24 orëve») është aty për t'ju nxituar.",
                     "Pagesa e vogël është kurthi: ata synojnë të dhënat e kartës suaj, jo 1,99 €."
                 ]
             },
@@ -566,7 +566,7 @@
                 teksti: 'Kemi vënë re një hyrje të dyshimtë. Llogaria juaj do të mbyllet sot nëse nuk e konfirmoni fjalëkalimin këtu: <span class="lidhja">llogaria-irne.com/konfirmo</span>',
                 pergjigja: "mashtrim",
                 shenjat: [
-                    "Shikoni me kujdes: “irne” në vend të “ime” (r dhe n bashkë duken si m).",
+                    "Shikoni me kujdes: «irne» në vend të «ime» (r dhe n bashkë duken si m).",
                     "Asnjë shërbim serioz nuk jua kërkon fjalëkalimin me email.",
                     "Hyni vetë në llogari nga aplikacioni ose duke e shkruar adresën, jo nga lidhja."
                 ]
@@ -577,7 +577,7 @@
                 pergjigja: "mashtrim",
                 shenjat: [
                     "Një numër i panjohur që thotë se është dikush nga familja.",
-                    "Kërkesë urgjente për para dhe “mos i trego askujt”.",
+                    "Kërkesë urgjente për para dhe «mos i trego askujt».",
                     "Telefononi numrin e vjetër ose bëni një pyetje që e di vetëm fëmija juaj."
                 ]
             },
@@ -603,12 +603,12 @@
                 ]
             },
             {
-                kanali: "THIRRJE", dergues: "“Mbështetja Teknike”",
+                kanali: "THIRRJE", dergues: "«Mbështetja Teknike»",
                 teksti: "Ju telefonojmë nga mbështetja teknike. Kompjuteri juaj po dërgon viruse. Instaloni këtë program që t'ju ndihmojmë nga larg dhe pastaj na jepni kodin që ju shfaqet.",
                 pergjigja: "mashtrim",
                 shenjat: [
                     "Kompanitë e mëdha nuk ju telefonojnë vetë për viruse në kompjuterin tuaj.",
-                    "Programi “për ndihmë nga larg” u jep mashtruesve kontroll të plotë mbi pajisjen tuaj.",
+                    "Programi «për ndihmë nga larg» u jep mashtruesve kontroll të plotë mbi pajisjen tuaj.",
                     "Mbyllni telefonin. Nëse keni dyshime, kërkoni ndihmë nga dikush që e njihni."
                 ]
             },

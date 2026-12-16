@@ -78,7 +78,7 @@ dict(
  trupi='''
 <h2>1. Mesazhe nga «banka» me kod QR</h2>
 <p>Mashtruesit krijojnë profile false biznesi në aplikacionet e mesazheve dhe dërgojnë mesazhe urgjente për «kredi bankare» ose detyrime të papaguara, me një kod QR bashkë. Kur e skanoni kodin ose hapni lidhjen, në telefon mund të futet një program që regjistron çfarë shkruani dhe shfaq dritare false të bankës për t\'ju vjedhur hyrjen.</p>
-<p><strong>Si mbroheni:</strong> asnjë bankë apo operator i vërtetë nuk ju kërkon të skanoni një kod QR nga një mesazh i papritur për të «siguruar» llogarinë. Aty ku mundeni, kaloni te <em>passkey</em>-t (çelësat e hyrjes).</p>
+<p><strong>Si mbroheni:</strong> asnjë bankë apo operator i vërtetë nuk ju kërkon të skanoni një kod QR nga një mesazh i papritur për të «siguruar» llogarinë. Aty ku mundeni, kaloni te <em>passkey</em>-t (çelësat e kalimit).</p>
 
 <h2>2. Dashuri false dhe video «deepfake»</h2>
 <p>Rrjete mashtruesish përdorin AI për të shkruar mesazhe të personalizuara për javë të tëra, duke përdorur moshën, punën dhe familjen e viktimës. Kur viktima kërkon një video-telefonatë, ata përdorin programe që ndërrojnë fytyrën dhe zërin në kohë reale, për t\'u dukur si personi i rremë.</p>
@@ -161,7 +161,7 @@ dict(
 
 <h2>Si mbroheni</h2>
 <ul>
-<li><strong>Përdorni passkey-t</strong> (çelësat e hyrjes) aty ku ofrohen. Ato ruhen në pajisjet tuaja dhe nuk dërgohen me SMS, ndaj nuk vidhen me numrin.</li>
+<li><strong>Përdorni passkey-t</strong> (çelësat e kalimit) aty ku ofrohen. Ato ruhen në pajisjet tuaja dhe nuk dërgohen me SMS, ndaj nuk vidhen me numrin.</li>
 <li>Për verifikimin me dy hapa, zgjidhni një <strong>aplikacion autentifikimi</strong> në vend të kodeve me SMS.</li>
 <li>Përdorni fjalëkalime të ndryshme për llogaritë e rëndësishme, me ndihmën e një menaxheri fjalëkalimesh.</li>
 <li><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mendohuni mirë para se të ndani të dhëna personale online.</li>
