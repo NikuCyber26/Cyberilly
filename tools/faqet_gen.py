@@ -213,19 +213,57 @@ MJ_FOTO = {
  'ente-auth': ('ente-auth.jpg', None),
  'tor': ('tor.jpg', ('ikona: Usertoop, CC0', 'https://commons.wikimedia.org/wiki/File:Tor-browser-icon.svg', 'Wikimedia Commons')),
  'thunderbird': ('thunderbird.jpg', ('pamje ekrani: Victor Matheus Amaral, CC0', 'https://commons.wikimedia.org/wiki/File:Mozilla_Thunderbird_140_ESR_on_Debian_13_(Trixie)_and_KDE_Plasma_6.png', 'Wikimedia Commons')),
+ 'localsend': ('localsend.jpg', None),
+ 'syncthing': ('syncthing.jpg', None),
+ 'pihole': ('pihole.jpg', None),
+ 'adguard-home': ('adguard-home.jpg', None),
+ 'netbird': ('netbird.jpg', None),
+ 'cryptomator': ('cryptomator.jpg', None),
+ 'simplewall': ('simplewall.jpg', None),
+ 'rethink': ('rethink.jpg', None),
 }
-trupi += '\n'.join(f'''<section class="karta-mjeti" id="{a}">
+# GitHub: id → (depoja, yjet më 16 dhjetor 2026)
+GH = {
+ 'bitwarden': ('bitwarden/clients', '14.4k'), 'keepassxc': ('keepassxreboot/keepassxc', '30.6k'),
+ 'signal': ('signalapp/Signal-Android', '29.8k'), 'ublock': ('gorhill/uBlock', '70.3k'),
+ 'veracrypt': ('veracrypt/VeraCrypt', '12.4k'), 'ente-auth': ('ente-io/ente', '31.1k'),
+ 'localsend': ('localsend/localsend', '104.1k'), 'syncthing': ('syncthing/syncthing', '91.7k'),
+ 'pihole': ('pi-hole/pi-hole', '62.8k'), 'adguard-home': ('AdguardTeam/AdGuardHome', '39.3k'),
+ 'netbird': ('netbirdio/netbird', '31.8k'), 'cryptomator': ('cryptomator/cryptomator', '16.7k'),
+ 'simplewall': ('henrypp/simplewall', '9.5k'), 'rethink': ('celzero/rethink-app', '6.1k'),
+}
+# Mjetet më të njohura në GitHub, të renditura sipas yjeve
+MJ_GH = [
+ ('localsend', 'LocalSend', 'dërgim skedarësh pa internet', 'Dërgon foto dhe skedarë mes telefonit dhe kompjuterit në të njëjtin rrjet Wi-Fi, të enkriptuar, pa i ngarkuar në internet dhe pa krijuar llogari. Punon edhe mes Android-it dhe iPhone-it.', 'Tien Nam Do, zhvillues i pavarur, dhe kontribuues vullnetarë', 'Android, iPhone, Windows, macOS, Linux', 'https://localsend.org/download', 'localsend.org', 'Kur e merrni një skedar, pranojeni vetëm nëse e prisni dhe e njihni dërguesin.'),
+ ('syncthing', 'Syncthing', 'sinkronizim dosjesh pa cloud', 'Mban të njëjtat dosje në disa kompjuterë, direkt nga njëri te tjetri, pa kaluar nga cloud-i i ndonjë kompanie. I dobishëm, për shembull, për dokumentet e zyrës në dy kompjuterë.', 'Syncthing Foundation', 'Windows, macOS, Linux', 'https://syncthing.net/downloads/', 'syncthing.net', '!sinkronizimi nuk është kopje rezervë. Nëse një skedar fshihet ose kodohet nga ransomware, ndryshimi kalon edhe te kompjuteri tjetër. Aktivizoni «File Versioning» dhe mbani edhe një kopje jashtë rrjetit.'),
+ ('pihole', 'Pi-hole', 'bllokues reklamash për gjithë rrjetin', 'Bllokon reklamat, gjurmuesit dhe shumë faqe të rrezikshme për të gjitha pajisjet e shtëpisë ose të zyrës njëherësh, edhe për televizorët dhe pajisjet «smart» ku nuk instalohet dot asgjë.', 'The Pi-hole Team, zhvillues vullnetarë', 'Linux (shpesh në një Raspberry Pi) ose Docker', 'https://pi-hole.net/', 'pi-hole.net', 'Për ata me pak përvojë teknike: kërkon një kompjuter të vogël që qëndron gjithmonë i ndezur.'),
+ ('adguard-home', 'AdGuard Home', 'bllokues reklamash për gjithë rrjetin', 'Si Pi-hole, bllokon reklamat dhe gjurmuesit për të gjithë rrjetin, por me një panel më të thjeshtë dhe me kontroll prindëror të integruar.', 'Adguard Software Ltd', 'Windows, macOS, Linux (edhe Raspberry Pi)', 'https://adguard.com/en/adguard-home/overview.html', 'adguard.com', 'AdGuard ka edhe aplikacione me pagesë; AdGuard Home është programi falas me kod të hapur.'),
+ ('netbird', 'NetBird', 'lidhje e sigurt (VPN) për bizneset', 'U lejon punonjësve të hyjnë nga shtëpia ose në rrugë te kompjuterët dhe programet e zyrës, me lidhje të enkriptuar, pa i nxjerrë ato hapur në internet.', 'NetBird', 'Windows, macOS, Linux, Android, iPhone', 'https://netbird.io/', 'netbird.io', 'Plani falas mbulon deri në 5 përdorues; mund ta instaloni edhe në server-in tuaj.'),
+ ('cryptomator', 'Cryptomator', 'enkriptim për cloud-in', 'Enkripton skedarët para se t\'i ruani në Google Drive, Dropbox ose OneDrive. Kompania e cloud-it sheh vetëm skedarë të koduar, jo dokumentet tuaja.', 'Skymatic', 'Windows, macOS, Linux, Android, iPhone', 'https://cryptomator.org/downloads/', 'cryptomator.org', 'Në kompjuter është plotësisht falas; në telefon, versioni falas vetëm i lexon skedarët, ndërsa shkrimi kërkon pagesë.'),
+ ('simplewall', 'simplewall', 'mur zjarri (firewall) për Windows', 'Ju tregon cili program kërkon të dalë në internet dhe ju lejon ta lejoni ose ta bllokoni, me një klikim.', 'Henry++ (henrypp), zhvillues i pavarur', 'Windows', 'https://github.com/henrypp/simplewall/releases', 'GitHub (faqja zyrtare e versioneve)', '!është për përdorues me përvojë. Nëse bllokoni gabimisht një program të sistemit, mund të ndalen përditësimet e Windows-it. Shkarkoni versionin e shënuar «Latest», jo «Pre-release».'),
+ ('rethink', 'Rethink DNS', 'mur zjarri për Android', 'Ju tregon me cilat server-a lidhet çdo aplikacion, bllokon gjurmuesit dhe ju lejon t\'ia ndaloni internetin një aplikacioni që nuk ka pse ta përdorë.', 'Celzero (RethinkDNS)', 'Android', 'https://rethinkdns.com/app', 'rethinkdns.com (lidhje për Google Play dhe F-Droid)', 'Në telefon shfaqet si «VPN», sepse kështu i filtron lidhjet. Kjo është normale.'),
+]
+def karta_mjeti(a, n, lloji, p, kush, ku, u, ut, k):
+    gh = (f'<br><strong>GitHub:</strong> ⭐ {GH[a][1]} yje · <a href="https://github.com/{GH[a][0]}" target="_blank" rel="noopener">github.com/{GH[a][0]}</a>') if a in GH else ''
+    return f'''<section class="karta-mjeti" id="{a}">
     <h3>{n}</h3>
     <p class="mjeti-lloji">{lloji}</p>
     {foto_fig('mjetet', *MJ_FOTO.get(a, (None, None)))}<p>{p}</p>
-    <p class="mjeti-te-dhena"><strong>Kush e krijon:</strong> {kush}<br><strong>Ku punon:</strong> {ku}{(('<br><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> ' + k[1:]) if k.startswith('!') else ('<br><strong>Këshillë:</strong> ' + k)) if k else ''}</p>
+    <p class="mjeti-te-dhena"><strong>Kush e krijon:</strong> {kush}<br><strong>Ku punon:</strong> {ku}{gh}{(('<br><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> ' + k[1:]) if k.startswith('!') else ('<br><strong>Këshillë:</strong> ' + k)) if k else ''}</p>
     <a class="butoni-shkarkimit" href="{u}" target="_blank" rel="noopener">Shkarkojeni nga {ut} ↗</a>
-</section>''' for a, n, lloji, p, kush, ku, u, ut, k in MJ)
+</section>'''
+trupi += '\n'.join(karta_mjeti(*m) for m in MJ)
+trupi += '''
+<h2 id="github">Më të njohurat në GitHub</h2>
+<p>GitHub është vendi ku zhvilluesit e gjithë botës publikojnë kodin e tyre. Yjet (⭐) janë si «pëlqime» nga programuesit: sa më shumë yje, aq më i njohur është projekti dhe aq më shumë sy e kontrollojnë kodin. Këtu janë mjetet e sigurisë dhe të privatësisë me më shumë yje, që u shërbejnë familjeve dhe bizneseve të vogla, të renditura sipas yjeve.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> në GitHub kushdo mund të publikojë, edhe kopje me emra të ngjashëm që fshehin virus. Shkarkoni vetëm nga faqja zyrtare e projektit që japim këtu, ose nga faqja «Releases» e depos zyrtare.</p>
+'''
+trupi += '\n'.join(karta_mjeti(*m) for m in MJ_GH)
 faqe('kod-i-hapur', 'Mjete Sigurie Falas Dhe Të Besueshme, me kod të hapur', 'Menaxherë fjalëkalimesh, aplikacione mesazhesh, bllokues reklamash dhe mjete enkriptimi me kod të hapur: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
      'Mjete Sigurie Falas', 'MJETE SIGURIE FALAS', 'Mjete Sigurie Falas Dhe Të <span class="gradient-teksti">Besueshme</span>',
-     'Dhjetë aplikacione me kod të hapur që ju mbrojnë çdo ditë: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
-     trupi, permbajtja=[(a, n) for a, n, *_ in MJ],
-     fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Lidhjet çojnë te faqet zyrtare të secilit projekt dhe u kontrolluan më 15 dhjetor 2026. Cyberilly nuk merr para nga asnjë prej tyre.</p>')
+     'Tetëmbëdhjetë mjete me kod të hapur që ju mbrojnë çdo ditë, nga bazat për çdo familje te më të njohurat në GitHub: çfarë bën secili, kush e krijon dhe nga e shkarkoni në mënyrë të sigurt.',
+     trupi, permbajtja=[(a, n) for a, n, *_ in MJ + MJ_GH],
+     fundi='<p class="burimi-faktit" style="font-family:var(--shkronja);font-size:.85rem;color:var(--teksti-zbehte);margin-top:2.4rem">Lidhjet çojnë te faqet zyrtare të secilit projekt dhe u kontrolluan më 16 dhjetor 2026; edhe numri i yjeve në GitHub është i asaj dite. Cyberilly nuk merr para nga asnjë prej tyre.</p>')
 
 # ---------------------------------------------------------------- KONFIGURIMI
 def udhezim(a, k, t, sub, hyr, hapat, shenim=''):
@@ -450,7 +488,7 @@ def live(tag, href, tekst, pershkrim=None):
         b2 = re.sub(r'(</h3>\s*<p>).*?(</p>)', lambda mm: mm.group(1) + pershkrim + mm.group(2), b2, flags=re.S)
     idx = idx.replace(b, b2)
 live('VIRUSET', 'viruset/', 'Tani në faqe: njihni viruset', 'Llojet e viruseve, si funksionojnë dhe si përhapen, si i dalloni dhe si i hiqni. Me grafika të thjeshta; shpjegimi me zë vjen me videot.')
-live('MJETE SIGURIE FALAS', 'kod-i-hapur/', 'Tani në faqe: dhjetë mjete')
+live('MJETE SIGURIE FALAS', 'kod-i-hapur/', 'Tani në faqe: 18 mjete')
 live('KONFIGURIMI', 'konfigurimi/', 'Tani në faqe: udhëzimet')
 live('YOUTUBE', 'kanali/', 'Tani në faqe: shikoni videot')
 live('TRENDET', 'trendet/', 'Tani në faqe: shikoni trendet', 'Trendet më të reja të teknologjisë dhe sigurisë, me lidhje te burime të besuara dhe një përmbledhje të shkurtër në shqip.')
