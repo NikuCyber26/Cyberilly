@@ -37,6 +37,70 @@ dict(
  veprimi=['Mos u besoni email-eve, telefonatave ose mesazheve të papritura që ju kërkojnë të konfirmoni të dhëna, të klikoni një lidhje ose të bëni një pagesë me bankë.', 'Mbani mend: Booking.com thotë se nuk ju kërkon kurrë të dhënat e kartës, emrin e përdoruesit, fjalëkalimin ose kodet PIN të verifikimit me dy hapa me email, telefon, SMS apo WhatsApp.', 'Nëse dikush ju telefonon dhe ju kërkon të dhëna personale, mbyllni telefonin dhe kontrolloni vetë në aplikacion ose në faqen zyrtare.', 'Përdorni një fjalëkalim të ndryshëm për çdo llogari dhe aktivizoni verifikimin me dy hapa.', 'Kontrolloni rregullisht lëvizjet në llogarinë bankare dhe në kartë.'],
 ),
 dict(
+ slug='chrome-159-perditesim-sigurie', foto='chrome-159-perditesim.jpg', kredi=None,
+ shkurt=['Google ka nxjerrë një përditësim sigurie për Chrome në kompjuter, me 16 dobësi të rregulluara.','Njëra prej tyre vlerësohet kritike dhe 13 të tjera me rrezikshmëri të lartë.','Chrome për Android ka marrë të njëjtat rregullime. Mjafton ta rinisni shfletuesin pas përditësimit.'], etiketa='CHROME', shtegu='Chrome',
+ data_iso='2026-12-17', data_burimit='17 dhjetor 2026', publikuar='17 dhjetor 2026',
+ titulli='Chrome rregullon 16 dobësi sigurie, njëra kritike: përditësoni shfletuesin',
+ titulli_kartes='Chrome: përditësim sigurie me 16 rregullime',
+ pershkrimi='Google ka publikuar Chrome 159.0.8154.112 për Windows, Mac, Linux dhe Android, me 16 rregullime sigurie. Ja si ta kontrolloni nëse e keni versionin e ri.',
+ hyrja='Google ka publikuar një përditësim sigurie për <strong>Chrome</strong>, shfletuesin që përdorin shumica e kompjuterëve dhe telefonave Android. Përditësimi rregullon <strong>16 dobësi</strong>, njëra prej të cilave vlerësohet kritike. Chrome zakonisht përditësohet vetë, por rregullimi hyn në fuqi vetëm kur e rinisni shfletuesin.',
+ burimi=dict(emri='Google Chrome Releases', titulli='Stable Channel Update for Desktop', autori='Srinivas Sista, Google Chrome', url='https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html',
+   tjeter=('Google Chrome Releases: Chrome for Android Update', 'https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Më 17 dhjetor, Google njoftoi në blogun zyrtar të Chrome se versioni i qëndrueshëm (Stable) u përditësua në <strong>159.0.8154.112/.113</strong> për Windows dhe Mac dhe në <strong>159.0.8154.112</strong> për Linux. Përditësimi po shpërndahet gradualisht «gjatë ditëve dhe javëve në vijim».</p>
+<p>Sipas Google, përditësimi përfshin 16 rregullime sigurie:</p>
+<ul>
+<li>1 dobësi <strong>kritike</strong> (CVE-2026-155242), një gabim në mënyrën si Chrome përdor kujtesën (use after free) te pjesa që merret me skedarët (FileAPI);</li>
+<li>13 dobësi me rrezikshmëri të lartë;</li>
+<li>1 me rrezikshmëri mesatare dhe 1 me rrezikshmëri të ulët.</li>
+</ul>
+<p>Si zakonisht, Google i mban detajet e dobësive të mbyllura derisa shumica e përdoruesve të jenë përditësuar. Në njoftim nuk thuhet që ndonjë prej këtyre dobësive po shfrytëzohet nga sulmuesit.</p>
+
+<h2>Po në telefon?</h2>
+<p>Po të njëjtën ditë, Google publikoi Chrome 159.0.8154.112 për Android. Sipas njoftimit, versionet për Android përmbajnë të njëjtat rregullime sigurie si versionet për kompjuter, përveç nëse thuhet ndryshe. Përditësimi do të dalë në Google Play gjatë ditëve në vijim.</p>
+
+<h2>Pse ka rëndësi</h2>
+<p>Shfletuesi është dera kryesore nga e cila hyni në internet: aty hapni bankën, emailin dhe rrjetet sociale. Dobësitë kritike në shfletues janë ndër më të kërkuarat nga sulmuesit, ndaj sa më shpejt ta keni versionin e ri, aq më mirë.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> përditësimet e Chrome merren vetëm nga vetë shfletuesi ose nga Google Play. Një faqe që ju del papritur dhe ju thotë «shkarkoni përditësimin e Chrome» është pothuajse gjithmonë mashtrim.</p>
+''',
+ veprimi=['Në kompjuter: hapni Chrome, shtypni menynë ⋮ lart djathtas › Ndihmë › Rreth Google Chrome (Help › About Google Chrome). Chrome kontrollon vetë dhe shkarkon versionin e ri.', 'Shtypni «Rinis» (Relaunch) që përditësimi të hyjë në fuqi. Skedat e hapura rikthehen vetë.', 'Kontrolloni që versioni të jetë 159.0.8154.112 ose më i ri.', 'Në Android: hapni Google Play, kërkoni Chrome dhe shtypni «Përditëso» kur t\'ju dalë.', 'Mos shkarkoni kurrë «përditësime të Chrome» nga faqe ose mesazhe që ju dalin papritur.'],
+),
+dict(
+ slug='iphone-ios-27-3-perditesim-sigurie', foto='ios-27-3-perditesim.jpg',
+ kredi=('Lala Azizli','https://unsplash.com/@lazizli','https://unsplash.com/photos/wgCvZgCNKBU'),
+ shkurt=['Apple ka publikuar iOS 27.3 dhe iPadOS 27.3, me rregullime sigurie për iPhone 11 e më të rinj.','Disa nga dobësitë mund të lejonin një aplikacion të merrte kontroll të plotë mbi pajisjen ose një faqe interneti të dëmtonte kujtesën.','Apple nuk thotë që ndonjë prej tyre po shfrytëzohet. Megjithatë, ia vlen të përditësoni sa më shpejt.'], etiketa='IPHONE', shtegu='iPhone',
+ data_iso='2026-12-16', data_burimit='14 dhjetor 2026', publikuar='16 dhjetor 2026',
+ titulli='iOS 27.3 sjell rregullime sigurie për iPhone dhe iPad: ja si ta përditësoni',
+ titulli_kartes='iOS 27.3: përditësim sigurie për iPhone dhe iPad',
+ pershkrimi='Apple ka publikuar iOS 27.3 dhe iPadOS 27.3 me rregullime sigurie, si dhe iPadOS 26.7.4 për iPad-ët më të vjetër. Ja kush preket dhe si ta bëni përditësimin.',
+ hyrja='Më 14 dhjetor, Apple publikoi <strong>iOS 27.3</strong> dhe <strong>iPadOS 27.3</strong>. Përveç ndryshimeve të zakonshme, përditësimi rregullon një sërë dobësish sigurie në pjesë të rëndësishme të sistemit, si bërthama e sistemit (kernel) dhe mënyra si hapen faqet e internetit dhe fotot.',
+ burimi=dict(emri='Apple Support', titulli='About the security content of iOS 27.3 and iPadOS 27.3', autori='Apple', url='https://support.apple.com/en-us/150141',
+   tjeter=('Apple: Apple security releases', 'https://support.apple.com/en-us/100100')),
+ trupi='''
+<h2>Çfarë rregullon</h2>
+<p>Në faqen e saj të sigurisë, Apple liston dobësitë e rregulluara bashkë me pasojat e mundshme. Disa shembuj:</p>
+<ul>
+<li><strong>Bërthama e sistemit (kernel):</strong> «një aplikacion mund të arrijë të marrë të drejtat më të larta (root)», pra kontroll të plotë mbi pajisjen;</li>
+<li><strong>Faqet e internetit:</strong> «përpunimi i përmbajtjes së përgatitur me qëllim të keq në internet mund të shkaktojë dëmtim të kujtesës»;</li>
+<li><strong>Fotot (AppleJPEG):</strong> «përpunimi i një imazhi të përgatitur me qëllim të keq mund të mbyllë papritur aplikacionin».</li>
+</ul>
+<p>Apple nuk thotë që ndonjë nga këto dobësi është shfrytëzuar nga sulmuesit. Kjo është një arsye më pak për panik, por jo arsye për ta shtyrë përditësimin.</p>
+
+<h2>Kush preket</h2>
+<ul>
+<li><strong>iOS 27.3:</strong> iPhone 11 dhe modelet më të reja;</li>
+<li><strong>iPadOS 27.3:</strong> iPad Pro 12,9 inç (gjenerata 4) e më të rinj, iPad Pro 11 inç (gjenerata 2) e më të rinj, iPad Air (gjenerata 4) e më të rinj, iPad (gjenerata 9) e më të rinj dhe iPad mini (gjenerata 6) e më të rinj;</li>
+<li><strong>iPadOS 26.7.4</strong> (po atë ditë), për iPad-ët më të vjetër: iPad Pro 12,9 inç (gjenerata 3), iPad Pro 11 inç (gjenerata 1), iPad Air (gjenerata 3), iPad (gjenerata 8) dhe iPad mini (gjenerata 5).</li>
+</ul>
+
+<h2>Pse ia vlen ta bëni tani</h2>
+<p>Kur Apple publikon listën e dobësive të rregulluara, sulmuesit e lexojnë po aq sa ne. Pajisjet që mbeten pa përditësim bëhen objektivi më i lehtë. Përditësimi zakonisht zgjat 10–20 minuta.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> Apple nuk ju dërgon kurrë SMS ose email me lidhje për të «përditësuar iPhone-in». Përditësimet bëhen vetëm nga Cilësimet e telefonit.</p>
+''',
+ veprimi=['Bëni një kopje rezervë në iCloud ose në kompjuter para përditësimit.', 'Lidheni telefonin me karikuesin dhe me Wi-Fi.', 'Hapni Cilësimet › Të përgjithshme › Përditësimi i softuerit (Settings › General › Software Update) dhe shtypni «Shkarko dhe instalo».', 'Aktivizoni te i njëjti ekran përditësimet automatike (Automatic Updates).', 'Bëni të njëjtën gjë edhe në iPad.'],
+),
+dict(
  slug='wizz-air-rrjedhje-te-dhenash', foto='wizz-air-rrjedhje.jpg',
  kredi=('felirbe','https://unsplash.com/@felirbe','https://unsplash.com/photos/airplane-window-uvlvl0XqQl0'),
  shkurt=['Janë prekur adresat e email-it dhe fjalëkalimet në formë «hash», jo vetë fjalëkalimet.','Sipas kompanisë, të dhënat e kartave të pagesës nuk janë prekur.','Ndryshoni fjalëkalimin te Wizz Air dhe kudo ku keni përdorur të njëjtin fjalëkalim.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
@@ -245,7 +309,7 @@ for l in LAJMET:
             </header>
             <figure class="artikulli-foto">
                 <img src="../assets/img/lajme/{l['foto']}" alt="" width="1200" height="630">
-                <figcaption>Foto: <a href="{l['kredi'][2]}" target="_blank" rel="noopener">{html.escape(l['kredi'][0])}</a> / Unsplash</figcaption>
+                <figcaption>{f'Foto: <a href="{l["kredi"][2]}" target="_blank" rel="noopener">{html.escape(l["kredi"][0])}</a> / Unsplash' if l.get('kredi') else 'Ilustrim: Cyberilly'}</figcaption>
             </figure>
             <aside class="shkurt" aria-label="Në pak fjalë">
                 <p class="kod-etikete">// në pak fjalë</p>

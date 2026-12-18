@@ -35,12 +35,30 @@ const SKENAT = {
       N.map(([x,y],i) => `<g transform="translate(${x-34},${y-26})"><rect width="68" height="46" rx="6" fill="#0d1a36" stroke="${kuq.has(i)?'#ff3d5a':'#00e85e'}" stroke-width="3"/><rect x="24" y="46" width="20" height="8" fill="#2b4677"/>${kuq.has(i)?'<text x="34" y="32" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="22" fill="#ff3d5a">×3</text>':'<circle cx="34" cy="23" r="6" fill="#00e85e"/>'}</g>`).join('');
   })()}</svg>
   <div class="anash"><p class="viti">1988</p><p class="tit">Krimbi Morris</p><p class="nen">kopje mbi kopje, derisa u bllokuan</p></div>`,
+  '1989': `
+  <div class="crt" style="width:600px"><div class="ekr" style="font-size:22px;color:#ff6b80;text-shadow:0 0 8px rgba(255,61,90,.6);background:radial-gradient(ellipse at center,#2a0710,#0a0204)">
+    <p>Dear Customer:</p><p>It is time to pay for your software lease from</p><p><b>PC Cyborg Corporation.</b></p><p>&nbsp;</p><p class="shk" style="color:#ffb020;text-shadow:none">US$189 → P.O. Box, Panama</p><p>boot count: 90<span class="kursor"></span></p>
+  </div></div>
+  <div class="anash"><p class="viti">1989</p><p class="tit">AIDS Trojan</p><p class="nen">skedarët peng për pagesë (ransomware), me disketë</p></div>`,
   '1996': `
   <div class="peshk">
     <svg viewBox="0 0 260 420" class="grep"><path d="M130 0 V250 C130 330 60 340 50 280" fill="none" stroke="#a9bfdc" stroke-width="10" stroke-linecap="round"/><path d="M50 280 L34 300 L66 296Z" fill="#a9bfdc"/></svg>
     <div class="karte-fj"><span>••••••••</span><small>fjalëkalimi</small></div>
   </div>
   <div class="anash"><p class="viti">1996</p><p class="tit"><em>PH</em>ISHING</p><p class="nen">«peshkimi» me «ph» nga «phreaking»</p></div>`,
+  '1961': `
+  <div class="crt" style="background:#d9d2bf;box-shadow:0 30px 60px rgba(0,0,0,.45),inset 0 0 0 4px #b9ae93"><div class="ekr" style="background:#f6f1e3;color:#1e2b55;text-shadow:none;font-size:26px">
+    <p>MIT COMPATIBLE TIME-SHARING SYSTEM</p><p>&nbsp;</p><p>LOGIN</p>
+    <p class="shk" style="color:#0076e9">PASSWORD</p><p style="letter-spacing:6px;color:#9aa3b5">■■■■■■■■<span class="kursor" style="color:#1e2b55"></span></p>
+  </div></div>
+  <div class="anash"><p class="viti">1961</p><p class="tit">CTSS</p><p class="nen">fjalëkalimi i parë në kompjuter</p></div>`,
+  '1999': `
+  <div class="dritare">
+    <div class="shir"><i></i><i></i><i></i><span>Inbox</span></div>
+    <div class="em"><p><small>Nga:</small> një koleg i njohur</p><p><small>Subjekti:</small> <b>Important Message From…</b></p><p class="tx">Here is that document you asked for … don't show anyone else ;-)</p>
+    <div class="bashk"><span class="ik">📄</span> list<em class="r">.doc</em></div></div>
+  </div>
+  <div class="anash"><p class="viti">1999</p><p class="tit">Melissa</p><p class="nen">50 kopje nga çdo libër adresash</p></div>`,
   '2000': `
   <div class="dritare">
     <div class="shir"><i></i><i></i><i></i><span>Inbox</span></div>
