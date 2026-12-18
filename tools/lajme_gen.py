@@ -6,6 +6,37 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='booking-rrjedhje-verifikimi-identitetit', foto='booking-verifikimi-identitetit.jpg',
+ kredi=('Nicole Geri','https://unsplash.com/@nicolegeri','https://unsplash.com/photos/passport-booklet-on-top-of-white-paper-gMJ3tFOLvnA'),
+ shkurt=['Sulmuesit hynë te një kompani e jashtme që Booking.com e përdor për të verifikuar identitetin e klientëve.','Mund të jenë parë të dhëna nga dokumentet e identitetit, fotot e dërguara dhe rezultati i verifikimit.','Booking.com thotë se sistemet e veta nuk janë prekur dhe se nuk ju kërkon kurrë fjalëkalime ose të dhëna karte me email, telefon, SMS apo WhatsApp.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='18 dhjetor 2026',
+ titulli='Booking.com: rrjedhje te kompania që verifikon identitetin. Mund të jenë prekur të dhënat e dokumenteve',
+ titulli_kartes='Booking.com: rrjedhje e të dhënave të verifikimit të identitetit',
+ pershkrimi='Booking.com po njofton disa klientë se të dhënat që dërguan për verifikimin e identitetit mund të jenë parë nga persona të paautorizuar. Ja çfarë dihet dhe si të ruheni nga mashtrimet.',
+ hyrja='Booking.com, faqja që shumë prej nesh e përdorin për hotele dhe apartamente, po u dërgon disa klientëve një njoftim: të dhënat që ata dërguan për të <strong>verifikuar identitetin</strong> mund të jenë parë nga persona të paautorizuar. Rrjedhja ndodhi te një kompani e jashtme që kryen këtë verifikim për Booking.com.',
+ burimi=dict(emri='Help Net Security', titulli="Booking.com discloses second breach this year, customers' ID verification data exposed", autori='Sinisa Markovic', url='https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/'),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Sipas njoftimit që Booking.com u dërgoi klientëve të prekur, rrjedhja ndodhi te «një ofrues i pavarur i shërbimit të verifikimit të identitetit», që Booking.com e përdor. Kompania nuk e ka bërë publik emrin e këtij ofruesi.</p>
+<p>Të dhënat që mund të jenë parë janë:</p>
+<ul>
+<li>të dhëna personale nga dokumentet e identitetit;</li>
+<li>fotot (imazhet) e dërguara gjatë verifikimit;</li>
+<li>rezultati i verifikimit.</li>
+</ul>
+<p>Booking.com thotë se <strong>sistemet e veta nuk janë prekur</strong>. Sipas njoftimit, ofruesi ka marrë masa për ta hetuar dhe kufizuar incidentin dhe ka shtuar masa të reja sigurie, ndërsa Booking.com po e ndjek situatën.</p>
+
+<h2>Çfarë nuk dihet ende</h2>
+<p>Booking.com nuk ka treguar kur ndodhi qasja, si hynë sulmuesit dhe sa klientë janë prekur. Nuk dihet as cilat lloje dokumentesh (pasaporta, karta identiteti) dhe sa nga secili. Do ta përditësojmë këtë lajm nëse del informacion i ri i konfirmuar.</p>
+<p>Sipas Help Net Security, ky është njoftimi i dytë i Booking.com për një rrjedhje të dhënash këtë vit.</p>
+
+<h2>Pse të dhënat e identitetit janë të ndjeshme</h2>
+<p>Një fjalëkalim mund ta ndryshoni brenda një minute. Pasaportën, kartën e identitetit ose fytyrën tuaj jo. Michael Centrella, nga kompania e sigurisë SecurityScorecard, i tha Help Net Security se, kur të dhëna të tilla bashkohen me të dhëna nga rrjedhje të tjera, kriminelët mund të krijojnë një pamje shumë më të plotë për një person. Me të tilla njohuri, një mashtrues mund të duket shumë më bindës kur ju shkruan ose ju telefonon.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mesazhet që përmendin rezervimin tuaj, emrin e hotelit ose datat e udhëtimit nuk janë provë që vijnë vërtet nga Booking.com. Kontrolloni gjithmonë vetë, në aplikacionin zyrtar.</p>
+''',
+ veprimi=['Mos u besoni email-eve, telefonatave ose mesazheve të papritura që ju kërkojnë të konfirmoni të dhëna, të klikoni një lidhje ose të bëni një pagesë me bankë.', 'Mbani mend: Booking.com thotë se nuk ju kërkon kurrë të dhënat e kartës, emrin e përdoruesit, fjalëkalimin ose kodet PIN të verifikimit me dy hapa me email, telefon, SMS apo WhatsApp.', 'Nëse dikush ju telefonon dhe ju kërkon të dhëna personale, mbyllni telefonin dhe kontrolloni vetë në aplikacion ose në faqen zyrtare.', 'Përdorni një fjalëkalim të ndryshëm për çdo llogari dhe aktivizoni verifikimin me dy hapa.', 'Kontrolloni rregullisht lëvizjet në llogarinë bankare dhe në kartë.'],
+),
+dict(
  slug='wizz-air-rrjedhje-te-dhenash', foto='wizz-air-rrjedhje.jpg',
  kredi=('felirbe','https://unsplash.com/@felirbe','https://unsplash.com/photos/airplane-window-uvlvl0XqQl0'),
  shkurt=['Janë prekur adresat e email-it dhe fjalëkalimet në formë «hash», jo vetë fjalëkalimet.','Sipas kompanisë, të dhënat e kartave të pagesës nuk janë prekur.','Ndryshoni fjalëkalimin te Wizz Air dhe kudo ku keni përdorur të njëjtin fjalëkalim.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
