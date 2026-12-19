@@ -65,7 +65,7 @@ const SKENAT = {
     <div class="em"><p><small>Nga:</small> një mik i njohur</p><p><small>Subjekti:</small> <b>ILOVEYOU</b></p><p class="tx">kindly check the attached LOVELETTER coming from me.</p>
     <div class="bashk"><span class="ik">📄</span> LOVE-LETTER-FOR-YOU.TXT<em class="r">.vbs</em></div></div>
   </div>
-  <div class="anash"><p class="viti">2000</p><p class="tit">«Të dua»</p><p class="nen">bashkëngjitja (attachment) që dukej si letër</p></div>`,
+  <div class="anash"><p class="viti">2000</p><p class="tit">«Të dua»</p><p class="nen">attachment-i (<i>bashkëngjitja</i>) që dukej si letër</p></div>`,
   '2003': `
   <div class="captcha">
     <div class="tekst-cap"><span style="transform:rotate(-12deg) translateY(6px)">s</span><span style="transform:rotate(8deg)">m</span><span style="transform:rotate(-6deg) translateY(-8px)">w</span><span style="transform:rotate(14deg) translateY(4px)">m</span><svg viewBox="0 0 520 160"><path d="M0 90 C120 30 220 150 330 70 S480 40 520 100" stroke="#0076e9" stroke-width="5" fill="none"/></svg></div>

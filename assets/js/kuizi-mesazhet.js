@@ -106,7 +106,7 @@
         }),
         () => ({
             kanali: "EMAIL", dergues: `Kontabiliteti <finance@${domen(["furnitori", "shpërndarja", "partneri", "importi"])}>`,
-            teksti: `Përshëndetje, ju njoftojmë se kemi ndryshuar bankë. Fatura nr. ${nr(1000, 9999)} prej ${euro(80, 600)} duhet paguar ${afat()} në IBAN-in e ri në bashkëngjitje (attachment).`,
+            teksti: `Përshëndetje, ju njoftojmë se kemi ndryshuar bankë. Fatura nr. ${nr(1000, 9999)} prej ${euro(80, 600)} duhet paguar ${afat()} në IBAN-in e ri në attachment (<em>bashkëngjitje</em>).`,
             pergjigja: "mashtrim", shenjat: ["Ndryshimi i IBAN-it me email është mashtrimi që u kushton më shumë bizneseve.", "Verifikojeni me telefon, në numrin që e keni nga më parë, jo në atë të email-it.", S.urgjenca]
         }),
         () => ({
@@ -184,7 +184,7 @@
             kanali: "EMAIL", dergues: `${emer()} <${emer().toLowerCase()}@kompania-jote.al>`,
             teksti: `Dokumenti për ${z(["mbledhjen e nesërme", "raportin e muajit", "prezantimin"])} është në dosjen e përbashkët të ekipit, siç folëm sot ${z(["në mëngjes", "në drekë", "në telefon"])}.`,
             pergjigja: "sigurt", kushti: "Supozojmë se e folët vërtet këtë dhe adresa është ajo e kolegut tuaj.",
-            shenjat: ["Vjen nga adresa e njohur e kolegut dhe i referohet një bisede të vërtetë.", "Nuk ka bashkëngjitje (attachment) të çuditshme, lidhje të panjohura apo urgjencë.", "Dokumentin e hapni vetë nga dosja që e njihni."]
+            shenjat: ["Vjen nga adresa e njohur e kolegut dhe i referohet një bisede të vërtetë.", "Nuk ka attachment (bashkëngjitje) të çuditshëm, lidhje të panjohura apo urgjencë.", "Dokumentin e hapni vetë nga dosja që e njihni."]
         })
     ];
 

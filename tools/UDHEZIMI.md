@@ -24,10 +24,9 @@ BleepingComputer, The Hacker News, Security Affairs, The Record, Krebs on Securi
 ## Si shkruhet
 
 - Zëri i kompanisë («ne», «Cyberilly») dhe lexuesi në «ju». Shqip i ngrohtë, i thjeshtë, për të gjitha moshat, pa fjalë të huaja të panevojshme. Kontrollo drejtshkrimin me kujdes.
-- Fjalës «bashkëngjitje» (në çdo formë) i vendosni gjithmonë pas, në kllapa, «(attachment)», p.sh. «bashkëngjitje (attachment)».
+- Termi origjinal (zakonisht në anglisht) mbetet siç është dhe shpjegimi ose përshtatja shqip vjen pas tij, në kllapa dhe në kursiv (`<em>…</em>`): p.sh. «attachment (<em>bashkëngjitje</em>)», «ransomware (<em>skedarët peng për pagesë</em>)», «një program ransomware (<em>program i skedarëve peng për pagesë</em>)», «version cracked (<em>version pirat</em>)», «passkeys (<em>çelësat e kalimit</em>)». Kur termi lakohet, përdorni vizën: «attachment-in (<em>bashkëngjitjen</em>)». Brenda atributeve HTML (title, alt, meta) mos vendosni `<em>`.
 - Paralajmërimet për rrezik shkruhen gjithmonë njësoj: `<strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong>` dhe pastaj teksti me shkronjë të vogël (në faqet_gen.py përdorni konstanten K; te këshillat e mjeteve, një «!» në fillim). Jo «Kujdes:», «Një këshillë, seriozisht» etj.
 - Titujt e menysë dhe të rubrikave (menuja, nënmenuja, kartat e rubrikave në kreu, h1 e faqeve të rubrikave) shkruhen me çdo fjalë me shkronjë të madhe, p.sh. «Mjete Sigurie Falas Dhe Të Besueshme». Titujt e lajmeve dhe teksti i zakonshëm mbeten si fjali.
-- Termat teknikë mbajini edhe në anglisht, në kllapa pas fjalës shqip, që lexuesi t'i njohë kur i has: p.sh. «version pirat (cracked)», «çelësat e kalimit (passkeys)», «agjentët AI (AI agents)». Përjashtim: «ransomware» mbetet si termi origjinal dhe shpjegimi shqip vjen pas tij, në kllapa dhe në kursiv: «ransomware (<em>skedarët peng për pagesë</em>)», «një program ransomware (<em>program i skedarëve peng për pagesë</em>)».
 - Struktura: hyrja, «Në pak fjalë» (3 pika), çfarë ndodhi, kë prek, «Çfarë të bëni» (3–5 hapa konkretë), burimi.
 - Pa frikë të tepruar dhe pa pretendime që burimi nuk i bën. Nëse diçka nuk dihet, thuaje.
 - Mos përmend kurrë që teksti është shkruar automatikisht dhe mos vendos të dhëna personale të askujt.

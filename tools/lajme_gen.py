@@ -17,7 +17,7 @@ dict(
    tjeter=('Hussein Saleh: raporti origjinal i studiuesit', 'https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/')),
  trupi='''
 <h2>Çfarë ndodhi</h2>
-<p><strong>Muse</strong> është agjenti AI (AI agent) i Meta-s. Hacker-at përfituan nga emri i tij: publikuan në App Store aplikacione me logon e vërtetë të Muse, por nga një botues që nuk është Meta. Sipas studiuesit Hussein Saleh, që i zbuloi, mjafton të kërkoni në App Store «Muse», «Facebook» ose «ads manager», dhe rezultati i paguar në krye mund të jetë njëri prej tyre.</p>
+<p><strong>Muse</strong> është AI agent-i (<em>agjenti AI</em>) i Meta-s. Hacker-at përfituan nga emri i tij: publikuan në App Store aplikacione me logon e vërtetë të Muse, por nga një botues që nuk është Meta. Sipas studiuesit Hussein Saleh, që i zbuloi, mjafton të kërkoni në App Store «Muse», «Facebook» ose «ads manager», dhe rezultati i paguar në krye mund të jetë njëri prej tyre.</p>
 <p>Pesë aplikacionet ishin:</p>
 <ul>
 <li>Muse Agent - Advertisers</li>
@@ -29,18 +29,18 @@ dict(
 
 <h2>Si e merrnin llogarinë</h2>
 <p>Aplikacionet kalonin kontrollin e Apple si mjete të padëmshme AI. Pasi publikoheshin, sjellja e tyre ndryshohej nga larg, nga një server i hacker-ave. Atëherë aplikacioni shfaqte një buton për hyrjen me Facebook, që hapte <strong>faqen e vërtetë të hyrjes në Facebook</strong> brenda aplikacionit.</p>
-<p>Ju shkruani fjalëkalimin dhe kodin e verifikimit me dy hapa si zakonisht. Por, pasi hyni, aplikacioni kap <strong>sesionin (session)</strong>, pra «biletën» që Facebook ju jep pas hyrjes, dhe ia dërgon hacker-ave. Me të, hacker-at janë brenda llogarisë suaj nga kompjuteri i tyre, pa fjalëkalimin dhe pa kodin.</p>
+<p>Ju shkruani fjalëkalimin dhe kodin e verifikimit me dy hapa si zakonisht. Por, pasi hyni, aplikacioni kap <strong>session-in (<em>sesionin</em>)</strong>, pra «biletën» që Facebook ju jep pas hyrjes, dhe ia dërgon hacker-ave. Me të, hacker-at janë brenda llogarisë suaj nga kompjuteri i tyre, pa fjalëkalimin dhe pa kodin.</p>
 <p>Sipas Saleh, verifikimi me dy hapa nuk e ndalon këtë sulm, sepse kodi është përdorur tashmë para se të merret sesioni. Për të njëjtën arsye, edhe vetëm ndryshimi i fjalëkalimit mund të mos mjaftojë.</p>
 
 <h2>Kë prek</h2>
-<p>Synimi kryesor ishin personat dhe bizneset që menaxhojnë faqe dhe reklama në Facebook: me llogarinë e marrë, hacker-at mund të arrijnë te faqet, llogaritë e reklamave dhe buxhetet, si dhe te Instagram-i dhe WhatsApp-i i lidhur përmes Qendrës së llogarive (Accounts Center). Burimi nuk jep numër shkarkimesh ose viktimash.</p>
+<p>Synimi kryesor ishin personat dhe bizneset që menaxhojnë faqe dhe reklama në Facebook: me llogarinë e marrë, hacker-at mund të arrijnë te faqet, llogaritë e reklamave dhe buxhetet, si dhe te Instagram-i dhe WhatsApp-i i lidhur përmes Accounts Center (<em>Qendrës së llogarive</em>). Burimi nuk jep numër shkarkimesh ose viktimash.</p>
 <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> verifikimi me dy hapa mbetet një nga mbrojtjet më të mira, por nuk ju mbron nëse hyni përmes një aplikacioni të rremë. Shkruani fjalëkalimin e Facebook vetëm në aplikacionin zyrtar ose në faqen zyrtare.</p>
 ''',
- veprimi=['Kontrolloni në iPhone nëse keni ndonjë nga pesë aplikacionet e mësipërme. Nëse po, fshijeni menjëherë.', 'Nga një pajisje e sigurt, dilni nga të gjitha sesionet e tjera: në Facebook, Qendra e llogarive (Accounts Center) › Fjalëkalimi dhe siguria (Password and security) › Ku jeni të lidhur (Where you\'re logged in).', 'Pastaj ndryshoni fjalëkalimin e Facebook dhe kontrolloni faqet, llogaritë e reklamave dhe pagesat që menaxhoni.', 'Para se të shkarkoni një aplikacion që mban emrin e një kompanie të njohur, shikoni emrin e botuesit (developer) poshtë titullit. Aplikacionet e Meta-s botohen nga Meta.', 'Mos hyni me Facebook në aplikacione që nuk i njihni mirë, edhe nëse faqja e hyrjes duket e vërtetë.'],
+ veprimi=['Kontrolloni në iPhone nëse keni ndonjë nga pesë aplikacionet e mësipërme. Nëse po, fshijeni menjëherë.', 'Nga një pajisje e sigurt, dilni nga të gjitha sesionet e tjera: në Facebook, Accounts Center (<em>Qendra e llogarive</em>) › Password and security (<em>Fjalëkalimi dhe siguria</em>) › Where you\'re logged in (<em>Ku jeni të lidhur</em>).', 'Pastaj ndryshoni fjalëkalimin e Facebook dhe kontrolloni faqet, llogaritë e reklamave dhe pagesat që menaxhoni.', 'Para se të shkarkoni një aplikacion që mban emrin e një kompanie të njohur, shikoni emrin e developer-it (<em>botuesit</em>) poshtë titullit. Aplikacionet e Meta-s botohen nga Meta.', 'Mos hyni me Facebook në aplikacione që nuk i njihni mirë, edhe nëse faqja e hyrjes duket e vërtetë.'],
 ),
 dict(
  slug='1password-sulm-oferte-pune-e-rreme', foto='1password-sulmi.jpg', kredi=None,
- shkurt=['Sulmi nisi me një «ofertë pune» të rreme në LinkedIn për një zhvillues të 1Password.','Hacker-at morën emra, email-e dhe të dhëna llogarie të një pjese të klientëve në SHBA (1Password.com).','Kasafortat (vaults), fjalëkalimet e ruajtura dhe çelësat që i mbrojnë nuk u prekën. 1Password thotë se nuk keni nevojë të ndryshoni asgjë.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ shkurt=['Sulmi nisi me një «ofertë pune» të rreme në LinkedIn për një zhvillues të 1Password.','Hacker-at morën emra, email-e dhe të dhëna llogarie të një pjese të klientëve në SHBA (1Password.com).','Vaults (<em>kasafortat</em>), fjalëkalimet e ruajtura dhe çelësat që i mbrojnë nuk u prekën. 1Password thotë se nuk keni nevojë të ndryshoni asgjë.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
  data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='19 dhjetor 2026',
  titulli='1Password: një ofertë pune e rreme u hapi derën hacker-ave. Kasafortat e klientëve nuk u prekën',
  titulli_kartes='1Password: sulmi nisi me një ofertë pune të rreme',
@@ -54,7 +54,7 @@ dict(
 <p>Sipas raportit teknik të 1Password:</p>
 <ul>
 <li>më <strong>14 nëntor</strong>, zhvilluesi e hapi detyrën në kompjuterin e tij personal;</li>
-<li>prej aty, hacker-at kaluan te kompjuteri i punës, që kishte vetëm një pjesë të mjeteve të sigurisë, dhe vodhën një çelës qasjeje (token) te GitHub, ku ruhet kodi i kompanisë;</li>
+<li>prej aty, hacker-at kaluan te kompjuteri i punës, që kishte vetëm një pjesë të mjeteve të sigurisë, dhe vodhën një token (<em>çelës qasjeje</em>) te GitHub, ku ruhet kodi i kompanisë;</li>
 <li>më <strong>19 nëntor</strong> arritën të vendosnin kod të dëmshëm në një shërbim të brendshëm. Pas 24 minutash, 1Password e ktheu shërbimin në versionin e mëparshëm.</li>
 </ul>
 
@@ -68,14 +68,14 @@ dict(
 <p>U kopjua edhe kod burimor nga depot private të kompanisë. 1Password nuk ka thënë sa klientë janë prekur. Kompania thotë se përfundoi njoftimin e të gjithë klientëve të prekur më 1 dhjetor.</p>
 
 <h2>Çfarë nuk u prek</h2>
-<p>Sipas 1Password, <strong>kasafortat (vaults)</strong>, artikujt brenda tyre dhe çelësat që i mbrojnë <strong>nuk u shkarkuan</strong>. Fjalëkalimi i llogarisë (Account Password) dhe çelësi sekret (Secret Key) nuk ruhen fare në serverat e kompanisë. Aplikacionet dhe shtesat (extensions) e shfletuesit nuk u prekën. Kompania CrowdStrike u angazhua për ta verifikuar hetimin.</p>
+<p>Sipas 1Password, <strong>vaults (<em>kasafortat</em>)</strong>, artikujt brenda tyre dhe çelësat që i mbrojnë <strong>nuk u shkarkuan</strong>. Account Password (<em>fjalëkalimi i llogarisë</em>) dhe Secret Key (<em>çelësi sekret</em>) nuk ruhen fare në serverat e kompanisë. Aplikacionet dhe extensions (<em>shtesat</em>) e shfletuesit nuk u prekën. Kompania CrowdStrike u angazhua për ta verifikuar hetimin.</p>
 <p>Pas sulmit, 1Password i zgjati kodet e konfirmimit që dërgon me email, nga 6 shifra në 10 shkronja dhe shifra.</p>
 
 <h2>Mësimi për të gjithë ne</h2>
 <p>Ky sulm nuk nisi me një dobësi në program, por me <strong>një ofertë pune</strong>. Mashtrimet me «rekrutues» dhe «detyra testimi» përdoren gjithnjë e më shumë kundër njerëzve që punojnë me kompjuter.</p>
 <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> të dhënat e marra (emri dhe email-i) mund të përdoren për mesazhe mashtrimi që duken shumë bindëse. Çdo email, SMS ose telefonatë e papritur që përmend 1Password, një ftesë ose rikuperimin e llogarisë, trajtojeni me dyshim.</p>
 ''',
- veprimi=['Nëse përdorni 1Password, kompania thotë se nuk keni nevojë të ndryshoni asgjë në llogari.', 'Mos klikoni lidhje në email-e të papritura për ftesa ose rikuperim llogarie. Hapni vetë aplikacionin ose faqen zyrtare të 1Password.', 'Mbani mend: 1Password nuk ju kërkon kurrë fjalëkalimin e llogarisë ose çelësin sekret (Secret Key). Ato shkruhen vetëm në aplikacionin zyrtar ose në faqen zyrtare.', 'Për bizneset: mos lejoni që në kompjuterët e punës të hapen skedarë ose «detyra testimi» nga rekrutues të panjohur, dhe sigurohuni që çdo kompjuter pune të ketë mjetet e plota të sigurisë.', 'Diçka e dyshimtë? 1Password kërkon ta raportoni te support@1password.com.'],
+ veprimi=['Nëse përdorni 1Password, kompania thotë se nuk keni nevojë të ndryshoni asgjë në llogari.', 'Mos klikoni lidhje në email-e të papritura për ftesa ose rikuperim llogarie. Hapni vetë aplikacionin ose faqen zyrtare të 1Password.', 'Mbani mend: 1Password nuk ju kërkon kurrë fjalëkalimin e llogarisë ose Secret Key (<em>çelësin sekret</em>). Ato shkruhen vetëm në aplikacionin zyrtar ose në faqen zyrtare.', 'Për bizneset: mos lejoni që në kompjuterët e punës të hapen skedarë ose «detyra testimi» nga rekrutues të panjohur, dhe sigurohuni që çdo kompjuter pune të ketë mjetet e plota të sigurisë.', 'Diçka e dyshimtë? 1Password kërkon ta raportoni te support@1password.com.'],
 ),
 dict(
  slug='booking-rrjedhje-verifikimi-identitetit', foto='booking-verifikimi-identitetit.jpg',
@@ -120,10 +120,10 @@ dict(
    tjeter=('Google Chrome Releases: Chrome for Android Update', 'https://chromereleases.googleblog.com/2026/12/chrome-for-android-update_01616861603.html')),
  trupi='''
 <h2>Çfarë ndodhi</h2>
-<p>Më 17 dhjetor, Google njoftoi në blogun zyrtar të Chrome se versioni i qëndrueshëm (Stable) u përditësua në <strong>159.0.8154.112/.113</strong> për Windows dhe Mac dhe në <strong>159.0.8154.112</strong> për Linux. Përditësimi po shpërndahet gradualisht «gjatë ditëve dhe javëve në vijim».</p>
+<p>Më 17 dhjetor, Google njoftoi në blogun zyrtar të Chrome se versioni Stable (<em>i qëndrueshëm</em>) u përditësua në <strong>159.0.8154.112/.113</strong> për Windows dhe Mac dhe në <strong>159.0.8154.112</strong> për Linux. Përditësimi po shpërndahet gradualisht «gjatë ditëve dhe javëve në vijim».</p>
 <p>Sipas Google, përditësimi përfshin 16 rregullime sigurie:</p>
 <ul>
-<li>1 dobësi <strong>kritike</strong> (CVE-2026-155242), një gabim në mënyrën si Chrome përdor kujtesën (use after free) te pjesa që merret me skedarët (FileAPI);</li>
+<li>1 dobësi <strong>kritike</strong> (CVE-2026-155242), një gabim use after free (<em>në mënyrën si Chrome përdor kujtesën</em>) te pjesa që merret me skedarët (FileAPI);</li>
 <li>13 dobësi me rrezikshmëri të lartë;</li>
 <li>1 me rrezikshmëri mesatare dhe 1 me rrezikshmëri të ulët.</li>
 </ul>
@@ -136,7 +136,7 @@ dict(
 <p>Shfletuesi është dera kryesore nga e cila hyni në internet: aty hapni bankën, emailin dhe rrjetet sociale. Dobësitë kritike në shfletues janë ndër më të kërkuarat nga sulmuesit, ndaj sa më shpejt ta keni versionin e ri, aq më mirë.</p>
 <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> përditësimet e Chrome merren vetëm nga vetë shfletuesi ose nga Google Play. Një faqe që ju del papritur dhe ju thotë «shkarkoni përditësimin e Chrome» është pothuajse gjithmonë mashtrim.</p>
 ''',
- veprimi=['Në kompjuter: hapni Chrome, shtypni menynë ⋮ lart djathtas › Ndihmë › Rreth Google Chrome (Help › About Google Chrome). Chrome kontrollon vetë dhe shkarkon versionin e ri.', 'Shtypni «Rinis» (Relaunch) që përditësimi të hyjë në fuqi. Skedat e hapura rikthehen vetë.', 'Kontrolloni që versioni të jetë 159.0.8154.112 ose më i ri.', 'Në Android: hapni Google Play, kërkoni Chrome dhe shtypni «Përditëso» kur t\'ju dalë.', 'Mos shkarkoni kurrë «përditësime të Chrome» nga faqe ose mesazhe që ju dalin papritur.'],
+ veprimi=['Në kompjuter: hapni Chrome, shtypni menynë ⋮ lart djathtas › Ndihmë › Rreth Google Chrome (Help › About Google Chrome). Chrome kontrollon vetë dhe shkarkon versionin e ri.', 'Shtypni «Relaunch» (<em>Rinis</em>) që përditësimi të hyjë në fuqi. Skedat e hapura rikthehen vetë.', 'Kontrolloni që versioni të jetë 159.0.8154.112 ose më i ri.', 'Në Android: hapni Google Play, kërkoni Chrome dhe shtypni «Përditëso» kur t\'ju dalë.', 'Mos shkarkoni kurrë «përditësime të Chrome» nga faqe ose mesazhe që ju dalin papritur.'],
 ),
 dict(
  slug='iphone-ios-27-3-perditesim-sigurie', foto='ios-27-3-perditesim.jpg',
@@ -146,14 +146,14 @@ dict(
  titulli='iOS 27.3 sjell rregullime sigurie për iPhone dhe iPad: ja si ta përditësoni',
  titulli_kartes='iOS 27.3: përditësim sigurie për iPhone dhe iPad',
  pershkrimi='Apple ka publikuar iOS 27.3 dhe iPadOS 27.3 me rregullime sigurie, si dhe iPadOS 26.7.4 për iPad-ët më të vjetër. Ja kush preket dhe si ta bëni përditësimin.',
- hyrja='Më 14 dhjetor, Apple publikoi <strong>iOS 27.3</strong> dhe <strong>iPadOS 27.3</strong>. Përveç ndryshimeve të zakonshme, përditësimi rregullon një sërë dobësish sigurie në pjesë të rëndësishme të sistemit, si bërthama e sistemit (kernel) dhe mënyra si hapen faqet e internetit dhe fotot.',
+ hyrja='Më 14 dhjetor, Apple publikoi <strong>iOS 27.3</strong> dhe <strong>iPadOS 27.3</strong>. Përveç ndryshimeve të zakonshme, përditësimi rregullon një sërë dobësish sigurie në pjesë të rëndësishme të sistemit, si kernel-i (<em>bërthama e sistemit</em>) dhe mënyra si hapen faqet e internetit dhe fotot.',
  burimi=dict(emri='Apple Support', titulli='About the security content of iOS 27.3 and iPadOS 27.3', autori='Apple', url='https://support.apple.com/en-us/150141',
    tjeter=('Apple: Apple security releases', 'https://support.apple.com/en-us/100100')),
  trupi='''
 <h2>Çfarë rregullon</h2>
 <p>Në faqen e saj të sigurisë, Apple liston dobësitë e rregulluara bashkë me pasojat e mundshme. Disa shembuj:</p>
 <ul>
-<li><strong>Bërthama e sistemit (kernel):</strong> «një aplikacion mund të arrijë të marrë të drejtat më të larta (root)», pra kontroll të plotë mbi pajisjen;</li>
+<li><strong>Kernel-i (<em>bërthama e sistemit</em>):</strong> «një aplikacion mund të arrijë të marrë të drejtat root (<em>më të larta</em>)», pra kontroll të plotë mbi pajisjen;</li>
 <li><strong>Faqet e internetit:</strong> «përpunimi i përmbajtjes së përgatitur me qëllim të keq në internet mund të shkaktojë dëmtim të kujtesës»;</li>
 <li><strong>Fotot (AppleJPEG):</strong> «përpunimi i një imazhi të përgatitur me qëllim të keq mund të mbyllë papritur aplikacionin».</li>
 </ul>
@@ -170,7 +170,7 @@ dict(
 <p>Kur Apple publikon listën e dobësive të rregulluara, sulmuesit e lexojnë po aq sa ne. Pajisjet që mbeten pa përditësim bëhen objektivi më i lehtë. Përditësimi zakonisht zgjat 10–20 minuta.</p>
 <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> Apple nuk ju dërgon kurrë SMS ose email me lidhje për të «përditësuar iPhone-in». Përditësimet bëhen vetëm nga Cilësimet e telefonit.</p>
 ''',
- veprimi=['Bëni një kopje rezervë në iCloud ose në kompjuter para përditësimit.', 'Lidheni telefonin me karikuesin dhe me Wi-Fi.', 'Hapni Cilësimet › Të përgjithshme › Përditësimi i softuerit (Settings › General › Software Update) dhe shtypni «Shkarko dhe instalo».', 'Aktivizoni te i njëjti ekran përditësimet automatike (Automatic Updates).', 'Bëni të njëjtën gjë edhe në iPad.'],
+ veprimi=['Bëni një kopje rezervë në iCloud ose në kompjuter para përditësimit.', 'Lidheni telefonin me karikuesin dhe me Wi-Fi.', 'Hapni Cilësimet › Të përgjithshme › Përditësimi i softuerit (Settings › General › Software Update) dhe shtypni «Shkarko dhe instalo».', 'Aktivizoni te i njëjti ekran Automatic Updates (<em>përditësimet automatike</em>).', 'Bëni të njëjtën gjë edhe në iPad.'],
 ),
 dict(
  slug='wizz-air-rrjedhje-te-dhenash', foto='wizz-air-rrjedhje.jpg',
