@@ -6,6 +6,39 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='aplikacione-false-meta-muse-facebook', foto='aplikacione-false-meta-muse.jpg', kredi=None,
+ shkurt=['Pesë aplikacione të rreme në App Store paraqiteshin si «Muse», agjenti AI i Meta-s, dhe vidhnin llogaritë e Facebook.','Hyrja bëhej në faqen e vërtetë të Facebook, prandaj as verifikimi me dy hapa nuk i ndalte hacker-at.','Apple i ka hequr të pesë aplikacionet. Nëse keni instaluar ndonjërin, fshijeni, dilni nga sesionet e tjera dhe ndryshoni fjalëkalimin.'], etiketa='IPHONE', shtegu='iPhone',
+ data_iso='2026-12-19', data_burimit='19 dhjetor 2026', publikuar='19 dhjetor 2026',
+ titulli='Aplikacione të rreme «Meta Muse» në App Store vidhnin llogaritë e Facebook, edhe me verifikim me dy hapa',
+ titulli_kartes='Aplikacione të rreme «Muse» në iPhone vidhnin llogaritë e Facebook',
+ pershkrimi='Pesë aplikacione në App Store paraqiteshin si mjete AI të Meta-s dhe merrnin llogaritë e Facebook pa e ditur fjalëkalimin. Apple i ka hequr. Ja si funksiononin dhe çfarë duhet të bëni.',
+ hyrja='Një studiues sigurie ka gjetur në <strong>App Store</strong> të iPhone-it pesë aplikacione që paraqiteshin si mjete të inteligjencës artificiale të Meta-s, kompanisë që zotëron Facebook-un. Në fakt, ato <strong>merrnin llogaritë e Facebook</strong> të atyre që hynin përmes tyre, <strong>edhe kur llogaria kishte verifikimin me dy hapa</strong>. Apple i ka hequr nga dyqani.',
+ burimi=dict(emri='The Hacker News', titulli="Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA", autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html',
+   tjeter=('Hussein Saleh: raporti origjinal i studiuesit', 'https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p><strong>Muse</strong> është agjenti AI (AI agent) i Meta-s. Hacker-at përfituan nga emri i tij: publikuan në App Store aplikacione me logon e vërtetë të Muse, por nga një botues që nuk është Meta. Sipas studiuesit Hussein Saleh, që i zbuloi, mjafton të kërkoni në App Store «Muse», «Facebook» ose «ads manager», dhe rezultati i paguar në krye mund të jetë njëri prej tyre.</p>
+<p>Pesë aplikacionet ishin:</p>
+<ul>
+<li>Muse Agent - Advertisers</li>
+<li>Agen AI – Profit Tracker</li>
+<li>Business Manager Pilot AI</li>
+<li>Muse: AI Agent - AI Assistant</li>
+<li>Muse Ai Prompt Helper: Agent</li>
+</ul>
+
+<h2>Si e merrnin llogarinë</h2>
+<p>Aplikacionet kalonin kontrollin e Apple si mjete të padëmshme AI. Pasi publikoheshin, sjellja e tyre ndryshohej nga larg, nga një server i hacker-ave. Atëherë aplikacioni shfaqte një buton për hyrjen me Facebook, që hapte <strong>faqen e vërtetë të hyrjes në Facebook</strong> brenda aplikacionit.</p>
+<p>Ju shkruani fjalëkalimin dhe kodin e verifikimit me dy hapa si zakonisht. Por, pasi hyni, aplikacioni kap <strong>sesionin (session)</strong>, pra «biletën» që Facebook ju jep pas hyrjes, dhe ia dërgon hacker-ave. Me të, hacker-at janë brenda llogarisë suaj nga kompjuteri i tyre, pa fjalëkalimin dhe pa kodin.</p>
+<p>Sipas Saleh, verifikimi me dy hapa nuk e ndalon këtë sulm, sepse kodi është përdorur tashmë para se të merret sesioni. Për të njëjtën arsye, edhe vetëm ndryshimi i fjalëkalimit mund të mos mjaftojë.</p>
+
+<h2>Kë prek</h2>
+<p>Synimi kryesor ishin personat dhe bizneset që menaxhojnë faqe dhe reklama në Facebook: me llogarinë e marrë, hacker-at mund të arrijnë te faqet, llogaritë e reklamave dhe buxhetet, si dhe te Instagram-i dhe WhatsApp-i i lidhur përmes Qendrës së llogarive (Accounts Center). Burimi nuk jep numër shkarkimesh ose viktimash.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> verifikimi me dy hapa mbetet një nga mbrojtjet më të mira, por nuk ju mbron nëse hyni përmes një aplikacioni të rremë. Shkruani fjalëkalimin e Facebook vetëm në aplikacionin zyrtar ose në faqen zyrtare.</p>
+''',
+ veprimi=['Kontrolloni në iPhone nëse keni ndonjë nga pesë aplikacionet e mësipërme. Nëse po, fshijeni menjëherë.', 'Nga një pajisje e sigurt, dilni nga të gjitha sesionet e tjera: në Facebook, Qendra e llogarive (Accounts Center) › Fjalëkalimi dhe siguria (Password and security) › Ku jeni të lidhur (Where you\'re logged in).', 'Pastaj ndryshoni fjalëkalimin e Facebook dhe kontrolloni faqet, llogaritë e reklamave dhe pagesat që menaxhoni.', 'Para se të shkarkoni një aplikacion që mban emrin e një kompanie të njohur, shikoni emrin e botuesit (developer) poshtë titullit. Aplikacionet e Meta-s botohen nga Meta.', 'Mos hyni me Facebook në aplikacione që nuk i njihni mirë, edhe nëse faqja e hyrjes duket e vërtetë.'],
+),
+dict(
  slug='1password-sulm-oferte-pune-e-rreme', foto='1password-sulmi.jpg', kredi=None,
  shkurt=['Sulmi nisi me një «ofertë pune» të rreme në LinkedIn për një zhvillues të 1Password.','Hacker-at morën emra, email-e dhe të dhëna llogarie të një pjese të klientëve në SHBA (1Password.com).','Kasafortat (vaults), fjalëkalimet e ruajtura dhe çelësat që i mbrojnë nuk u prekën. 1Password thotë se nuk keni nevojë të ndryshoni asgjë.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
  data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='19 dhjetor 2026',
