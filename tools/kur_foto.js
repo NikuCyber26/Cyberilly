@@ -39,7 +39,7 @@ const SKENAT = {
   <div class="crt" style="width:600px"><div class="ekr" style="font-size:22px;color:#ff6b80;text-shadow:0 0 8px rgba(255,61,90,.6);background:radial-gradient(ellipse at center,#2a0710,#0a0204)">
     <p>Dear Customer:</p><p>It is time to pay for your software lease from</p><p><b>PC Cyborg Corporation.</b></p><p>&nbsp;</p><p class="shk" style="color:#ffb020;text-shadow:none">US$189 → P.O. Box, Panama</p><p>boot count: 90<span class="kursor"></span></p>
   </div></div>
-  <div class="anash"><p class="viti">1989</p><p class="tit">AIDS Trojan</p><p class="nen">skedarët peng për pagesë (ransomware), me disketë</p></div>`,
+  <div class="anash"><p class="viti">1989</p><p class="tit">AIDS Trojan</p><p class="nen">ransomware (<i>skedarët peng për pagesë</i>), me disketë</p></div>`,
   '1996': `
   <div class="peshk">
     <svg viewBox="0 0 260 420" class="grep"><path d="M130 0 V250 C130 330 60 340 50 280" fill="none" stroke="#a9bfdc" stroke-width="10" stroke-linecap="round"/><path d="M50 280 L34 300 L66 296Z" fill="#a9bfdc"/></svg>
@@ -103,7 +103,7 @@ const SKENAT = {
     <div class="skedare">${['foto-familje.jpg','fatura.pdf','kontrata.docx','video.mp4'].map(f=>`<span>🔒 ${f}</span>`).join('')}</div>
     <div class="celesi" style="border-color:#ffb020;color:#ffb020"><span>Paguani për t'i hapur</span><b style="font-family:Anton;font-size:34px">72:00:00</b></div>
   </div>
-  <div class="anash"><p class="viti" style="font-size:80px">Ransomware</p><p class="nen">skedarët peng për pagesë</p></div>`,
+  <div class="anash"><p class="viti" style="font-size:80px">Ransomware</p><p class="nen"><i>skedarët peng për pagesë</i></p></div>`,
   'viruset/adware': `
   <div style="position:relative;width:600px;height:460px">
     <div class="dritare" style="position:absolute;inset:0;width:auto"><div class="shir"><i></i><i></i><i></i><span>faqja-juaj.al</span></div><div style="padding:30px"><div style="height:18px;width:70%;background:#2b4677;border-radius:6px;margin-bottom:14px"></div><div style="height:18px;width:90%;background:#2b4677;border-radius:6px;margin-bottom:14px"></div><div style="height:18px;width:60%;background:#2b4677;border-radius:6px"></div></div></div>
