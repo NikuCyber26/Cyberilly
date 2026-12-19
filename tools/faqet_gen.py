@@ -379,7 +379,7 @@ BIZ = [
  udhezim('kopjet', 'arkiv', 'Kopjet rezervë', 'mbrojtja nr. 1 kundër ransomware', 'Nëse një ditë nuk hapet asnjë skedar, pyetja e vetme që ka rëndësi është: a kemi kopje? Ndiqni rregullin <strong>3-2-1</strong>.', [
   '<strong>3 kopje</strong> të të dhënave të rëndësishme: origjinali dhe dy kopje.',
   '<strong>2 vende të ndryshme</strong>: për shembull një disk i jashtëm dhe një shërbim cloud.',
-  '<strong>1 kopje jashtë zyrës dhe jashtë rrjetit</strong>: një disk që e lidhni vetëm kur bëni kopjen dhe pastaj e hiqni. Ransomware-i kodon edhe kopjet që janë gjithmonë të lidhura.',
+  '<strong>1 kopje jashtë zyrës dhe jashtë rrjetit</strong>: një disk që e lidhni vetëm kur bëni kopjen dhe pastaj e hiqni. Skedarët peng për pagesë (ransomware) kodojnë edhe kopjet që janë gjithmonë të lidhura.',
   '<strong>Automatizojeni.</strong> Kopjet që varen nga kujtesa e dikujt, harrohen. Vendosni kopje automatike çdo ditë ose çdo javë.',
   '<strong>Provojeni rikthimin.</strong> Një herë në tre muaj, rikthejeni një skedar nga kopja. Një kopje që nuk është provuar kurrë nuk është kopje.',
   '<strong>Mos harroni:</strong> programin e kontabilitetit, email-et, kontaktet e klientëve dhe faqen web.',
