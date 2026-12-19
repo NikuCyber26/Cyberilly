@@ -6,6 +6,45 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='1password-sulm-oferte-pune-e-rreme', foto='1password-sulmi.jpg', kredi=None,
+ shkurt=['Sulmi nisi me një «ofertë pune» të rreme në LinkedIn për një zhvillues të 1Password.','Hacker-at morën emra, email-e dhe të dhëna llogarie të një pjese të klientëve në SHBA (1Password.com).','Kasafortat (vaults), fjalëkalimet e ruajtura dhe çelësat që i mbrojnë nuk u prekën. 1Password thotë se nuk keni nevojë të ndryshoni asgjë.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='19 dhjetor 2026',
+ titulli='1Password: një ofertë pune e rreme u hapi derën hacker-ave. Kasafortat e klientëve nuk u prekën',
+ titulli_kartes='1Password: sulmi nisi me një ofertë pune të rreme',
+ pershkrimi='1Password ka publikuar si ndodhi sulmi i nëntorit: hacker-at morën të dhëna llogarie të një pjese të klientëve, por jo kasafortat dhe fjalëkalimet e ruajtura. Ja çfarë dihet dhe çfarë duhet të bëni.',
+ hyrja='<strong>1Password</strong>, një nga menaxherët e fjalëkalimeve më të njohur, ka publikuar më 17 dhjetor dy raporte për sulmin që pësoi në nëntor. Hacker-at morën <strong>të dhëna llogarie të një pjese të klientëve</strong>, por, sipas kompanisë, <strong>kasafortat me fjalëkalime nuk u prekën</strong>. Gjithçka nisi me diçka që mund t\'i ndodhë kujtdo: një ofertë pune që dukej e vërtetë.',
+ burimi=dict(emri='The Hacker News', titulli='1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft', autori='Swati Khandelwal', url='https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html',
+   tjeter=('1Password: November 2026 security incident, root cause and remediation', 'https://1password.com/blog/security-incident-root-cause-remediation-nov-2026')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Në fillim të nëntorit 2026, një «rekrutues» në LinkedIn kontaktoi një zhvillues të 1Password për një vend pune në një kompani të madhe financiare europiane. Si pjesë e «intervistës», i dërgoi një detyrë programimi. Brenda saj ishte fshehur kod i dëmshëm.</p>
+<p>Sipas raportit teknik të 1Password:</p>
+<ul>
+<li>më <strong>14 nëntor</strong>, zhvilluesi e hapi detyrën në kompjuterin e tij personal;</li>
+<li>prej aty, hacker-at kaluan te kompjuteri i punës, që kishte vetëm një pjesë të mjeteve të sigurisë, dhe vodhën një çelës qasjeje (token) te GitHub, ku ruhet kodi i kompanisë;</li>
+<li>më <strong>19 nëntor</strong> arritën të vendosnin kod të dëmshëm në një shërbim të brendshëm. Pas 24 minutash, 1Password e ktheu shërbimin në versionin e mëparshëm.</li>
+</ul>
+
+<h2>Çfarë u mor</h2>
+<p>Hacker-at shkarkuan një pjesë të rreshtave nga dy tabela të bazës së të dhënave, vetëm nga mjedisi amerikan <strong>1Password.com</strong>. Mjediset 1Password.ca (Kanada) dhe 1Password.eu (Europë) nuk u prekën. Të dhënat përfshijnë:</p>
+<ul>
+<li>emrin, mbiemrin, adresën e email-it dhe gjuhën;</li>
+<li>identifikues dhe të dhëna teknike të llogarisë, si dhe disa parametra që përdoren gjatë hyrjes;</li>
+<li>kodet që gjenden në lidhjet e email-eve për ftesat dhe rikuperimin e llogarisë.</li>
+</ul>
+<p>U kopjua edhe kod burimor nga depot private të kompanisë. 1Password nuk ka thënë sa klientë janë prekur. Kompania thotë se përfundoi njoftimin e të gjithë klientëve të prekur më 1 dhjetor.</p>
+
+<h2>Çfarë nuk u prek</h2>
+<p>Sipas 1Password, <strong>kasafortat (vaults)</strong>, artikujt brenda tyre dhe çelësat që i mbrojnë <strong>nuk u shkarkuan</strong>. Fjalëkalimi i llogarisë (Account Password) dhe çelësi sekret (Secret Key) nuk ruhen fare në serverat e kompanisë. Aplikacionet dhe shtesat (extensions) e shfletuesit nuk u prekën. Kompania CrowdStrike u angazhua për ta verifikuar hetimin.</p>
+<p>Pas sulmit, 1Password i zgjati kodet e konfirmimit që dërgon me email, nga 6 shifra në 10 shkronja dhe shifra.</p>
+
+<h2>Mësimi për të gjithë ne</h2>
+<p>Ky sulm nuk nisi me një dobësi në program, por me <strong>një ofertë pune</strong>. Mashtrimet me «rekrutues» dhe «detyra testimi» përdoren gjithnjë e më shumë kundër njerëzve që punojnë me kompjuter.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> të dhënat e marra (emri dhe email-i) mund të përdoren për mesazhe mashtrimi që duken shumë bindëse. Çdo email, SMS ose telefonatë e papritur që përmend 1Password, një ftesë ose rikuperimin e llogarisë, trajtojeni me dyshim.</p>
+''',
+ veprimi=['Nëse përdorni 1Password, kompania thotë se nuk keni nevojë të ndryshoni asgjë në llogari.', 'Mos klikoni lidhje në email-e të papritura për ftesa ose rikuperim llogarie. Hapni vetë aplikacionin ose faqen zyrtare të 1Password.', 'Mbani mend: 1Password nuk ju kërkon kurrë fjalëkalimin e llogarisë ose çelësin sekret (Secret Key). Ato shkruhen vetëm në aplikacionin zyrtar ose në faqen zyrtare.', 'Për bizneset: mos lejoni që në kompjuterët e punës të hapen skedarë ose «detyra testimi» nga rekrutues të panjohur, dhe sigurohuni që çdo kompjuter pune të ketë mjetet e plota të sigurisë.', 'Diçka e dyshimtë? 1Password kërkon ta raportoni te support@1password.com.'],
+),
+dict(
  slug='booking-rrjedhje-verifikimi-identitetit', foto='booking-verifikimi-identitetit.jpg',
  kredi=('Nicole Geri','https://unsplash.com/@nicolegeri','https://unsplash.com/photos/passport-booklet-on-top-of-white-paper-gMJ3tFOLvnA'),
  shkurt=['Sulmuesit hynë te një kompani e jashtme që Booking.com e përdor për të verifikuar identitetin e klientëve.','Mund të jenë parë të dhëna nga dokumentet e identitetit, fotot e dërguara dhe rezultati i verifikimit.','Booking.com thotë se sistemet e veta nuk janë prekur dhe se nuk ju kërkon kurrë fjalëkalime ose të dhëna karte me email, telefon, SMS apo WhatsApp.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
