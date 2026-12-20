@@ -6,6 +6,36 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='vishing-bankat-sms-telefonata', foto='vishing-bankat-sms-telefonata.jpg', kredi=None,
+ shkurt=['Hacker-at dërgojnë një SMS si nga banka dhe ju kërkojnë të përgjigjeni YES ose NO. Kush përgjigjet, merr pas pak një telefonatë nga «banka».','Gjatë telefonatës ju çojnë në një faqe false që ju kërkon të dhënat me radhë: fjalëkalimin, kodin 6-shifror, të dhënat e kartës dhe PIN-in.','Banka nuk ju kërkon kurrë në telefon kodin 6-shifror, PIN-in ose fjalëkalimin. Mbyllni dhe telefononi vetë numrin zyrtar.'], etiketa='MASHTRIM', shtegu='Mashtrime',
+ data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='20 dhjetor 2026',
+ titulli='SMS «nga banka», pastaj një telefonatë: një kit vishing synon klientët e rreth 40 bankave',
+ titulli_kartes='SMS «nga banka» dhe pastaj telefonata: si funksionon mashtrimi',
+ pershkrimi='Studiuesit kanë zbuluar një mjet që hacker-at e përdorin gjatë telefonatave false «nga banka» për të marrë fjalëkalimin, kodin 6-shifror dhe të dhënat e kartës. Ja si funksionon dhe si mbroheni.',
+ hyrja='Studiuesit e kompanisë <strong>urlscan</strong> kanë zbuluar një kit phishing (<em>paketë gati për faqe mashtruese</em>) që hacker-at e përdorin <strong>gjatë një telefonate</strong>, ndërsa ju flasin si «punonjës të bankës». Sipas Help Net Security, synohen klientët e <strong>rreth 40 bankave në SHBA dhe në Mbretërinë e Bashkuar</strong>. Bankat shqiptare nuk përmenden, por e njëjta mënyrë mashtrimi mund të përdoret kudo.',
+ burimi=dict(emri='Help Net Security', titulli='Cloaked phishing kit built for live vishing calls targets customers of some 40 banks', autori='Zeljka Zorz', url='https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/',
+   tjeter=('urlscan: raporti origjinal i studiuesve', 'https://urlscan.io/blog/2026/12/15/Jugged-Vishing-Toolkit/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Vishing (<em>mashtrim me telefonatë</em>) do të thotë që hacker-at (<em>mashtruesit online</em>) ju telefonojnë dhe paraqiten si bankë, policia ose një kompani e njohur. Ky kit është ndërtuar pikërisht për këtë: një person ju flet në telefon dhe ju udhëheq hap pas hapi në një faqe false që duket si faqja e bankës.</p>
+<p>Sipas studiuesve, kiti përdoret së bashku me mjete të tjera: një program për të dërguar SMS «nga banka», një aplikacion për të telefonuar dhe një shërbim për thirrje të automatizuara «Shtypni 1». Ky i fundit luan një paralajmërim të regjistruar për mashtrim dhe e kalon te një «operator» këdo që shtyp 1.</p>
+
+<h2>Si funksionon</h2>
+<ul>
+<li><strong>SMS-i:</strong> studiuesit gjetën 96 mesazhe të gatshme, për pagesa në pritje, hyrje të bllokuara, fjalëkalime të ndryshuara ose transferta. Mesazhet shkruajnë edhe numrin e vërtetë të bankës, por shumë prej tyre ju kërkojnë të përgjigjeni <strong>YES</strong> ose <strong>NO</strong>. Kush përgjigjet, shënohet për një telefonatë.</li>
+<li><strong>Telefonata:</strong> «punonjësi i bankës» ju dërgon në faqen false. Sipas studiuesve, aplikacioni i hacker-ave mund të shfaqë në ekranin tuaj numrin e bankës, edhe pse kjo nuk është konfirmuar.</li>
+<li><strong>Faqja false:</strong> ju kërkon të dhënat me radhë, ndërsa hacker-i i shikon dhe i miraton një nga një: emrin e përdoruesit dhe fjalëkalimin, numrin e telefonit, kodin 6-shifror, datëlindjen, adresën, numrin e kartës me datën dhe CVV-në, dhe PIN-in e bankomatit.</li>
+<li><strong>«Numri i referencës»:</strong> në fund ju jepet një kod «konfirmimi», që t\'ia lexoni telefonuesit si provë se «procesi mbaroi». Gjithçka është bërë për t\'ju dukur zyrtare.</li>
+</ul>
+<p>Faqja shfaqet vetëm kur hacker-i është aktiv. Në kohë të tjera, e njëjta adresë tregon një faqe të padëmshme, që të mos e kapin programet e sigurisë.</p>
+
+<h2>Kë prek</h2>
+<p>Burimi përmend klientët e bankave si Chase, Wells Fargo, Bank of America, Barclays dhe Santander. Nuk jepet numër viktimash. Por mënyra, pra SMS-i që ju kërkon përgjigje dhe pastaj telefonata «nga banka», është e njohur edhe në Shqipëri dhe në Kosovë.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> as banka, as policia nuk ju kërkojnë kurrë në telefon kodin 6-shifror, PIN-in ose fjalëkalimin. Kushdo që jua kërkon, edhe nëse numri në ekran duket i bankës, është mashtrues.</p>
+''',
+ veprimi=['Mos iu përgjigjni SMS-ve «nga banka» që ju kërkojnë të shkruani YES, NO ose një numër. Mjafton përgjigjja për t\'ju shënuar si objektiv.', 'Nëse ju telefonon «banka», mbyllni dhe telefononi vetë numrin që keni në kartë ose në aplikacionin zyrtar të bankës.', 'Mos hapni faqe që ju dikton dikush në telefon dhe mos shkruani kode, PIN apo të dhëna karte ndërsa jeni në telefonatë.', 'Nëse keni dhënë të dhëna, telefononi menjëherë bankën nga numri zyrtar, bllokoni kartën dhe ndryshoni fjalëkalimin.', 'Tregojuni prindërve dhe të moshuarve në familje: banka nuk ju kërkon kurrë kodin që ju vjen me SMS.'],
+),
+dict(
  slug='keenadu-tableta-android-program-nga-fabrika', foto='keenadu-tableta-android.jpg', kredi=('BasilicumTree, CC0','https://commons.wikimedia.org/wiki/User:BasilicumTree','https://commons.wikimedia.org/wiki/File:Android_back_button_on_a_Samsung_tablet.jpg','Wikimedia Commons'),
  shkurt=['Disa tableta Android të lira, kryesisht nga prodhues pak të njohur, vijnë nga fabrika me një backdoor (<em>derë të fshehtë</em>) të quajtur Keenadu.','Gjermania po u shfaq paralajmërim direkt në ekran pronarëve të tabletave të infektuara. Paralajmërimi i vërtetë nuk ju kërkon asgjë.','Programi nuk hiqet me antivirus apo me rikthim në gjendjen e fabrikës: duhet firmware (<em>softuer bazë i pajisjes</em>) i pastër nga prodhuesi, ose një pajisje tjetër.'], etiketa='ANDROID', shtegu='Android',
  data_iso='2026-12-16', data_burimit='16 dhjetor 2026', publikuar='20 dhjetor 2026',

@@ -80,6 +80,20 @@ const SKENAT = {
     <g transform="translate(520,150)"><rect width="130" height="160" rx="12" fill="#0d1a36" stroke="#2b4677" stroke-width="3"/><rect x="18" y="22" width="94" height="14" rx="4" fill="#2b4677"/><rect x="18" y="50" width="94" height="14" rx="4" fill="#2b4677"/><text x="65" y="125" text-anchor="middle" font-family="Anton" font-size="40" fill="#ff3d5a">DOWN</text></g>
   </svg>
   <div class="anash"><p class="viti">2016</p><p class="tit">Mirai</p><p class="nen">kamera dhe router-a me fjalëkalimin e fabrikës</p></div>`,
+  '2010': `
+  <div class="stx">
+    <div class="cent">${Array.from({length:8},(_,i)=>`<div class="c ${[1,3,4,6].includes(i)?'keq':''}"><i></i></div>`).join('')}</div>
+    <div class="mon"><p class="mt">SCADA · Natanz</p><p>Rotori 1 … <b>OK</b></p><p>Rotori 2 … <b>OK</b></p><p>Rotori 3 … <b>OK</b></p><p class="mg">«gjithçka normale»<span class="kursor"></span></p></div>
+    <div class="usb">USB</div>
+  </div>
+  <div class="anash"><p class="viti">2010</p><p class="tit">Stuxnet</p><p class="nen">hyri me USB, fshehu dëmin</p></div>`,
+  'lajme/vishing-bankat-sms-telefonata': `
+  <div class="vsh">
+    <div class="tel"><div class="njof"><p class="nga">BANKA JUAJ</p><p>Pagesë në pritje: 940,00 $. Nuk e keni bërë ju? Përgjigjuni <b>YES</b> ose <b>NO</b>.</p></div>
+      <div class="pergj">YES</div>
+      <div class="thirr"><p class="nr">📞 «Shërbimi i klientit»</p><p class="pyet">Na thoni kodin 6-shifror…</p><p class="kodi">● ● ● ● ● ●</p></div></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">VISHING</p><p class="tit">mesazh + telefonatë</p><p class="nen">~40 banka në SHBA dhe Britani</p></div>`,
   '2017': `
   <div class="wc">
     <div class="wc-koka">Ooops, your files have been encrypted!</div>
@@ -179,6 +193,22 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .matesi{margin-top:18px;height:14px;border-radius:7px;background:#2b4677}.matesi i{display:block;width:12%;height:100%;border-radius:7px;background:#ff3d5a}
 .gjet{margin-top:16px;color:#ff3d5a;font-weight:700;font-size:22px}
 .mire{margin-top:14px;color:#00e85e;font-family:'JetBrains Mono';font-size:24px;font-weight:700}
+
+.stx{position:relative;width:620px;height:460px}
+.cent{display:flex;gap:16px;position:absolute;left:0;top:10px}
+.c{width:54px;height:250px;border-radius:27px;background:linear-gradient(90deg,#1b3058,#3d6aa8,#1b3058);border:3px solid #00e85e;position:relative}
+.c i{position:absolute;left:12px;right:12px;top:18px;height:10px;border-radius:5px;background:#00e85e}
+.c.keq{border-color:#ff3d5a;transform:rotate(4deg)}.c.keq i{background:#ff3d5a}
+.mon{position:absolute;left:40px;top:290px;width:420px;background:#081226;border:3px solid #00a5af;border-radius:10px;padding:14px 20px;font-family:'JetBrains Mono';font-size:20px;color:#cfe7ff}
+.mon .mt{color:#00a5af;font-weight:700;margin-bottom:6px}.mon b{color:#00e85e}.mon .mg{color:#00e85e;margin-top:6px}
+.usb{position:absolute;right:10px;top:330px;width:110px;height:56px;background:#d9e2ef;border-radius:8px;color:#0a1630;font-family:'Chakra Petch';font-weight:700;font-size:26px;display:flex;align-items:center;justify-content:center;box-shadow:-34px 0 0 -10px #8c99ad}
+.vsh{width:600px;display:flex;justify-content:center}
+.tel{width:330px;height:540px;border-radius:40px;background:#0b1730;border:4px solid #2b4677;padding:44px 20px;display:flex;flex-direction:column;gap:16px}
+.njof{background:#16264a;border-radius:16px;padding:14px 16px;color:#e6eefc;font-family:Montserrat;font-size:18px;line-height:1.35}
+.njof .nga{font-family:'Chakra Petch';font-weight:700;color:#00a5af;font-size:15px;margin-bottom:4px}
+.pergj{align-self:flex-end;background:#0076e9;color:#fff;font-family:Montserrat;font-weight:600;font-size:20px;padding:10px 22px;border-radius:18px}
+.thirr{margin-top:auto;background:#2a0710;border:3px solid #ff3d5a;border-radius:18px;padding:16px;color:#ffd5dc;font-family:Montserrat;font-size:18px}
+.thirr .nr{font-weight:700;font-size:20px}.thirr .pyet{margin-top:6px}.thirr .kodi{font-family:'JetBrains Mono';font-size:26px;color:#ff6b80;margin-top:8px;letter-spacing:4px}
 `;
 
 (async () => {
@@ -190,7 +220,7 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
     if (vetem && vetem !== id) continue;
     await p.setContent(`<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
-<style>${CSS}</style></head><body><div class="sfond"></div><div class="rrjeta"></div><div class="skena">${html}</div><div class="marka">CYBERILLY · ${id.startsWith('viruset/') ? 'VIRUSET' : 'KURIOZITET'}</div></body></html>`, { waitUntil: 'networkidle' });
+<style>${CSS}</style></head><body><div class="sfond"></div><div class="rrjeta"></div><div class="skena">${html}</div><div class="marka">CYBERILLY · ${id.startsWith('viruset/') ? 'VIRUSET' : id.startsWith('lajme/') ? 'LAJME' : 'KURIOZITET'}</div></body></html>`, { waitUntil: 'networkidle' });
     await p.evaluate(() => document.fonts.ready);
     const dalja = id.includes('/') ? path.join(REPO, 'assets/img', id + '.jpg') : path.join(dosja, `kur-${id}.jpg`);
     fs.mkdirSync(path.dirname(dalja), { recursive: true });
