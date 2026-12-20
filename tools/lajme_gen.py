@@ -6,6 +6,31 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='keenadu-tableta-android-program-nga-fabrika', foto='keenadu-tableta-android.jpg', kredi=('BasilicumTree, CC0','https://commons.wikimedia.org/wiki/User:BasilicumTree','https://commons.wikimedia.org/wiki/File:Android_back_button_on_a_Samsung_tablet.jpg','Wikimedia Commons'),
+ shkurt=['Disa tableta Android të lira, kryesisht nga prodhues pak të njohur, vijnë nga fabrika me një backdoor (<em>derë të fshehtë</em>) të quajtur Keenadu.','Gjermania po u shfaq paralajmërim direkt në ekran pronarëve të tabletave të infektuara. Paralajmërimi i vërtetë nuk ju kërkon asgjë.','Programi nuk hiqet me antivirus apo me rikthim në gjendjen e fabrikës: duhet firmware (<em>softuer bazë i pajisjes</em>) i pastër nga prodhuesi, ose një pajisje tjetër.'], etiketa='ANDROID', shtegu='Android',
+ data_iso='2026-12-16', data_burimit='16 dhjetor 2026', publikuar='20 dhjetor 2026',
+ titulli='Tableta Android të lira vijnë me program të dëmshëm nga fabrika: Gjermania po i paralajmëron pronarët në ekran',
+ titulli_kartes='Tableta të lira me program të dëmshëm nga fabrika',
+ pershkrimi='Keenadu është një backdoor që vjen i instaluar nga fabrika në disa tableta Android të lira. Gjermania po u shfaq paralajmërim pronarëve në ekran. Ja si e njihni paralajmërimin e vërtetë dhe çfarë duhet të bëni.',
+ hyrja='Disa <strong>tableta Android të lira</strong>, kryesisht nga prodhues pak të njohur, dalin nga fabrika me një program të dëmshëm brenda. Quhet <strong>Keenadu</strong> dhe u jep hacker-ave (<em>mashtruesve online</em>) kontroll pothuajse të plotë mbi pajisjen. Që më 16 dhjetor, zyra gjermane e sigurisë kibernetike (BSI) po u shfaq <strong>një paralajmërim direkt në ekran</strong> pronarëve të tabletave të infektuara.',
+ burimi=dict(emri='The Hacker News', titulli='Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself', autori='Swati Khandelwal', url='https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html',
+   tjeter=('BSI (Gjermani): njoftimi zyrtar, në gjermanisht', 'https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2026/260316_BSI_informiert_Betroffene_Keenadu.html')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p><strong>Keenadu</strong> është një backdoor (<em>derë e fshehtë</em>) që gjendet në firmware-in (<em>softuerin bazë</em>) dhe në aplikacionet e parainstaluara të disa tabletave Android të lira. Sipas Kaspersky, kodi u fut gjatë ndërtimit të firmware-it, para se tableta të shitej. Në disa raste, ai mbërriti edhe përmes përditësimeve zyrtare të sistemit.</p>
+<p>Deri tani është përdorur kryesisht për mashtrime me reklama dhe për të devijuar kërkimet në internet. Por BSI paralajmëron se ai mund të shkarkojë programe të tjera të dëmshme dhe u jep hacker-ave akses të plotë në pajisje.</p>
+
+<h2>Paralajmërimi në ekran</h2>
+<p>Që nga maji, BSI e ka devijuar lidhjen mes tabletave të infektuara dhe serverave të hacker-ave drejt serverave të vet. Kështu hacker-at nuk i kontrollojnë më ato pajisje përmes kësaj rruge. Tani BSI po e përdor këtë lidhje për t\'u shfaqur pronarëve një njoftim në ekran, në gjermanisht ose anglisht, sipas gjuhës së tabletës. Sipas BSI, gjatë kësaj nuk preken të dhënat në pajisje.</p>
+<p>Ky operacion vlen për pajisjet në Gjermani. Por tableta të tilla shiten në shumë vende: sipas Kaspersky, Keenadu u gjet në mbi 220 000 pajisje në dhjetë muajt e parë të 2026.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> paralajmërimi i vërtetë nuk ju kërkon të klikoni lidhje, të shkruani fjalëkalime ose të dhëna bankare. Një dritare që ju kërkon diçka të tillë nuk vjen nga BSI, por mund të jetë vetë mashtrim.</p>
+
+<h2>Kë prek</h2>
+<p>Sipas BSI, kryesisht tableta të lira nga prodhues pak të njohur. Sophos gjeti programin në afro 50 modele të lira në 40 vende, ndër to edhe pajisje të markave BLU dhe Ulefone. Një listë e plotë modelesh nuk është publikuar. Nëse një tabletë nuk shfaq paralajmërim, kjo nuk do të thotë patjetër që është e pastër.</p>
+''',
+ veprimi=['Nëse tableta juaj shfaq paralajmërimin, fikni Wi-Fi-n dhe internetin e celularit dhe mos shkruani më në të fjalëkalime ose të dhëna bankare.', 'Nga një pajisje tjetër e sigurt, ndryshoni fjalëkalimet e email-it, të llogarisë Google, të bankës dhe të llogarive të tjera që keni përdorur në tabletë.', 'Pyesni prodhuesin nëse ka firmware të pastër për modelin tuaj të saktë. Nëse nuk ka, zëvendësojeni pajisjen.', 'Antivirusi dhe rikthimi në gjendjen e fabrikës nuk e heqin Keenadu, sepse ai ndodhet në vetë sistemin e tabletës.', 'Kur blini tableta, sidomos për fëmijët, zgjidhni markë të njohur dhe dyqan të besueshëm, edhe nëse kushton pak më shumë.'],
+),
+dict(
  slug='aplikacione-false-meta-muse-facebook', foto='aplikacione-false-meta-muse.jpg', kredi=None,
  shkurt=['Pesë aplikacione të rreme në App Store paraqiteshin si «Muse», agjenti AI i Meta-s, dhe vidhnin llogaritë e Facebook.','Hyrja bëhej në faqen e vërtetë të Facebook, prandaj as verifikimi me dy hapa nuk i ndalte hacker-at.','Apple i ka hequr të pesë aplikacionet. Nëse keni instaluar ndonjërin, fshijeni, dilni nga sesionet e tjera dhe ndryshoni fjalëkalimin.'], etiketa='IPHONE', shtegu='iPhone',
  data_iso='2026-12-19', data_burimit='19 dhjetor 2026', publikuar='19 dhjetor 2026',
@@ -381,7 +406,7 @@ for l in LAJMET:
             </header>
             <figure class="artikulli-foto">
                 <img src="../assets/img/lajme/{l['foto']}" alt="" width="1200" height="630">
-                <figcaption>{f'Foto: <a href="{l["kredi"][2]}" target="_blank" rel="noopener">{html.escape(l["kredi"][0])}</a> / Unsplash' if l.get('kredi') else 'Ilustrim: Cyberilly'}</figcaption>
+                <figcaption>{f'Foto: <a href="{l["kredi"][2]}" target="_blank" rel="noopener">{html.escape(l["kredi"][0])}</a> / {l["kredi"][3] if len(l["kredi"])>3 else "Unsplash"}' if l.get('kredi') else 'Ilustrim: Cyberilly'}</figcaption>
             </figure>
             <aside class="shkurt" aria-label="Në pak fjalë">
                 <p class="kod-etikete">// në pak fjalë</p>
