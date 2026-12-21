@@ -26,6 +26,11 @@ const SKENAT = {
     <p class="shk">I'M THE CREEPER : CATCH ME IF YOU CAN<span class="kursor"></span></p>
   </div></div>
   <div class="anash"><p class="viti">1971</p><p class="tit">Creeper</p><p class="nen">udhëtoi nëpër ARPANET</p></div>`,
+  '1983': `
+  <div class="crt" style="width:640px"><div class="ekr" style="font-size:24px">
+    <p>LOGON: Joshua</p><p>GREETINGS PROFESSOR FALKEN.</p><p>&nbsp;</p><p>SHALL WE PLAY A GAME?</p><p>&nbsp;</p><p class="shk">GLOBAL THERMONUCLEAR WAR<span class="kursor"></span></p>
+  </div></div>
+  <div class="anash"><p class="viti">1983</p><p class="tit">WarGames</p><p class="nen">fjalëkalimi: emri i djalit</p></div>`,
   '1988': `
   <svg class="rrjet" viewBox="0 0 700 460">${(() => {
     const N = [[80,80],[250,60],[420,90],[600,70],[140,220],[330,210],[520,230],[90,380],[270,370],[450,390],[630,360]];
