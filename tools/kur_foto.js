@@ -77,6 +77,18 @@ const SKENAT = {
     <div class="robot"><span class="kut"></span> Nuk jam robot</div>
   </div>
   <div class="anash"><p class="viti">2003</p><p class="tit">CAPTCHA</p><p class="nen">testi që ndan njerëzit nga robotët</p></div>`,
+  '2013': `
+  <div class="trg">
+    <div class="pos"><p class="pt">POS · ARKA</p><p>**** **** **** 4821</p><p class="kq">BlackPOS ▸ kopjoi kartën</p></div>
+    <div class="shifra"><p><b>40 mln</b> karta</p><p><b>70 mln</b> klientë</p></div>
+  </div>
+  <div class="anash"><p class="viti">2013</p><p class="tit">Target</p><p class="nen">hyrja: kredencialet e një furnitori</p></div>`,
+  'lajme/gpuscope-skedat-shfletuesi': `
+  <div class="gpu">
+    <div class="skedat"><span class="s1">Faqe me reklama</span><span class="s2">Banka ●</span><span class="s3">YouTube ▶</span></div>
+    <div class="dritare"><div class="cip">GPU</div><div class="valet">${Array.from({length:22},(_,i)=>`<i style="height:${20+((i*37)%70)}px"></i>`).join('')}</div><p class="hamend">«Skeda tjetër: YouTube?»</p></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:92px">GPUScope</p><p class="tit">skedat «përgjojnë» njëra-tjetrën</p><p class="nen">studim · Chrome, Safari, Firefox</p></div>`,
   '2016': `
   <svg class="iot" viewBox="0 0 700 460">
     ${[[70,60],[70,200],[70,340],[250,40],[250,380]].map(([x,y],i)=> i%2===0
@@ -214,6 +226,19 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .pergj{align-self:flex-end;background:#0076e9;color:#fff;font-family:Montserrat;font-weight:600;font-size:20px;padding:10px 22px;border-radius:18px}
 .thirr{margin-top:auto;background:#2a0710;border:3px solid #ff3d5a;border-radius:18px;padding:16px;color:#ffd5dc;font-family:Montserrat;font-size:18px}
 .thirr .nr{font-weight:700;font-size:20px}.thirr .pyet{margin-top:6px}.thirr .kodi{font-family:'JetBrains Mono';font-size:26px;color:#ff6b80;margin-top:8px;letter-spacing:4px}
+
+.trg{width:600px;display:flex;flex-direction:column;gap:26px}
+.pos{background:#081226;border:3px solid #ff3d5a;border-radius:14px;padding:22px 26px;font-family:'JetBrains Mono';font-size:26px;color:#cfe7ff}
+.pos .pt{color:#00a5af;font-weight:700;margin-bottom:8px}.pos .kq{color:#ff6b80;margin-top:10px;font-weight:700}
+.shifra{display:flex;gap:22px}.shifra p{flex:1;background:#0d1a36;border:3px solid #2b4677;border-radius:14px;padding:18px;color:#e6eefc;font-family:Montserrat;font-size:24px;text-align:center}
+.shifra b{display:block;font-family:Anton;font-size:52px;color:#ffb020}
+.gpu{width:620px}
+.skedat{display:flex;gap:6px}.skedat span{flex:1;background:#16264a;color:#cfe7ff;font-family:Montserrat;font-weight:600;font-size:18px;padding:12px;border-radius:12px 12px 0 0}
+.skedat .s1{background:#2a0710;color:#ff9aaa;border:2px solid #ff3d5a;border-bottom:none}
+.dritare{background:#081226;border:3px solid #2b4677;border-radius:0 0 14px 14px;padding:24px;position:relative;height:330px}
+.cip{width:120px;height:120px;border:4px solid #00a5af;border-radius:14px;color:#00a5af;font-family:'Chakra Petch';font-weight:700;font-size:34px;display:flex;align-items:center;justify-content:center}
+.valet{position:absolute;left:170px;right:24px;top:40px;height:110px;display:flex;align-items:flex-end;gap:6px}.valet i{flex:1;background:linear-gradient(#00e85e,#0076e9);border-radius:3px}
+.hamend{position:absolute;left:24px;bottom:28px;font-family:'JetBrains Mono';font-size:28px;color:#ff6b80;font-weight:700}
 `;
 
 (async () => {

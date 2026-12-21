@@ -6,6 +6,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='gpuscope-skedat-e-shfletuesit', foto='gpuscope-skedat-shfletuesi.jpg', kredi=None,
+ shkurt=['Studiues në Gjermani treguan se një faqe e hapur në një skedë mund të marrë vesh cilën faqe ose cilin video shikoni në një skedë tjetër.','Sulmi, GPUScope, mat sa shpejt punon karta grafike (GPU) që ndajnë të gjitha skedat. Funksionon në Chrome, Safari dhe Firefox, dhe VPN-ja nuk ndihmon.','Është studim: burimi nuk thotë që po përdoret nga hacker-at. Deri në një rregullim, mbyllni skedat që nuk u besoni.'], etiketa='SHFLETUES', shtegu='Shfletuesit',
+ data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='21 dhjetor 2026',
+ titulli='GPUScope: një skedë në shfletues mund të marrë vesh çfarë shikoni në skedën tjetër',
+ titulli_kartes='Skedat e shfletuesit mund të «përgjojnë» njëra-tjetrën',
+ pershkrimi='Studiuesit kanë treguar se një faqe e dëmshme mund të zbulojë cilën faqe ose cilin video keni hapur në një skedë tjetër, duke matur kartën grafike. Ja çfarë do të thotë dhe si mbroheni.',
+ hyrja='Studiues nga Ruhr University Bochum dhe Max Planck Institute for Security and Privacy kanë treguar një sulm të ri të quajtur <strong>GPUScope</strong>. Me të, një faqe e hapur në një skedë të shfletuesit mund të marrë vesh <strong>cilën faqe ose cilin video shikoni në një skedë tjetër</strong>. Funksionon në <strong>Chrome, Safari dhe Firefox</strong>. Për momentin është një studim: burimi nuk përmend raste që po ndodhin realisht.',
+ burimi=dict(emri='Help Net Security', titulli='Your browser tabs can spy on each other through the GPU', autori='Mirko Zorz', url='https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/',
+   tjeter=('Studimi i plotë i studiuesve (arXiv, në anglisht)', 'https://arxiv.org/pdf/2612.21982')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Të gjitha skedat e shfletuesit ndajnë të njëjtën GPU (<em>kartë grafike</em>). GPUScope i jep kartës grafike punë të vogla dhe mat sa kohë i duhen. Kur një skedë tjetër është e zënë, për shembull me një video, punët vonohen, dhe çdo faqe ose video lë një «gjurmë» pak a shumë të veten. Një program i mësuar me inteligjencë artificiale i dallon këto gjurmë. Ky lloj sulmi quhet side channel (<em>kanal anësor</em>): nuk vjedh të dhënat drejtpërdrejt, por i nxjerr nga shenja indirekte.</p>
+<p>Sipas Help Net Security, nga një listë me 100 faqe të njohura, GPUScope e gjeti faqen e hapur afërsisht nëntë herë nga dhjetë, pas vetëm disa sekondash. Një video muzikore të njohur në YouTube e njohu pas rreth gjysmë minute, me rezultate shumë të ndryshme nga një kompjuter te tjetri. Kur ishin hapur disa skeda të tjera, saktësia ra shumë, por mbeti më e mirë se një hamendje e rastit.</p>
+
+<h2>Kë prek</h2>
+<p>Përdoruesit e Chrome, Safari dhe Firefox. Faqja e dëmshme mund të vijë, për shembull, përmes një reklame të dëmshme ose të një kodi të huaj në një faqe të zakonshme. VPN-ja nuk ndihmon, sepse rrjedhja ndodh brenda vetë pajisjes. Sulmi ka edhe kufizime: hacker-at (<em>mashtruesit online</em>) duhet ta mësojnë programin paraprakisht në një kompjuter si i juaji, dhe ai njeh vetëm faqe ose video që i ka «parë» më parë.</p>
+<p>Google, Mozilla dhe Apple e kanë pranuar rrezikun, por, sipas burimit, kanë vendosur të mos e rregullojnë menjëherë. Studiuesit propozojnë që shfletuesi të kufizojë sa punë mund t\'i japë një faqe kartës grafike dhe, mbi atë kufi, t\'ju kërkojë leje, si për kamerën.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> ky sulm nuk ju merr fjalëkalimet apo paratë. Por mund të zbulojë çfarë po lexoni ose po shikoni. Nëse shikoni diçka të ndjeshme, mos mbani hapur njëkohësisht skeda që nuk u besoni.</p>
+''',
+ veprimi=['Mbyllni skedat e faqeve që nuk i njihni ose nuk u besoni, sidomos ato që hapen vetë nga reklamat.', 'Kur lexoni diçka të ndjeshme (shëndet, banka, dokumente personale), mbani hapur vetëm atë skedë, ose përdorni një dritare të veçantë të shfletuesit vetëm për to.', 'Mbani shfletuesin të përditësuar, që rregullimet të vijnë sapo të publikohen.', 'Mos instaloni extension-a (<em>shtojca</em>) dhe mos lejoni njoftime nga faqe që nuk i njihni.'],
+),
+dict(
  slug='vishing-bankat-sms-telefonata', foto='vishing-bankat-sms-telefonata.jpg', kredi=None,
  shkurt=['Hacker-at dërgojnë një SMS si nga banka dhe ju kërkojnë të përgjigjeni YES ose NO. Kush përgjigjet, merr pas pak një telefonatë nga «banka».','Gjatë telefonatës ju çojnë në një faqe false që ju kërkon të dhënat me radhë: fjalëkalimin, kodin 6-shifror, të dhënat e kartës dhe PIN-in.','Banka nuk ju kërkon kurrë në telefon kodin 6-shifror, PIN-in ose fjalëkalimin. Mbyllni dhe telefononi vetë numrin zyrtar.'], etiketa='MASHTRIM', shtegu='Mashtrime',
  data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='20 dhjetor 2026',
