@@ -6,6 +6,30 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='auroraex-aplikacion-investimi-i-rreme', foto='auroraex-investim-i-rreme.jpg', kredi=None,
+ shkurt=['AuroraEx paraqitej si platformë investimesh në kripto, forex dhe metale të çmuara, por sipas ESET është pjesë e një mashtrimi «pig butchering» (<em>therja e derrit</em>).','Aplikacioni për Android merr kontrollin e plotë të telefonit, ndërsa një «VPN falas» për iPhone vjedh të dhënat e mbi 150 aplikacioneve të portofolave kripto.','Mos instaloni aplikacione investimesh nga lidhje që ju dërgojnë të panjohurit, edhe kur ju premtojnë fitime të mëdha.'], etiketa='MASHTRIM', shtegu='Mashtrime',
+ data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='22 dhjetor 2026',
+ titulli='Aplikacion investimesh i rremë merr kontrollin e telefonave Android dhe vjedh portofolat kripto në iPhone',
+ titulli_kartes='Investim «i sigurt» që merr telefonin: kujdes me AuroraEx',
+ pershkrimi='Kompania e sigurisë ESET zbuloi se AuroraEx, një «platformë investimesh», përhap programe të dëmshme për Android dhe iPhone. Ja si funksionon mashtrimi dhe si mbroheni.',
+ hyrja='Studiuesit e kompanisë së sigurisë <strong>ESET</strong> kanë zbuluar se <strong>AuroraEx</strong>, që paraqitej si platformë investimesh në kriptomonedha, forex dhe metale të çmuara, është pjesë e një mashtrimi të njohur si <strong>pig butchering</strong> (<em>therja e derrit</em>). Hacker-at (<em>mashtruesit online</em>) fitojnë besimin e viktimës, e bindin të investojë dhe pastaj nuk e lënë t\'i tërheqë paratë. Këtë herë, sipas ESET, aplikacioni sillte edhe <strong>programe të dëmshme për Android dhe iPhone</strong>.',
+ burimi=dict(emri='The Hacker News', titulli='Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html',
+   tjeter=('ESET: raporti origjinal i studiuesve', 'https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>AuroraEx funksiononte të paktën që nga maji 2025, dhe regjistrimi bëhej vetëm me kod ftese. Në fund të tetorit 2026, platforma e mbylli versionin në web, duke përmendur «shqetësime për sigurinë e fondeve», dhe i shtyu përdoruesit të instalonin aplikacionin. Sipas ESET, pikërisht aty ishte kurthi.</p>
+<ul>
+<li><strong>Në Android</strong>, programi GhostBroker përdor dobësi të sistemit për të marrë root (<em>kontroll të plotë mbi telefonin</em>). Pastaj shikon ekranin drejtpërdrejt dhe mund të prekë, të rrëshqasë dhe të shkruajë në telefon nga larg, sikur të ishte vetë hacker-i në dorë me të.</li>
+<li><strong>Në iPhone</strong>, programi DarkSwordBroker paraqitet si një VPN falas me emrin «AuraTunnel». Ai mbledh keychain-in (<em>vendin ku iPhone ruan fjalëkalimet</em>), shënimet në Notes dhe të dhënat e mbi 150 aplikacioneve të portofolave kripto, si Trust Wallet, MetaMask dhe Coinbase, dhe ia dërgon një serveri të jashtëm.</li>
+</ul>
+
+<h2>Kë prek</h2>
+<p>Sipas ESET, ndërfaqja në gjuhën kineze tregon se objektivi kryesor janë përdoruesit që flasin kinezisht. Sa njerëz janë prekur nuk dihet. Por mënyra, pra një «mik» ose «këshilltar» online që ju fton të investoni në një aplikacion të veçantë, përdoret kudo në botë.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> një platformë që ju tregon fitime të mëdha, por nuk ju lë të tërhiqni paratë ose ju kërkon «tarifa» për t\'i tërhequr, është mashtrim. Mos dërgoni më asnjë para.</p>
+''',
+ veprimi=['Mos instaloni aplikacione investimesh nga lidhje që ju dërgojnë të panjohurit në rrjete sociale, aplikacione njohjesh ose mesazhe.', 'Kur dikush që e keni njohur online fillon t\'ju flasë për investime «të sigurta», ndaluni: kjo është shenja klasike e pig butchering (<em>therjes së derrit</em>).', 'Shkarkoni aplikacione vetëm nga Google Play dhe App Store, dhe mbani telefonin të përditësuar.', 'Nëse keni instaluar AuroraEx ose «AuraTunnel», hiqini, dhe nga një pajisje tjetër ndryshoni fjalëkalimet. Nëse keni portofol kripto në atë telefon, kaloni fondet në një portofol të ri.', 'Nëse keni humbur para, raportojeni në polici dhe mos u besoni atyre që premtojnë t\'jua «kthejnë» paratë me pagesë.'],
+),
+dict(
  slug='konami-style-rrjedhje-te-dhenash', foto='konami-style-rrjedhje.jpg', kredi=None,
  shkurt=['Hacker-at hynë më 16 dhjetor në Konami Style, dyqanin online japonez të kompanisë së lojërave Konami.','Mund të jenë prekur të dhënat e deri në rreth 2,24 milionë klientëve të regjistruar që nga viti 2003: emri, datëlindja, telefoni, adresa, email-i dhe ID-ja e hyrjes.','Fjalëkalimet dhe kartat e kreditit nuk u prekën, sipas Konami. Rreziku kryesor tani janë mesazhet dhe telefonatat e rreme «nga Konami».'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
  data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='22 dhjetor 2026',

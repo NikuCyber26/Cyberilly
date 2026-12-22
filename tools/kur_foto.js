@@ -101,6 +101,18 @@ const SKENAT = {
     <div class="dritare"><div class="cip">GPU</div><div class="valet">${Array.from({length:22},(_,i)=>`<i style="height:${20+((i*37)%70)}px"></i>`).join('')}</div><p class="hamend">«Skeda tjetër: YouTube?»</p></div>
   </div>
   <div class="anash"><p class="viti" style="font-size:92px">GPUScope</p><p class="tit">skedat «përgjojnë» njëra-tjetrën</p><p class="nen">studim · Chrome, Safari, Firefox</p></div>`,
+  '2012': `
+  <div class="lnk">
+    <div class="hash"><p class="ht">SHA-1 · pa salt</p><p>7c4a8d09ca3762af61e5…</p><p class="kq">→ 123456</p><p>5baa61e4c9b93f3f0682…</p><p class="kq">→ password</p></div>
+    <div class="nr"><b>6,5 mln</b> (2012) → <b>+100 mln</b> (2016)</div>
+  </div>
+  <div class="anash"><p class="viti">2012</p><p class="tit">LinkedIn</p><p class="nen">fjalëkalime pa «kripë»</p></div>`,
+  'lajme/auroraex-investim-i-rreme': `
+  <div class="aur">
+    <div class="tel2"><p class="ap">AuroraEx</p><p class="fit">+38,6% ▲</p><svg viewBox="0 0 260 90"><polyline points="0,80 40,70 80,72 120,50 160,45 200,25 260,8" fill="none" stroke="#00e85e" stroke-width="5"/></svg><div class="terheq">Tërheq paratë ✕</div></div>
+    <div class="vpn">🛡 «AuraTunnel VPN» · falas</div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">INVESTIM</p><p class="tit">i rremë, me program të dëmshëm</p><p class="nen">Android + iPhone · 150+ portofola kripto</p></div>`,
   '2016': `
   <svg class="iot" viewBox="0 0 700 460">
     ${[[70,60],[70,200],[70,340],[250,40],[250,380]].map(([x,y],i)=> i%2===0
@@ -260,6 +272,16 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .karta-k .kt{color:#ff6b80;font-weight:700}.karta-k .ok{color:#00e85e}
 .sms-k{background:#16264a;border-radius:16px;padding:16px 20px;color:#e6eefc;font-family:Montserrat;font-size:20px;width:520px;align-self:flex-end}
 .sms-k .nga{font-family:'Chakra Petch';font-weight:700;color:#ffb020;font-size:16px}
+
+.lnk{width:600px;display:flex;flex-direction:column;gap:22px}
+.hash{background:#081226;border:3px solid #00a5af;border-radius:14px;padding:20px 24px;font-family:'JetBrains Mono';font-size:24px;color:#cfe7ff;line-height:1.5}
+.hash .ht{color:#00a5af;font-weight:700}.hash .kq{color:#ff6b80;font-weight:700;padding-left:30px}
+.nr{background:#0d1a36;border:3px solid #2b4677;border-radius:14px;padding:16px 22px;color:#e6eefc;font-family:Montserrat;font-size:24px}.nr b{color:#ffb020;font-family:Anton;font-size:34px;letter-spacing:1px}
+.aur{width:600px;display:flex;flex-direction:column;align-items:center;gap:20px}
+.tel2{width:330px;background:#0b1730;border:4px solid #2b4677;border-radius:34px;padding:30px 24px}
+.tel2 .ap{font-family:'Chakra Petch';font-weight:700;color:#ffb020;font-size:26px}.tel2 .fit{font-family:Anton;color:#00e85e;font-size:56px;margin:6px 0}
+.terheq{margin-top:14px;background:#2a0710;border:3px solid #ff3d5a;color:#ff9aaa;border-radius:14px;padding:12px;text-align:center;font-family:Montserrat;font-weight:600;font-size:22px}
+.vpn{background:#16264a;border-radius:14px;padding:12px 20px;color:#cfe7ff;font-family:Montserrat;font-weight:600;font-size:22px}
 `;
 
 (async () => {
