@@ -6,6 +6,35 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='konami-style-rrjedhje-te-dhenash', foto='konami-style-rrjedhje.jpg', kredi=None,
+ shkurt=['Hacker-at hynë më 16 dhjetor në Konami Style, dyqanin online japonez të kompanisë së lojërave Konami.','Mund të jenë prekur të dhënat e deri në rreth 2,24 milionë klientëve të regjistruar që nga viti 2003: emri, datëlindja, telefoni, adresa, email-i dhe ID-ja e hyrjes.','Fjalëkalimet dhe kartat e kreditit nuk u prekën, sipas Konami. Rreziku kryesor tani janë mesazhet dhe telefonatat e rreme «nga Konami».'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='22 dhjetor 2026',
+ titulli='Konami: hacker-at morën të dhënat e deri në 2,24 milionë klientëve të dyqanit online',
+ titulli_kartes='Rrjedhje te dyqani online i Konami: 2,24 milionë llogari',
+ pershkrimi='Kompania e lojërave Konami thotë se një sulm në dyqanin e saj online Konami Style mund të ketë nxjerrë të dhënat e deri në 2,24 milionë klientëve. Ja çfarë u mor dhe si të ruheni nga mashtrimet që pasojnë.',
+ hyrja='<strong>Konami</strong>, kompania japoneze e lojërave video, njofton se hacker-at (<em>mashtruesit online</em>) hynë më <strong>16 dhjetor</strong> në <strong>Konami Style</strong>, dyqanin e saj online. Mund të jenë prekur të dhënat e deri në rreth <strong>2,24 milionë klientëve</strong> që janë regjistruar që nga 24 korriku 2003. Sipas kompanisë, <strong>fjalëkalimet dhe kartat e kreditit nuk u prekën</strong>.',
+ burimi=dict(emri='Help Net Security', titulli='Konami data breach may have exposed up to 2.24 million accounts dating back to 2003', autori='Sinisa Markovic', url='https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/',
+   tjeter=('Konami: njoftimi zyrtar, në japonisht', 'https://www.konami.com/games/corporate/ja/news/notice/20261217/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Sapo e zbuloi sulmin, Konami e mbylli dyqanin për qasje nga jashtë dhe e nxori offline (<em>jashtë linje</em>) për mirëmbajtje urgjente. Më 17 dhjetor e njoftoi autoritetin japonez për mbrojtjen e të dhënave personale. Si hynë hacker-at nuk është bërë ende publike, dhe hetimi vazhdon.</p>
+<p>Sipas Help Net Security, mund të jenë prekur:</p>
+<ul>
+<li><strong>të dhënat e regjistrimit:</strong> emri, datëlindja, numri i telefonit, adresa, email-i dhe ID-ja e hyrjes;</li>
+<li><strong>historiku i blerjeve:</strong> produktet, shumat dhe datat;</li>
+<li>deri në rreth <strong>6 milionë të dhëna dërgesash</strong> (emra, telefona, adresa), të numëruara për çdo blerje, ndaj mund të mbivendosen me llogaritë;</li>
+<li>një pjesë e <strong>kodeve digjitale të lojërave</strong> që ishin shitur tashmë.</li>
+</ul>
+<p>Fjalëkalimet e hyrjes nuk ishin pjesë e të dhënave të marra, dhe Konami thotë se nuk rrodhi asnjë e dhënë karte krediti.</p>
+
+<h2>Kë prek</h2>
+<p>Klientët e regjistruar në Konami Style, dyqanin online japonez të kompanisë, nga viti 2003 deri në ditën e sulmit. Konami do t\'u shkruajë me email të prekurve, kur të qartësohet shtrirja e rrjedhjes.</p>
+<p>Edhe pa fjalëkalime dhe karta, këto të dhëna janë të vlefshme për mashtruesit. Me emrin, adresën dhe blerjet tuaja të vërteta, një mesazh i rremë duket shumë më i besueshëm.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> pas çdo rrjedhjeje të dhënash vijnë mesazhet e rreme. Konami vetë i paralajmëron klientët të mos hapin lidhje, të mos u përgjigjen mesazheve dhe të mos japin të dhëna personale në telefonata, email-e ose SMS që thonë se vijnë nga kompania.</p>
+''',
+ veprimi=['Nëse keni blerë ndonjëherë në Konami Style, prisni email-in zyrtar të Konami dhe mos klikoni lidhje në mesazhe të tjera që flasin për këtë rrjedhje.', 'Mos u besoni mesazheve që përmendin blerjet tuaja të vërteta: këto të dhëna mund t\'i kenë tashmë edhe hacker-at.', 'Nëse jeni pyetur për «verifikim llogarie» ose «rimbursim», hyni vetë në faqen zyrtare duke e shkruar adresën, jo nga lidhja.', 'Edhe pse fjalëkalimet nuk u prekën, ndryshojeni fjalëkalimin nëse e përdorni të njëjtin edhe diku tjetër, dhe aktivizoni verifikimin me dy hapa aty ku mundeni.'],
+),
+dict(
  slug='gpuscope-skedat-e-shfletuesit', foto='gpuscope-skedat-shfletuesi.jpg', kredi=None,
  shkurt=['Studiues në Gjermani treguan se një faqe e hapur në një skedë mund të marrë vesh cilën faqe ose cilin video shikoni në një skedë tjetër.','Sulmi, GPUScope, mat sa shpejt punon karta grafike (GPU) që ndajnë të gjitha skedat. Funksionon në Chrome, Safari dhe Firefox, dhe VPN-ja nuk ndihmon.','Është studim: burimi nuk thotë që po përdoret nga hacker-at. Deri në një rregullim, mbyllni skedat që nuk u besoni.'], etiketa='SHFLETUES', shtegu='Shfletuesit',
  data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='21 dhjetor 2026',

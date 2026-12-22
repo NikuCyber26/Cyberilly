@@ -57,6 +57,18 @@ const SKENAT = {
     <p class="shk" style="color:#0076e9">PASSWORD</p><p style="letter-spacing:6px;color:#9aa3b5">■■■■■■■■<span class="kursor" style="color:#1e2b55"></span></p>
   </div></div>
   <div class="anash"><p class="viti">1961</p><p class="tit">CTSS</p><p class="nen">fjalëkalimi i parë në kompjuter</p></div>`,
+  '1993': `
+  <div class="qen">
+    <div class="ekr2"><p>&gt; Përshëndetje! Jam punonjësi i bankës suaj 🙂</p><p>&gt; Më jepni kodin që ju erdhi…<span class="kursor"></span></p></div>
+    <div class="putra">🐕</div>
+  </div>
+  <div class="anash"><p class="viti">1993</p><p class="tit">«Askush nuk e di</p><p class="tit">që je qen»</p><p class="nen">The New Yorker · Peter Steiner</p></div>`,
+  'lajme/konami-style-rrjedhje': `
+  <div class="kon">
+    <div class="karta-k"><p class="kt">KONAMI STYLE · 2003–2026</p><p>Emri ✓ · Datëlindja ✓</p><p>Telefoni ✓ · Adresa ✓</p><p>Email ✓ · ID e hyrjes ✓</p><p class="ok">Fjalëkalimi ✗ · Karta ✗</p></div>
+    <div class="sms-k"><p class="nga">«Konami»</p><p>Llogaria juaj u komprometua. Verifikoni këtu: konami-style-verify.example</p></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:110px">2,24</p><p class="tit">milionë llogari</p><p class="nen">kujdes me mesazhet që do vijnë</p></div>`,
   '1999': `
   <div class="dritare">
     <div class="shir"><i></i><i></i><i></i><span>Inbox</span></div>
@@ -239,6 +251,15 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .cip{width:120px;height:120px;border:4px solid #00a5af;border-radius:14px;color:#00a5af;font-family:'Chakra Petch';font-weight:700;font-size:34px;display:flex;align-items:center;justify-content:center}
 .valet{position:absolute;left:170px;right:24px;top:40px;height:110px;display:flex;align-items:flex-end;gap:6px}.valet i{flex:1;background:linear-gradient(#00e85e,#0076e9);border-radius:3px}
 .hamend{position:absolute;left:24px;bottom:28px;font-family:'JetBrains Mono';font-size:28px;color:#ff6b80;font-weight:700}
+
+.qen{width:600px;position:relative;height:440px}
+.ekr2{background:#081226;border:3px solid #00a5af;border-radius:16px;padding:26px;font-family:'JetBrains Mono';font-size:24px;color:#cfe7ff;line-height:1.6;width:520px}
+.putra{position:absolute;right:20px;bottom:0;font-size:170px}
+.kon{width:620px;display:flex;flex-direction:column;gap:22px}
+.karta-k{background:#081226;border:3px solid #ff3d5a;border-radius:14px;padding:20px 24px;font-family:'JetBrains Mono';font-size:22px;color:#cfe7ff;line-height:1.55}
+.karta-k .kt{color:#ff6b80;font-weight:700}.karta-k .ok{color:#00e85e}
+.sms-k{background:#16264a;border-radius:16px;padding:16px 20px;color:#e6eefc;font-family:Montserrat;font-size:20px;width:520px;align-self:flex-end}
+.sms-k .nga{font-family:'Chakra Petch';font-weight:700;color:#ffb020;font-size:16px}
 `;
 
 (async () => {
