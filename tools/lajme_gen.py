@@ -6,6 +6,31 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='iphone-ios-27-3-1-dobesi-e-perdorur-ne-sulme', foto='iphone-ios-27-3-1.jpg', kredi=None,
+ shkurt=['Apple nxori iOS 27.3.1 për të mbyllur një dobësi që, sipas saj, mund të jetë përdorur në sulme shumë të sofistikuara kundër personave të caktuar.','I njëjti përditësim rregullon edhe një gabim që mund të lejonte dikë në të njëjtin rrjet të përgjonte trafikun, dhe një tjetër që zbulonte adresën IP edhe me Private Relay të ndezur.','Përditësoni sot iPhone-in, iPad-in dhe Mac-un te Settings (<em>Cilësimet</em>) › General (<em>Të përgjithshme</em>) › Software Update (<em>Përditësimi i programit</em>).'], etiketa='PËRDITËSIM', shtegu='iPhone',
+ data_iso='2026-12-22', data_burimit='22 dhjetor 2026', publikuar='23 dhjetor 2026',
+ titulli='Apple rregullon një dobësi të iPhone-it që mund të jetë përdorur në sulme: përditësoni në iOS 27.3.1',
+ titulli_kartes='iOS 27.3.1: përditësim urgjent sigurie për iPhone',
+ pershkrimi='Apple nxori iOS 27.3.1 dhe përditësime për iPad, Mac, Apple Watch e Safari. Një nga dobësitë mund të jetë përdorur në sulme ndaj personave të caktuar. Ja çfarë duhet të bëni.',
+ hyrja='Apple ka nxjerrë <strong>iOS 27.3.1</strong> dhe përditësime për pothuajse të gjitha pajisjet e saj. Arsyeja kryesore është një dobësi që, sipas Apple, <strong>mund të jetë përdorur në një sulm «jashtëzakonisht të sofistikuar» kundër personave të caktuar</strong>. Shumica e njerëzve nuk janë objektiv i sulmeve të tilla, por mënyra e vetme për t\'u mbrojtur është e njëjtë për të gjithë: përditësimi.',
+ burimi=dict(emri='The Hacker News', titulli='Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html',
+   tjeter=('Apple: njoftimet e sigurisë', 'https://support.apple.com/en-us/100100')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Dobësia kryesore (CVE-2026-145459) ndodhet te pjesa e iPhone-it që merret me kopjet rezervë dhe mund të lejonte ekzekutimin e kodit të hacker-ave (<em>mashtruesve online</em>) përmes një skedari të përgatitur posaçërisht. Apple thotë se është në dijeni të një raporti që kjo dobësi <strong>mund të jetë shfrytëzuar</strong> kundër personave të caktuar në versione të iOS para 27.3. Ajo u raportua, ndër të tjerë, nga Citizen Lab, një grup studiuesish që ndjek programet spiune. Apple nuk ka dhënë hollësi të tjera për sulmet.</p>
+<p>I njëjti përditësim rregullon edhe dy gabime të tjera:</p>
+<ul>
+<li>një gabim në verifikimin e certifikatave, që mund të lejonte dikë në të njëjtin rrjet, p.sh. në një Wi-Fi publik, të përgjonte trafikun;</li>
+<li>një gabim në Safari që i lejonte një faqeje të mësonte adresën IP të përdoruesit edhe kur Private Relay (<em>shërbimi i Apple që e fsheh adresën IP</em>) ishte i ndezur.</li>
+</ul>
+
+<h2>Kë prek</h2>
+<p>Përditësimet janë për iPhone, iPad, Mac, Apple Watch, Apple TV, Vision Pro dhe Safari. Për pajisjet më të vjetra që nuk marrin iOS 27, Apple ka nxjerrë edhe iOS 18.7.13. Agjencia amerikane e sigurisë kibernetike CISA e shtoi dobësinë në listën e dobësive që po shfrytëzohen.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> përditësimet merren vetëm nga Settings (<em>Cilësimet</em>) të telefonit. Mos klikoni lidhje në SMS ose email që ju thonë se «iPhone juaj duhet përditësuar urgjentisht».</p>
+''',
+ veprimi=['Hapni Settings (<em>Cilësimet</em>) › General (<em>Të përgjithshme</em>) › Software Update (<em>Përditësimi i programit</em>) dhe instaloni iOS 27.3.1, ose iOS 18.7.13 në telefonat më të vjetër.', 'Bëni të njëjtën gjë për iPad-in, Mac-un dhe Apple Watch-in.', 'Ndizni Automatic Updates (<em>përditësimet automatike</em>), që herën tjetër telefoni të përditësohet vetë.', 'Ndihmoni prindërit dhe të afërmit e moshuar ta bëjnë përditësimin: zakonisht ata e shtyjnë më shumë.'],
+),
+dict(
  slug='auroraex-aplikacion-investimi-i-rreme', foto='auroraex-investim-i-rreme.jpg', kredi=None,
  shkurt=['AuroraEx paraqitej si platformë investimesh në kripto, forex dhe metale të çmuara, por sipas ESET është pjesë e një mashtrimi «pig butchering» (<em>therja e derrit</em>).','Aplikacioni për Android merr kontrollin e plotë të telefonit, ndërsa një «VPN falas» për iPhone vjedh të dhënat e mbi 150 aplikacioneve të portofolave kripto.','Mos instaloni aplikacione investimesh nga lidhje që ju dërgojnë të panjohurit, edhe kur ju premtojnë fitime të mëdha.'], etiketa='MASHTRIM', shtegu='Mashtrime',
  data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='22 dhjetor 2026',

@@ -121,6 +121,17 @@ const SKENAT = {
     <g transform="translate(520,150)"><rect width="130" height="160" rx="12" fill="#0d1a36" stroke="#2b4677" stroke-width="3"/><rect x="18" y="22" width="94" height="14" rx="4" fill="#2b4677"/><rect x="18" y="50" width="94" height="14" rx="4" fill="#2b4677"/><text x="65" y="125" text-anchor="middle" font-family="Anton" font-size="40" fill="#ff3d5a">DOWN</text></g>
   </svg>
   <div class="anash"><p class="viti">2016</p><p class="tit">Mirai</p><p class="nen">kamera dhe router-a me fjalëkalimin e fabrikës</p></div>`,
+  '2008': `
+  <div class="cfk">
+    <div class="win"><p class="wt">Windows Update</p><p>MS08-067 · 23 tetor 2008</p><div class="btn">Instalo tani</div><p class="mv">«Më vonë…»</p></div>
+    <div class="nr"><b>~30%</b> pa përditësim në janar 2009 · <b>9–15 mln</b> kompjuterë</div>
+  </div>
+  <div class="anash"><p class="viti">2008</p><p class="tit">Conficker</p><p class="nen">krimbi që jetoi nga «më vonë»</p></div>`,
+  'lajme/iphone-ios-27-3-1': `
+  <div class="ios">
+    <div class="tel3"><p class="ih">Settings › General</p><p class="iu">Software Update</p><div class="ikon">⚙️</div><p class="iv">iOS 27.3.1</p><p class="id">Përditësim sigurie</p><div class="ib">Update Now</div></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:110px">27.3.1</p><p class="tit">Përditësoni iPhone-in</p><p class="nen">dobësi e përdorur në sulme</p></div>`,
   '2010': `
   <div class="stx">
     <div class="cent">${Array.from({length:8},(_,i)=>`<div class="c ${[1,3,4,6].includes(i)?'keq':''}"><i></i></div>`).join('')}</div>
@@ -282,6 +293,17 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .tel2 .ap{font-family:'Chakra Petch';font-weight:700;color:#ffb020;font-size:26px}.tel2 .fit{font-family:Anton;color:#00e85e;font-size:56px;margin:6px 0}
 .terheq{margin-top:14px;background:#2a0710;border:3px solid #ff3d5a;color:#ff9aaa;border-radius:14px;padding:12px;text-align:center;font-family:Montserrat;font-weight:600;font-size:22px}
 .vpn{background:#16264a;border-radius:14px;padding:12px 20px;color:#cfe7ff;font-family:Montserrat;font-weight:600;font-size:22px}
+
+.cfk{width:600px;display:flex;flex-direction:column;gap:22px}
+.win{background:#f3f6fb;border-radius:16px;padding:24px 28px;color:#1b2a44;font-family:Montserrat;font-size:24px;box-shadow:0 10px 30px #0006}
+.win .wt{font-weight:700;color:#0067c0;font-size:28px;margin-bottom:6px}
+.win .btn{margin:18px 0 10px;background:#0067c0;color:#fff;border-radius:10px;padding:12px 20px;display:inline-block;font-weight:700}
+.win .mv{color:#c62b3c;font-weight:700}
+.tel3{width:340px;background:#f2f2f7;border:6px solid #1c1c1e;border-radius:44px;padding:34px 26px;text-align:center;font-family:Montserrat;color:#1c1c1e;box-shadow:0 10px 30px #0007}
+.ios{width:600px;display:flex;justify-content:center}
+.tel3 .ih{font-size:18px;color:#8e8e93;text-align:left}.tel3 .iu{font-size:28px;font-weight:700;text-align:left;margin-bottom:18px}
+.tel3 .ikon{font-size:84px}.tel3 .iv{font-size:30px;font-weight:700;margin-top:6px}.tel3 .id{font-size:20px;color:#3a3a3c}
+.tel3 .ib{margin-top:20px;background:#007aff;color:#fff;border-radius:14px;padding:14px;font-weight:700;font-size:24px}
 `;
 
 (async () => {
