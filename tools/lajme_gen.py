@@ -6,6 +6,30 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='demon-cookies-phishing-microsoft-365-mfa', foto='demon-cookies-microsoft365.jpg', kredi=None,
+ shkurt=['Një kit i ri phishing (<em>mjet për vjedhje të dhënash me faqe false</em>), i quajtur Demon Cookies, merr llogaritë e Microsoft 365 edhe kur ato kanë MFA (<em>verifikim me shumë hapa</em>).','Mashtrimi nis me një email false «Adobe Sign» për një marrëveshje financimi dhe të çon te një faqe hyrjeje që duket si e Microsoft-it.','Për bizneset: kontrolloni gjithmonë adresën e faqes para se të vendosni fjalëkalimin, dhe kaloni te passkeys (<em>çelësat pa fjalëkalim</em>) aty ku mundeni.'], etiketa='PHISHING', shtegu='Bizneset',
+ data_iso='2026-12-22', data_burimit='22 dhjetor 2026', publikuar='23 dhjetor 2026',
+ titulli='Demon Cookies: kit i ri phishing merr llogaritë e Microsoft 365 edhe me verifikim me shumë hapa',
+ titulli_kartes='Email false «Adobe Sign» që merr llogarinë e Microsoft 365',
+ pershkrimi='Kompania ZeroBEC zbuloi Demon Cookies, një kit phishing që merr llogaritë e Microsoft 365 edhe kur kanë MFA. Ja si duket emaili dhe si mbrohet biznesi juaj.',
+ hyrja='Kompania e sigurisë së emailit <strong>ZeroBEC</strong> ka zbuluar një kit të ri phishing (<em>mjet për vjedhje të dhënash me faqe false</em>) të quajtur <strong>Demon Cookies</strong>. Sipas saj, hacker-at (<em>mashtruesit online</em>) e përdorin për të marrë llogaritë e <strong>Microsoft 365</strong>, pra email-in, dokumentet dhe kalendarin e punës, <strong>edhe kur llogaria ka MFA</strong> (<em>verifikim me shumë hapa</em>). Ky është lajm i rëndësishëm për çdo biznes të vogël që punon me Outlook ose Teams.',
+ burimi=dict(emri='The Hacker News', titulli='New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html', tjeter=None),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>ZeroBEC e vuri re fushatën më 11 dhjetor 2026. Gjithçka nis me një email që duket si kërkesë për nënshkrim nga <strong>Adobe Sign</strong>: një PDF për një «marrëveshje financimi» dhe një ftesë në kalendar për një «kujtesë pagese». Si te dokumenti, si te butoni për t\'u futur në takim, lidhja të çon te e njëjta faqe false.</p>
+<ul>
+<li>Fillimisht shfaqet një faqe e rreme e Adobe-s, që kërkon adresën e email-it dhe një «kod verifikimi» me nëntë shifra. Ky kod nuk vjen nga Microsoft: e krijon vetë faqja false, që gjithçka të duket më e besueshme.</li>
+<li>Pastaj shfletuesi të çon te një faqe që duket si hyrja në Microsoft 365, por që ndodhet në një adresë krejt tjetër.</li>
+<li>Ky lloj kiti quhet adversary-in-the-middle (<em>sulmuesi në mes</em>): faqja false qëndron mes jush dhe Microsoft-it, prandaj edhe kodi i MFA-së që vendosni kalon te hacker-at.</li>
+</ul>
+
+<h2>Kë prek</h2>
+<p>Objektivi janë llogaritë e punës në Microsoft 365. ZeroBEC gjeti panele kontrolli të këtij kiti në Francë, Turqi, Gjermani, Holandë, Rumani, Spanjë dhe Singapor. Burimi nuk tregon sa llogari janë marrë.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> Microsoft nuk ju kërkon kurrë të vendosni fjalëkalimin pasi keni hapur një dokument të Adobe-s. Nëse një faqe e tillë ju kërkon hyrjen në Microsoft, mbylleni dhe hyni vetë te office.com.</p>
+''',
+ veprimi=['Para se të vendosni fjalëkalimin, shikoni adresën lart në shfletues: hyrja e vërtetë e Microsoft 365 është te login.microsoftonline.com.', 'Mos hapni dokumente «për nënshkrim» që nuk i prisni. Nëse ju duket i vërtetë, telefononi dërguesin në numrin që e njihni.', 'Aty ku mundeni, kaloni nga kodet me SMS ose në aplikacion te passkeys (<em>çelësat pa fjalëkalim</em>): ato funksionojnë vetëm në faqen e vërtetë dhe janë shumë më të vështira për t\'u mashtruar.', 'Nëse dikush në ekip e vendosi fjalëkalimin në një faqe të tillë, ndryshojeni menjëherë dhe kërkojini personit që menaxhon Microsoft 365 të mbyllë të gjitha seancat e hapura të asaj llogarie.'],
+),
+dict(
  slug='iphone-ios-27-3-1-dobesi-e-perdorur-ne-sulme', foto='iphone-ios-27-3-1.jpg', kredi=None,
  shkurt=['Apple nxori iOS 27.3.1 për të mbyllur një dobësi që, sipas saj, mund të jetë përdorur në sulme shumë të sofistikuara kundër personave të caktuar.','I njëjti përditësim rregullon edhe një gabim që mund të lejonte dikë në të njëjtin rrjet të përgjonte trafikun, dhe një tjetër që zbulonte adresën IP edhe me Private Relay të ndezur.','Përditësoni sot iPhone-in, iPad-in dhe Mac-un te Settings (<em>Cilësimet</em>) › General (<em>Të përgjithshme</em>) › Software Update (<em>Përditësimi i programit</em>).'], etiketa='PËRDITËSIM', shtegu='iPhone',
  data_iso='2026-12-22', data_burimit='22 dhjetor 2026', publikuar='23 dhjetor 2026',

@@ -101,6 +101,19 @@ const SKENAT = {
     <div class="dritare"><div class="cip">GPU</div><div class="valet">${Array.from({length:22},(_,i)=>`<i style="height:${20+((i*37)%70)}px"></i>`).join('')}</div><p class="hamend">«Skeda tjetër: YouTube?»</p></div>
   </div>
   <div class="anash"><p class="viti" style="font-size:92px">GPUScope</p><p class="tit">skedat «përgjojnë» njëra-tjetrën</p><p class="nen">studim · Chrome, Safari, Firefox</p></div>`,
+  '2011': `
+  <div class="psn">
+    <div class="ps"><p class="pt">PlayStation Network</p><p class="po">● Offline</p><p class="pd">nga 20 prill 2011</p></div>
+    <div class="nr"><b>77 mln</b> llogari · <b>24</b> ditë pa lojëra</div>
+  </div>
+  <div class="anash"><p class="viti">2011</p><p class="tit">PlayStation Network</p><p class="nen">24 ditë jashtë linje</p></div>`,
+  'lajme/demon-cookies-microsoft365': `
+  <div class="dmn">
+    <div class="ad"><p class="at">Adobe Sign</p><p>«Marrëveshja e financimit» · nënshkruani</p><div class="ab">Hap dokumentin</div></div>
+    <div class="arr">↓</div>
+    <div class="ms"><p class="mt">Microsoft 365</p><p class="mu">login.f1maimigp…</p><p class="mk">MFA ✓ … por hacker-i hyn njësoj</p></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:100px">MFA</p><p class="tit">e anashkaluar</p><p class="nen">kit i ri phishing për Microsoft 365</p></div>`,
   '2012': `
   <div class="lnk">
     <div class="hash"><p class="ht">SHA-1 · pa salt</p><p>7c4a8d09ca3762af61e5…</p><p class="kq">→ 123456</p><p>5baa61e4c9b93f3f0682…</p><p class="kq">→ password</p></div>
@@ -304,6 +317,15 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .tel3 .ih{font-size:18px;color:#8e8e93;text-align:left}.tel3 .iu{font-size:28px;font-weight:700;text-align:left;margin-bottom:18px}
 .tel3 .ikon{font-size:84px}.tel3 .iv{font-size:30px;font-weight:700;margin-top:6px}.tel3 .id{font-size:20px;color:#3a3a3c}
 .tel3 .ib{margin-top:20px;background:#007aff;color:#fff;border-radius:14px;padding:14px;font-weight:700;font-size:24px}
+
+.psn{width:600px;display:flex;flex-direction:column;gap:22px}
+.ps{background:#0a1430;border:3px solid #2f6bff;border-radius:16px;padding:26px 28px;font-family:Montserrat;color:#dfe8ff;font-size:24px}
+.ps .pt{font-weight:700;font-size:30px;color:#fff}.ps .po{color:#ff5a6e;font-weight:700;margin:10px 0}.ps .pd{font-family:'JetBrains Mono';color:#9fb6e8}
+.dmn{width:600px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.ad,.ms{width:520px;border-radius:16px;padding:20px 24px;font-family:Montserrat;font-size:22px}
+.ad{background:#fff;color:#222}.ad .at{color:#d7262e;font-weight:700;font-size:26px}.ad .ab{margin-top:12px;background:#d7262e;color:#fff;border-radius:10px;padding:10px 16px;display:inline-block;font-weight:700}
+.arr{color:#00e85e;font-size:40px;font-weight:700}
+.ms{background:#081226;border:3px solid #ff3d5a;color:#dfe8ff}.ms .mt{font-weight:700;font-size:26px}.ms .mu{font-family:'JetBrains Mono';color:#ff9aaa;margin:6px 0}.ms .mk{color:#ffb020;font-weight:600}
 `;
 
 (async () => {
