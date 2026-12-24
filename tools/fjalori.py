@@ -18,6 +18,7 @@ FJALORI = [
     (r'PDF', 'Portable Document Format: lloj dokumenti që duket njësoj në çdo pajisje', True),
     (r'QR', 'Quick Response: kodi katror me pika që skanohet me kamerën e telefonit', True),
     (r'IP', 'Internet Protocol: numri që e dallon pajisjen tuaj në internet, si adresa e shtëpisë', True),
+    (r'SIM swap', 'ndërrimi i kartës SIM: hacker-at e kalojnë numrin tuaj të telefonit në një kartë SIM të tyre', True),
     (r'SIM', 'Subscriber Identity Module: karta e vogël e operatorit që vendoset në telefon', True),
     (r'MFA', 'Multi-Factor Authentication: verifikimi me shumë hapa, p.sh. fjalëkalimi dhe një kod në telefon', True),
     (r'VPN', 'Virtual Private Network: lidhje e koduar që e kalon trafikun tuaj përmes një serveri tjetër', True),
@@ -28,7 +29,8 @@ FJALORI = [
     (r'iOS(?: \d+(?:\.\d+)*)?', 'sistemi operativ i iPhone-it', True),
     (r'Harvard Mark II', 'një nga kompjuterët e parë, i ndërtuar në Universitetin e Harvardit në SHBA', True),
     (r'IBM PC', 'IBM Personal Computer: kompjuteri personal i kompanisë amerikane IBM', True),
-    (r'[Kk]it(?:-i|-in|et)? (?:phishing|vishing)', 'paketë e gatshme me faqe false dhe mjete për të mashtruar njerëzit', True),
+    (r'[Kk]it(?:-?in?|et)? (?:phishing|vishing)', 'paketë e gatshme që hacker-at e përdorin për të ngritur faqe false dhe për t\'ju vjedhur fjalëkalimet e të dhënat', True),
+    (r'[Kk]it(?:-?in?|et)?', 'paketë e gatshme me mjete për të mashtruar njerëzit', True),
     (r'[Vv]ishing', 'mashtrim me telefonatë: hacker-at ju telefonojnë dhe hiqen si bankë, polici ose kompani e njohur', True),
     (r'[Ss]mishing', 'mashtrim me SMS: mesazh që ju çon te një faqe false', True),
     (r'[Pp]hishing', 'mashtrim me mesazhe ose faqe false për t\'ju vjedhur fjalëkalimet dhe të dhënat', True),
@@ -108,14 +110,16 @@ FJALORI = [
 
 _SUFIKS = r'(?:-[a-zëç]+)?'  # p.sh. VPN-ja, Meta-s, PIN-in
 _REGEX = [(re.compile(r'(?<![\w\-«])(' + p + _SUFIKS + r')(?![\w])'), s, z) for p, s, z in FJALORI]
-_KAPERCE = {'h1', 'h2', 'h3', 'h4', 'title', 'script', 'style', 'button', 'label', 'code', 'kbd',
+_KAPERCE = {'title', 'script', 'style', 'button', 'label', 'code', 'kbd',
             'figcaption', 'nav', 'footer', 'em', 'i', 'option', 'textarea', 'svg', 'time'}
 _SHPJEGUAR = re.compile(r'^(?:\s*</(?:strong|b)>)?\s*\(<em>')
 
 def _ne_tekst(tekst, pas, ne_strong=False, pa_link=False):
     """Shton shpjegimet në një copë teksti. `pas` është HTML-ja që vjen pas tekstit.
     Kthen (teksti, shpjegimi_per_pas_strong)."""
-    pezull = ''
+    pezull, ruajtur = '', []
+    def vend(x):  # shpjegimi ruhet jashtë tekstit, që të mos marrë vetë shpjegime të tjera
+        ruajtur.append(x); return f'\x00{len(ruajtur)-1}\x00'
     for rx, shp, zev in _REGEX:
         if pa_link: shp = re.sub(r' · <a .*?</a>', '', shp)  # brenda një lidhjeje nuk fusim lidhje tjetër
         rez, poz = [], 0
@@ -123,12 +127,13 @@ def _ne_tekst(tekst, pas, ne_strong=False, pa_link=False):
             fundi = m.end()
             if _SHPJEGUAR.match(tekst[fundi:] + pas):
                 continue
-            rez.append(tekst[poz:fundi]); poz = fundi
+            rez.append(tekst[poz:m.start()]); rez.append(vend(m.group(0))); poz = fundi  # termi ruhet, që termat më të shkurtër të mos e ndajnë
             if ne_strong and fundi == len(tekst):
                 if not _SHPJEGUAR.match(pas): pezull = f' (<em>{shp}</em>)'
             else:
-                rez.append(f' (<em>{shp}</em>)')
+                rez.append(f' (<em>{vend(shp)}</em>)')
         rez.append(tekst[poz:]); tekst = ''.join(rez)
+    tekst = re.sub(r'\x00(\d+)\x00', lambda m: ruajtur[int(m.group(1))], tekst)
     return tekst, pezull
 
 _BOSH = {'br', 'img', 'input', 'meta', 'link', 'hr', 'source', 'use', 'path', 'wbr'}
