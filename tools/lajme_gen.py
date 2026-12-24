@@ -2,6 +2,7 @@
 import re, html, pathlib
 import sys; sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
 from common import *
+from fjalori import shpjego
 PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
@@ -127,7 +128,7 @@ dict(
 
 <h2>Kë prek</h2>
 <p>Klientët e regjistruar në Konami Style, dyqanin online japonez të kompanisë, nga viti 2003 deri në ditën e sulmit. Konami do t\'u shkruajë me email të prekurve, kur të qartësohet shtrirja e rrjedhjes.</p>
-<p>Edhe pa fjalëkalime dhe karta, këto të dhëna janë të vlefshme për mashtruesit. Me emrin, adresën dhe blerjet tuaja të vërteta, një mesazh i rremë duket shumë më i besueshëm.</p>
+<p>Edhe pa fjalëkalime dhe karta, këto të dhëna janë të vlefshme për hacker-at. Me emrin, adresën dhe blerjet tuaja të vërteta, një mesazh i rremë duket shumë më i besueshëm.</p>
 <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> pas çdo rrjedhjeje të dhënash vijnë mesazhet e rreme. Konami vetë i paralajmëron klientët të mos hapin lidhje, të mos u përgjigjen mesazheve dhe të mos japin të dhëna personale në telefonata, email-e ose SMS që thonë se vijnë nga kompania.</p>
 ''',
  veprimi=['Nëse keni blerë ndonjëherë në Konami Style, prisni email-in zyrtar të Konami dhe mos klikoni lidhje në mesazhe të tjera që flasin për këtë rrjedhje.', 'Mos u besoni mesazheve që përmendin blerjet tuaja të vërteta: këto të dhëna mund t\'i kenë tashmë edhe hacker-at.', 'Nëse jeni pyetur për «verifikim llogarie» ose «rimbursim», hyni vetë në faqen zyrtare duke e shkruar adresën, jo nga lidhja.', 'Edhe pse fjalëkalimet nuk u prekën, ndryshojeni fjalëkalimin nëse e përdorni të njëjtin edhe diku tjetër, dhe aktivizoni verifikimin me dy hapa aty ku mundeni.'],
@@ -284,7 +285,7 @@ dict(
 dict(
  slug='booking-rrjedhje-verifikimi-identitetit', foto='booking-verifikimi-identitetit.jpg',
  kredi=('Nicole Geri','https://unsplash.com/@nicolegeri','https://unsplash.com/photos/passport-booklet-on-top-of-white-paper-gMJ3tFOLvnA'),
- shkurt=['Sulmuesit hynë te një kompani e jashtme që Booking.com e përdor për të verifikuar identitetin e klientëve.','Mund të jenë parë të dhëna nga dokumentet e identitetit, fotot e dërguara dhe rezultati i verifikimit.','Booking.com thotë se sistemet e veta nuk janë prekur dhe se nuk ju kërkon kurrë fjalëkalime ose të dhëna karte me email, telefon, SMS apo WhatsApp.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ shkurt=['Hacker-at hynë te një kompani e jashtme që Booking.com e përdor për të verifikuar identitetin e klientëve.','Mund të jenë parë të dhëna nga dokumentet e identitetit, fotot e dërguara dhe rezultati i verifikimit.','Booking.com thotë se sistemet e veta nuk janë prekur dhe se nuk ju kërkon kurrë fjalëkalime ose të dhëna karte me email, telefon, SMS apo WhatsApp.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
  data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='18 dhjetor 2026',
  titulli='Booking.com: rrjedhje te kompania që verifikon identitetin. Mund të jenë prekur të dhënat e dokumenteve',
  titulli_kartes='Booking.com: rrjedhje e të dhënave të verifikimit të identitetit',
@@ -303,12 +304,12 @@ dict(
 <p>Booking.com thotë se <strong>sistemet e veta nuk janë prekur</strong>. Sipas njoftimit, ofruesi ka marrë masa për ta hetuar dhe kufizuar incidentin dhe ka shtuar masa të reja sigurie, ndërsa Booking.com po e ndjek situatën.</p>
 
 <h2>Çfarë nuk dihet ende</h2>
-<p>Booking.com nuk ka treguar kur ndodhi qasja, si hynë sulmuesit dhe sa klientë janë prekur. Nuk dihet as cilat lloje dokumentesh (pasaporta, karta identiteti) dhe sa nga secili. Do ta përditësojmë këtë lajm nëse del informacion i ri i konfirmuar.</p>
+<p>Booking.com nuk ka treguar kur ndodhi qasja, si hynë hacker-at dhe sa klientë janë prekur. Nuk dihet as cilat lloje dokumentesh (pasaporta, karta identiteti) dhe sa nga secili. Do ta përditësojmë këtë lajm nëse del informacion i ri i konfirmuar.</p>
 <p>Sipas Help Net Security, ky është njoftimi i dytë i Booking.com për një rrjedhje të dhënash këtë vit.</p>
 
 <h2>Pse të dhënat e identitetit janë të ndjeshme</h2>
 <p>Një fjalëkalim mund ta ndryshoni brenda një minute. Pasaportën, kartën e identitetit ose fytyrën tuaj jo. Michael Centrella, nga kompania e sigurisë SecurityScorecard, i tha Help Net Security se, kur të dhëna të tilla bashkohen me të dhëna nga rrjedhje të tjera, kriminelët mund të krijojnë një pamje shumë më të plotë për një person. Me të tilla njohuri, një mashtrues mund të duket shumë më bindës kur ju shkruan ose ju telefonon.</p>
-<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mesazhet që përmendin rezervimin tuaj, emrin e hotelit ose datat e udhëtimit nuk janë provë që vijnë vërtet nga Booking.com. Kontrolloni gjithmonë vetë, në aplikacionin zyrtar.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mesazhet që përmendin rezervimin tuaj, emrin e hotelit ose datat e udhëtimit nuk janë provë që mesazhi vjen nga Booking.com. Kontrolloni gjithmonë vetë, në aplikacionin zyrtar.</p>
 ''',
  veprimi=['Mos u besoni email-eve, telefonatave ose mesazheve të papritura që ju kërkojnë të konfirmoni të dhëna, të klikoni një lidhje ose të bëni një pagesë me bankë.', 'Mbani mend: Booking.com thotë se nuk ju kërkon kurrë të dhënat e kartës, emrin e përdoruesit, fjalëkalimin ose kodet PIN të verifikimit me dy hapa me email, telefon, SMS apo WhatsApp.', 'Nëse dikush ju telefonon dhe ju kërkon të dhëna personale, mbyllni telefonin dhe kontrolloni vetë në aplikacion ose në faqen zyrtare.', 'Përdorni një fjalëkalim të ndryshëm për çdo llogari dhe aktivizoni verifikimin me dy hapa.', 'Kontrolloni rregullisht lëvizjet në llogarinë bankare dhe në kartë.'],
 ),
@@ -331,13 +332,13 @@ dict(
 <li>13 dobësi me rrezikshmëri të lartë;</li>
 <li>1 me rrezikshmëri mesatare dhe 1 me rrezikshmëri të ulët.</li>
 </ul>
-<p>Si zakonisht, Google i mban detajet e dobësive të mbyllura derisa shumica e përdoruesve të jenë përditësuar. Në njoftim nuk thuhet që ndonjë prej këtyre dobësive po shfrytëzohet nga sulmuesit.</p>
+<p>Si zakonisht, Google i mban detajet e dobësive të mbyllura derisa shumica e përdoruesve të jenë përditësuar. Në njoftim nuk thuhet që ndonjë prej këtyre dobësive po shfrytëzohet nga hacker-at.</p>
 
 <h2>Po në telefon?</h2>
 <p>Po të njëjtën ditë, Google publikoi Chrome 159.0.8154.112 për Android. Sipas njoftimit, versionet për Android përmbajnë të njëjtat rregullime sigurie si versionet për kompjuter, përveç nëse thuhet ndryshe. Përditësimi do të dalë në Google Play gjatë ditëve në vijim.</p>
 
 <h2>Pse ka rëndësi</h2>
-<p>Shfletuesi është dera kryesore nga e cila hyni në internet: aty hapni bankën, emailin dhe rrjetet sociale. Dobësitë kritike në shfletues janë ndër më të kërkuarat nga sulmuesit, ndaj sa më shpejt ta keni versionin e ri, aq më mirë.</p>
+<p>Shfletuesi është dera kryesore nga e cila hyni në internet: aty hapni bankën, emailin dhe rrjetet sociale. Dobësitë kritike në shfletues janë ndër më të kërkuarat nga hacker-at, ndaj sa më shpejt ta keni versionin e ri, aq më mirë.</p>
 <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> përditësimet e Chrome merren vetëm nga vetë shfletuesi ose nga Google Play. Një faqe që ju del papritur dhe ju thotë «shkarkoni përditësimin e Chrome» është pothuajse gjithmonë mashtrim.</p>
 ''',
  veprimi=['Në kompjuter: hapni Chrome, shtypni menynë ⋮ lart djathtas › Ndihmë › Rreth Google Chrome (Help › About Google Chrome). Chrome kontrollon vetë dhe shkarkon versionin e ri.', 'Shtypni «Relaunch» (<em>Rinis</em>) që përditësimi të hyjë në fuqi. Skedat e hapura rikthehen vetë.', 'Kontrolloni që versioni të jetë 159.0.8154.112 ose më i ri.', 'Në Android: hapni Google Play, kërkoni Chrome dhe shtypni «Përditëso» kur t\'ju dalë.', 'Mos shkarkoni kurrë «përditësime të Chrome» nga faqe ose mesazhe që ju dalin papritur.'],
@@ -361,7 +362,7 @@ dict(
 <li><strong>Faqet e internetit:</strong> «përpunimi i përmbajtjes së përgatitur me qëllim të keq në internet mund të shkaktojë dëmtim të kujtesës»;</li>
 <li><strong>Fotot (AppleJPEG):</strong> «përpunimi i një imazhi të përgatitur me qëllim të keq mund të mbyllë papritur aplikacionin».</li>
 </ul>
-<p>Apple nuk thotë që ndonjë nga këto dobësi është shfrytëzuar nga sulmuesit. Kjo është një arsye më pak për panik, por jo arsye për ta shtyrë përditësimin.</p>
+<p>Apple nuk thotë që ndonjë nga këto dobësi është shfrytëzuar nga hacker-at. Kjo është një arsye më pak për panik, por jo arsye për ta shtyrë përditësimin.</p>
 
 <h2>Kush preket</h2>
 <ul>
@@ -371,7 +372,7 @@ dict(
 </ul>
 
 <h2>Pse ia vlen ta bëni tani</h2>
-<p>Kur Apple publikon listën e dobësive të rregulluara, sulmuesit e lexojnë po aq sa ne. Pajisjet që mbeten pa përditësim bëhen objektivi më i lehtë. Përditësimi zakonisht zgjat 10–20 minuta.</p>
+<p>Kur Apple publikon listën e dobësive të rregulluara, hacker-at e lexojnë po aq sa ne. Pajisjet që mbeten pa përditësim bëhen objektivi më i lehtë. Përditësimi zakonisht zgjat 10–20 minuta.</p>
 <p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> Apple nuk ju dërgon kurrë SMS ose email me lidhje për të «përditësuar iPhone-in». Përditësimet bëhen vetëm nga Cilësimet e telefonit.</p>
 ''',
  veprimi=['Bëni një kopje rezervë në iCloud ose në kompjuter para përditësimit.', 'Lidheni telefonin me karikuesin dhe me Wi-Fi.', 'Hapni Cilësimet › Të përgjithshme › Përditësimi i softuerit (Settings › General › Software Update) dhe shtypni «Shkarko dhe instalo».', 'Aktivizoni te i njëjti ekran Automatic Updates (<em>përditësimet automatike</em>).', 'Bëni të njëjtën gjë edhe në iPad.'],
@@ -394,11 +395,11 @@ dict(
 <p>Njoftimin e Wizz Air nuk e gjetëm të publikuar në faqen e kompanisë; e citojmë ashtu siç e ka botuar Security Affairs.</p>
 
 <h2>Çfarë është një «hash» dhe pse duhet ta ndryshoni fjalëkalimin</h2>
-<p>Faqet serioze nuk e ruajnë fjalëkalimin tuaj ashtu siç e shkruani. E kthejnë në një varg karakteresh që nuk kthehet dot mbrapsht drejtpërdrejt. Por sulmuesit mund të provojnë miliona fjalëkalime të zakonshme në kompjuterët e tyre, derisa njëri prej tyre të japë të njëjtin hash. Sa më i thjeshtë fjalëkalimi, aq më shpejt gjendet. Wizz Air nuk ka treguar si ishin mbrojtur këto hash-e.</p>
+<p>Faqet serioze nuk e ruajnë fjalëkalimin tuaj ashtu siç e shkruani. E kthejnë në një varg karakteresh që nuk kthehet dot mbrapsht drejtpërdrejt. Por hacker-at mund të provojnë miliona fjalëkalime të zakonshme në kompjuterët e tyre, derisa njëri prej tyre të japë të njëjtin hash. Sa më i thjeshtë fjalëkalimi, aq më shpejt gjendet. Wizz Air nuk ka treguar si ishin mbrojtur këto hash-e.</p>
 <p>Rreziku më i madh është për ata që e përdorin <strong>të njëjtin fjalëkalim</strong> edhe për email-in, rrjetet sociale apo bankën.</p>
 
 <h2>Kujdes nga email-et «nga Wizz Air»</h2>
-<p>Tani që sulmuesit kanë adresat e email-it të klientëve, presim mesazhe false në emër të kompanisë: «rimbursim», «problem me rezervimin», «konfirmoni llogarinë». Edhe vetë Wizz Air i paralajmëroi klientët se email-et ose SMS-të që duken sikur vijnë prej saj mund të jenë mashtrim. Hyni në llogari vetëm duke shkruar vetë adresën e faqes, ose nga aplikacioni zyrtar.</p>
+<p>Tani që hacker-at kanë adresat e email-it të klientëve, presim mesazhe false në emër të kompanisë: «rimbursim», «problem me rezervimin», «konfirmoni llogarinë». Edhe vetë Wizz Air i paralajmëroi klientët se email-et ose SMS-të që duken sikur vijnë prej saj mund të jenë mashtrim. Hyni në llogari vetëm duke shkruar vetë adresën e faqes, ose nga aplikacioni zyrtar.</p>
 
 <h2>Nuk lidhet me rastin e Ryanair</h2>
 <p>Këto ditë njoftuan rrjedhje të dhënash edhe Ryanair dhe Jet2, të lidhura me platformën e pagesave Apexx. Sipas raportimeve, nuk ka asnjë lidhje të konfirmuar mes rastit të Wizz Air dhe atyre të Ryanair e Jet2.</p>
@@ -408,12 +409,12 @@ dict(
 dict(
  slug='whatsapp-dobesi-adresa-ip', foto='whatsapp-dobesi-ip.jpg',
  kredi=('Jonas Leupe','https://unsplash.com/@jonasleupe','https://unsplash.com/photos/person-holding-black-android-smartphone-wK-elt11pF0'),
- shkurt=['Prek WhatsApp dhe WhatsApp Business për Android, para versionit 2.26.17.4.','Një mesazh i përgatitur posaçërisht mund t\'i zbulonte sulmuesit adresën IP të telefonit tuaj.','Mjafton ta përditësoni aplikacionin nga Google Play.'], etiketa='WHATSAPP', shtegu='WhatsApp',
+ shkurt=['Prek WhatsApp dhe WhatsApp Business për Android, para versionit 2.26.17.4.','Një mesazh i përgatitur posaçërisht mund t\'i zbulonte hacker-it adresën IP të telefonit tuaj.','Mjafton ta përditësoni aplikacionin nga Google Play.'], etiketa='WHATSAPP', shtegu='WhatsApp',
  data_iso='2026-12-15', data_burimit='9 dhjetor 2026', data_ne_burim='përditësimi i nëntorit 2026',
  titulli='Një dobësi në WhatsApp për Android zbulonte adresën IP: përditësoni aplikacionin',
  titulli_kartes='Dobësi në WhatsApp për Android: përditësoni tani',
  pershkrimi='Një mesazh i përgatitur posaçërisht mund të zbulonte adresën IP të telefonit tuaj. WhatsApp e ka rregulluar në versionin 2.26.17.4. Ja çfarë duhet të bëni.',
- hyrja='WhatsApp ka rregulluar një dobësi në aplikacionin për Android që mund t\'i tregonte një sulmuesi <strong>adresën IP</strong> të telefonit tuaj, vetëm duke ju dërguar një mesazh të përgatitur posaçërisht. Më 9 dhjetor, agjencia amerikane e sigurisë kibernetike (CISA) e futi këtë dobësi në listën e atyre që dihet se po shfrytëzohen.',
+ hyrja='WhatsApp ka rregulluar një dobësi në aplikacionin për Android që mund t\'i tregonte një hacker-i <strong>adresën IP</strong> të telefonit tuaj, vetëm duke ju dërguar një mesazh të përgatitur posaçërisht. Më 9 dhjetor, agjencia amerikane e sigurisë kibernetike (CISA) e futi këtë dobësi në listën e atyre që dihet se po shfrytëzohen.',
  burimi=dict(emri='WhatsApp, këshillat e sigurisë', titulli='WhatsApp Security Advisories 2026 (November Update)', autori='Ekipi i sigurisë së WhatsApp', url='https://www.whatsapp.com/security/advisories/2026',
    tjeter=('Gridinsoft, Brendan Smith', 'https://blog.gridinsoft.com/whatsapp-android-ip-address-cve-2026-23871/')),
  trupi='''
@@ -422,7 +423,7 @@ dict(
 <p>WhatsApp shkruan se kjo mund të jetë keqpërdorur bashkë me disa mesazhe spam. Në këshillën e saj nuk thuhet që përdoruesi duhej të klikonte diçka: mjaftonte që mesazhi të shfaqej në bisedë.</p>
 
 <h2>Pse ka rëndësi adresa IP</h2>
-<p>Adresa IP nuk u jep sulmuesve mesazhet, fotot apo fjalëkalimet tuaja. Por ajo tregon afërsisht qytetin ose zonën ku ndodheni dhe kompaninë që ju jep internetin. Për mashtruesit dhe për ata që ndjekin dikë, kjo është një pikënisje: për mesazhe më bindëse, për sulme të tjera ose për të ditur ku jeni.</p>
+<p>Adresa IP nuk u jep sulmuesve mesazhet, fotot apo fjalëkalimet tuaja. Por ajo tregon afërsisht qytetin ose zonën ku ndodheni dhe kompaninë që ju jep internetin. Për hacker-at dhe për ata që ndjekin dikë, kjo është një pikënisje: për mesazhe më bindëse, për sulme të tjera ose për të ditur ku jeni.</p>
 
 <h2>Kush preket</h2>
 <ul>
@@ -432,23 +433,23 @@ dict(
 <p>Këshilla e WhatsApp përmend vetëm versionet për Android; aplikacioni për iPhone nuk përmendet.</p>
 
 <h2>Pse po flitet tani</h2>
-<p>WhatsApp e publikoi rregullimin në përditësimin e saj të nëntorit. Më 9 dhjetor, CISA e shtoi dobësinë në katalogun e saj të dobësive që dihet se po shfrytëzohen. Kur një dobësi futet në këtë listë, do të thotë se sulmuesit e kanë përdorur tashmë në praktikë. Prandaj, nëse përditësimet automatike në telefonin tuaj janë të fikura, tani është koha t\'i ndizni.</p>
+<p>WhatsApp e publikoi rregullimin në përditësimin e saj të nëntorit. Më 9 dhjetor, CISA e shtoi dobësinë në katalogun e saj të dobësive që dihet se po shfrytëzohen. Kur një dobësi futet në këtë listë, do të thotë se hacker-at e kanë përdorur tashmë në praktikë. Prandaj, nëse përditësimet automatike në telefonin tuaj janë të fikura, tani është koha t\'i ndizni.</p>
 ''',
  veprimi=['Hapni Google Play, kërkoni WhatsApp dhe shtypni «Përditëso» nëse ju del.', 'Bëni të njëjtën gjë për WhatsApp Business, nëse e përdorni.', 'Kontrolloni versionin te Cilësimet › Ndihma › Informacioni i aplikacionit: duhet të jetë 2.26.17.4 ose më i ri (emrat mund të ndryshojnë pak sipas versionit).', 'Aktivizoni përditësimet automatike në Google Play.', 'Mos u përgjigjni mesazheve-reklamë nga numra të panjohur dhe raportojini si spam.'],
 ),
 dict(
  slug='google-mashtrimet-e-festave', foto='google-mashtrimet-festave.jpg',
  kredi=('rupixen','https://unsplash.com/@rupixen','https://unsplash.com/photos/person-using-laptop-computer-holding-card-Q59HmzK38eQ'),
- shkurt=['Mashtruesit po përdorin AI për dyqane false, mesazhe me kode QR dhe video «deepfake».','Një video-telefonatë nuk vërteton më se personi është ai që thotë.','Mos jepni kurrë kode verifikimi dhe shkoni vetë te faqet zyrtare.'], etiketa='MASHTRIME',
+ shkurt=['Hacker-at po përdorin AI për dyqane false, mesazhe me kode QR dhe video «deepfake».','Një video-telefonatë nuk vërteton më se personi është ai që thotë.','Mos jepni kurrë kode verifikimi dhe shkoni vetë te faqet zyrtare.'], etiketa='MASHTRIME',
  data_iso='2026-12-15', data_burimit='10 dhjetor 2026',
  titulli='Google: 5 mashtrimet që po shtohen këto festa, nga dyqanet false te videot «deepfake»',
  titulli_kartes='5 mashtrimet që po shtohen këto festa, sipas Google',
  pershkrimi='Google paralajmëron për mashtrime me kode QR, dashuri false me video «deepfake», numra të rremë ndihme dhe dyqane false festash. Ja si i dalloni.',
- hyrja='Ekipet e sigurisë së Google kanë publikuar paralajmërimin e tyre të fundit për mashtrimet online. Mashtruesit po përdorin inteligjencën artificiale për të krijuar dyqane false, për të folur me viktimat si «të dashur» dhe madje për t\'u shfaqur në video me fytyrën e dikujt tjetër.',
+ hyrja='Ekipet e sigurisë së Google kanë publikuar paralajmërimin e tyre të fundit për mashtrimet online. Hacker-at po përdorin inteligjencën artificiale për të krijuar dyqane false, për të folur me viktimat si «të dashur» dhe madje për t\'u shfaqur në video me fytyrën e dikujt tjetër.',
  burimi=dict(emri='Google · The Keyword', titulli='Our latest fraud and scams advisory', autori='Laurie Richardson (Vice President, Trust & Safety, Google)', url='https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/'),
  trupi='''
 <h2>1. Mesazhe nga «banka» me kod QR</h2>
-<p>Mashtruesit krijojnë profile false biznesi në aplikacionet e mesazheve dhe dërgojnë mesazhe urgjente për «kredi bankare» ose detyrime të papaguara, me një kod QR bashkë. Kur e skanoni kodin ose hapni lidhjen, në telefon mund të futet një program që regjistron çfarë shkruani dhe shfaq dritare false të bankës për t\'ju vjedhur hyrjen.</p>
+<p>Hacker-at krijojnë profile false biznesi në aplikacionet e mesazheve dhe dërgojnë mesazhe urgjente për «kredi bankare» ose detyrime të papaguara, me një kod QR bashkë. Kur e skanoni kodin ose hapni lidhjen, në telefon mund të futet një program që regjistron çfarë shkruani dhe shfaq dritare false të bankës për t\'ju vjedhur hyrjen.</p>
 <p><strong>Si mbroheni:</strong> asnjë bankë apo operator i vërtetë nuk ju kërkon të skanoni një kod QR nga një mesazh i papritur për të «siguruar» llogarinë. Aty ku mundeni, kaloni te <em>passkey</em>-t (çelësat e kalimit).</p>
 
 <h2>2. Dashuri false dhe video «deepfake»</h2>
@@ -456,11 +457,11 @@ dict(
 <p><strong>Si mbroheni:</strong> sipas Google, një video-telefonatë e shkurtër <strong>nuk është më provë</strong> se dikush është ai që thotë. Ndërpriteni bisedën nëse ju shtyjnë të kaloni në një aplikacion tjetër, të ndani ekranin ose të dërgoni para për «investime».</p>
 
 <h2>3. Numra të rremë të shërbimit të klientit</h2>
-<p>Kur anulohet një fluturim, bllokohet një llogari banke ose vonon një pako, njerëzit kërkojnë në internet numrin e ndihmës. Mashtruesit fusin numra të rremë në faqe të hakuara, në forume dhe në dokumente PDF të fshehura.</p>
+<p>Kur anulohet një fluturim, bllokohet një llogari banke ose vonon një pako, njerëzit kërkojnë në internet numrin e ndihmës. Hacker-at fusin numra të rremë në faqe të hakuara, në forume dhe në dokumente PDF të fshehura.</p>
 <p><strong>Si mbroheni:</strong> merrni numrin vetëm nga faqja ose aplikacioni zyrtar i kompanisë. Një punonjës i vërtetë nuk ju kërkon kurrë të instaloni program për kontroll nga larg, të blini karta dhuratë ose t\'i jepni kodin e verifikimit në telefon.</p>
 
 <h2>4. Karta juaj në telefonin e dikujt tjetër</h2>
-<p>Faqe false të postës ose të pagesave mbledhin të dhënat e kartës dhe kodin e verifikimit nga banka. Me atë kod, mashtruesi e shton kartën tuaj në portofolin dixhital të telefonit të tij dhe paguan me të në dyqane.</p>
+<p>Faqe false të postës ose të pagesave mbledhin të dhënat e kartës dhe kodin e verifikimit nga banka. Me atë kod, hacker-i e shton kartën tuaj në portofolin dixhital të telefonit të tij dhe paguan me të në dyqane.</p>
 <p><strong>Si mbroheni:</strong> mos e jepni kurrë kodin njëpërdorimësh (OTP) dhe mos e shkruani në një lidhje që ju erdhi papritur me SMS, email ose telefon.</p>
 
 <h2>5. Mashtrimet e festave</h2>
@@ -506,19 +507,19 @@ dict(
 dict(
  slug='sim-swap-numri-i-telefonit', foto='sim-swap.jpg',
  kredi=('Brett Jordan','https://unsplash.com/@brett_jordan','https://unsplash.com/photos/o0kPG3RirHs'),
- shkurt=['Mashtruesit bindin operatorin ta kalojë numrin tuaj në një kartë SIM që e kontrollojnë ata.','Kështu marrin kodet e bankës dhe të email-it që ju vijnë me SMS.','Mbrohuni me passkey ose me aplikacion autentifikimi, dhe telefononi menjëherë operatorin nëse telefoni mbetet papritur pa sinjal.'], etiketa='TELEFONI',
+ shkurt=['Hacker-at bindin operatorin ta kalojë numrin tuaj në një kartë SIM që e kontrollojnë ata.','Kështu marrin kodet e bankës dhe të email-it që ju vijnë me SMS.','Mbrohuni me passkey ose me aplikacion autentifikimi, dhe telefononi menjëherë operatorin nëse telefoni mbetet papritur pa sinjal.'], etiketa='TELEFONI',
  data_iso='2026-12-15', data_burimit='8 dhjetor 2026',
- titulli='Mashtruesit po «vjedhin» numrin e telefonit: si funksionon SIM swap dhe si mbroheni',
- titulli_kartes='Si e vjedhin mashtruesit numrin e telefonit tuaj',
- pershkrimi='Qendra Kombëtare e Sigurisë Kibernetike e Britanisë shpjegon si mashtruesit e kalojnë numrin tuaj në kartën e tyre SIM, për të marrë kodet e bankës dhe të email-it.',
- hyrja='Qendra Kombëtare e Sigurisë Kibernetike e Britanisë së Madhe (NCSC) paralajmëron për një mashtrim që nuk kërkon as që ju të klikoni diçka. Mashtruesit e kalojnë numrin tuaj të telefonit në një kartë SIM ose eSIM që e kontrollojnë ata, dhe kështu marrin kodet që banka dhe email-i jua dërgojnë me SMS.',
+ titulli='Hacker-at po «vjedhin» numrin e telefonit: si funksionon SIM swap dhe si mbroheni',
+ titulli_kartes='Si e vjedhin hacker-at numrin e telefonit tuaj',
+ pershkrimi='Qendra Kombëtare e Sigurisë Kibernetike e Britanisë shpjegon si hacker-at e kalojnë numrin tuaj në kartën e tyre SIM, për të marrë kodet e bankës dhe të email-it.',
+ hyrja='Qendra Kombëtare e Sigurisë Kibernetike e Britanisë së Madhe (NCSC) paralajmëron për një mashtrim që nuk kërkon as që ju të klikoni diçka. Hacker-at e kalojnë numrin tuaj të telefonit në një kartë SIM ose eSIM që e kontrollojnë ata, dhe kështu marrin kodet që banka dhe email-i jua dërgojnë me SMS.',
  burimi=dict(emri='NCSC, Qendra Kombëtare e Sigurisë Kibernetike (Mbretëria e Bashkuar)', titulli='SIM swap fraud: how criminals use phone numbers to access your online accounts', autori='Caz M (NCSC Telecoms Security Consultant)', url='https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts'),
  trupi='''
 <h2>Si funksionon</h2>
-<p>Kalimi i numrit në një kartë të re është një shërbim i zakonshëm i operatorëve, për shembull kur humbni telefonin. Mashtruesit e keqpërdorin këtë proces: <strong>hiqen si ju</strong> te operatori, duke përdorur të dhëna personale që i kanë marrë nga mashtrime të tjera, nga rrjedhje të dhënash ose nga ato që ndani në rrjetet sociale. NCSC përmend edhe sulme ndaj vetë operatorëve.</p>
+<p>Kalimi i numrit në një kartë të re është një shërbim i zakonshëm i operatorëve, për shembull kur humbni telefonin. Hacker-at e keqpërdorin këtë proces: <strong>hiqen si ju</strong> te operatori, duke përdorur të dhëna personale që i kanë marrë nga mashtrime të tjera, nga rrjedhje të dhënash ose nga ato që ndani në rrjetet sociale. NCSC përmend edhe sulme ndaj vetë operatorëve.</p>
 
 <h2>Pse është kaq e rrezikshme</h2>
-<p>Kur e kontrollojnë numrin tuaj, mashtruesit marrin thirrjet dhe SMS-të tuaja: kodet njëpërdorimëshe, kodet e verifikimit me dy hapa, mesazhet për rivendosjen e fjalëkalimit dhe njoftimet e bankës. Kështu mund të hyjnë në email, në bankë dhe në rrjetet sociale, të ndryshojnë fjalëkalimet, të miratojnë pagesa dhe t\'ju bllokojnë jashtë llogarive tuaja.</p>
+<p>Kur e kontrollojnë numrin tuaj, hacker-at marrin thirrjet dhe SMS-të tuaja: kodet njëpërdorimëshe, kodet e verifikimit me dy hapa, mesazhet për rivendosjen e fjalëkalimit dhe njoftimet e bankës. Kështu mund të hyjnë në email, në bankë dhe në rrjetet sociale, të ndryshojnë fjalëkalimet, të miratojnë pagesa dhe t\'ju bllokojnë jashtë llogarive tuaja.</p>
 <p>NCSC thekson veçanërisht <strong>email-in</strong>: kur merret email-i, shpesh merren pas tij edhe shumë llogari të tjera.</p>
 
 <h2>Shenjat paralajmëruese</h2>
@@ -618,7 +619,7 @@ for l in LAJMET:
         </article>
     </main>
 ''' + fundi_faqes('../')
-    (out/f"{l['slug']}.html").write_text(faqja, encoding='utf-8')
+    (out/f"{l['slug']}.html").write_text(shpjego(faqja), encoding='utf-8')
 
 kartat = '\n'.join(karta(l, '', 'h2', '../') for l in LAJMET)
 lista = head('Lajmet e sigurisë kibernetike, në shqip', 'Lajmet më të rëndësishme të sigurisë kibernetike nga bota, të shpjeguara shkurt në shqip: çfarë ndodhi, kë prek dhe çfarë duhet të bëni ju.', '../', BAZA+'lajme/', 'og-cyberilly.jpg') + koka_faqes('../') + f'''
@@ -637,7 +638,7 @@ lista = head('Lajmet e sigurisë kibernetike, në shqip', 'Lajmet më të rënd�
         </section>
     </main>
 ''' + fundi_faqes('../')
-(out/'index.html').write_text(lista, encoding='utf-8')
+(out/'index.html').write_text(shpjego(lista), encoding='utf-8')
 
 # Seksioni në kreu
 seksioni = '''        <!-- ===================== LAJME ===================== -->
@@ -661,5 +662,5 @@ idx = re.sub(r'        <!-- ===================== LAJME ===================== --
 anchor = '        <!-- ===================== ÇFARË PO VJEN ===================== -->'
 assert idx.count(anchor) == 1
 idx = idx.replace(anchor, seksioni + anchor)
-(REPO/'index.html').write_text(idx, encoding='utf-8')
+(REPO/'index.html').write_text(shpjego(idx), encoding='utf-8')
 print('gati:', [l['slug'] for l in LAJMET])

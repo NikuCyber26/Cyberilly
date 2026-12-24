@@ -1,0 +1,161 @@
+# Fjalori i Cyberilly: çdo shkurtim, kompani, institucion, person ose term i huaj
+# shpjegohet në shqip të thjeshtë ÇDO HERË që del në tekstin e faqes.
+# Shkurtimet kanë edhe emrin e plotë; kompanitë dhe institucionet kanë lidhjen e faqes zyrtare.
+# Shtoni këtu çdo emër a term të ri para se ta përdorni në një lajm, kuriozitet ose trend.
+import re
+
+def _l(url):
+    return f' · <a href="{url}" target="_blank" rel="noopener">faqja zyrtare</a>'
+
+# (shprehja e rregullt, shpjegimi në HTML, zëvendëso shpjegimin ekzistues?)
+# Rendi ka rëndësi: shprehjet më të gjata para më të shkurtrave.
+FJALORI = [
+    # --- shkurtime teknike ---
+    (r'AI', 'Artificial Intelligence: inteligjenca artificiale', True),
+    (r'SMS', 'Short Message Service: mesazh i shkurtër me tekst në telefon', True),
+    (r'PIN', 'Personal Identification Number: kodi personal me shifra', True),
+    (r'Wi-Fi', 'lidhja me internetin pa kabllo', True),
+    (r'PDF', 'Portable Document Format: lloj dokumenti që duket njësoj në çdo pajisje', True),
+    (r'QR', 'Quick Response: kodi katror me pika që skanohet me kamerën e telefonit', True),
+    (r'IP', 'Internet Protocol: numri që e dallon pajisjen tuaj në internet, si adresa e shtëpisë', True),
+    (r'SIM', 'Subscriber Identity Module: karta e vogël e operatorit që vendoset në telefon', True),
+    (r'MFA', 'Multi-Factor Authentication: verifikimi me shumë hapa, p.sh. fjalëkalimi dhe një kod në telefon', True),
+    (r'VPN', 'Virtual Private Network: lidhje e koduar që e kalon trafikun tuaj përmes një serveri tjetër', True),
+    (r'CVE', 'Common Vulnerabilities and Exposures: numri zyrtar me të cilin regjistrohet çdo dobësi', True),
+    (r'GPU', 'Graphics Processing Unit: karta grafike', True),
+    (r'USB', 'Universal Serial Bus: porta dhe «çelësi» i vogël ku ruhen skedarë', True),
+    (r'KB', 'kilobajt: njësi për madhësinë e të dhënave', True),
+    (r'iOS(?: \d+(?:\.\d+)*)?', 'sistemi operativ i iPhone-it', True),
+    (r'Harvard Mark II', 'një nga kompjuterët e parë, i ndërtuar në Universitetin e Harvardit në SHBA', True),
+    (r'IBM PC', 'IBM Personal Computer: kompjuteri personal i kompanisë amerikane IBM', True),
+    (r'[Pp]asskeys?', 'çelësat pa fjalëkalim: hyni me gjurmën e gishtit, me fytyrën ose me kodin e telefonit, pa shkruar fjalëkalim', True),
+    (r'worm', 'krimb kompjuterik: program që përhapet vetë nga një kompjuter te tjetri. Emri vjen nga romani «The Shockwave Rider» i John Brunner (1975), ku një program i tillë quhej «krimb», sepse lëviz vetë nëpër rrjet si krimbi', True),
+    # --- institucione ---
+    (r'CISA', 'Cybersecurity and Infrastructure Security Agency: agjencia amerikane e sigurisë kibernetike' + _l('https://www.cisa.gov/'), True),
+    (r'BSI', 'Bundesamt für Sicherheit in der Informationstechnik: zyra federale gjermane e sigurisë kibernetike' + _l('https://www.bsi.bund.de/'), True),
+    (r'NCSC', 'National Cyber Security Centre: Qendra Kombëtare e Sigurisë Kibernetike e Britanisë' + _l('https://www.ncsc.gov.uk/'), True),
+    (r'AKCESK', 'Autoriteti Kombëtar për Certifikimin Elektronik dhe Sigurinë Kibernetike i Shqipërisë', True),
+    (r'FBI', 'Federal Bureau of Investigation: policia federale amerikane' + _l('https://www.fbi.gov/'), True),
+    (r'NORAD', 'North American Aerospace Defense Command: komanda ushtarake që mbron qiellin e SHBA-së dhe të Kanadasë', True),
+    (r'MIT', 'Massachusetts Institute of Technology: një nga universitetet më të njohura të teknologjisë në botë' + _l('https://www.mit.edu/'), True),
+    (r'CTSS', 'Compatible Time-Sharing System: sistem që lejonte disa njerëz të përdornin të njëjtin kompjuter në të njëjtën kohë', True),
+    (r'BBN', 'Bolt, Beranek and Newman: kompani amerikane që ndihmoi në ndërtimin e rrjetit nga lindi interneti', True),
+    (r'Citizen Lab', 'laborator i Universitetit të Torontos që studion programet spiune' + _l('https://citizenlab.ca/'), True),
+    # --- kompani ---
+    (r'KPMG', 'Klynveld Peat Marwick Goerdeler, nga emrat e themeluesve: një nga katër kompanitë më të mëdha në botë për auditim dhe këshillim' + _l('https://kpmg.com/'), True),
+    (r'Hoxhunt', 'kompani finlandeze që i trajnon punonjësit të dallojnë mashtrimet' + _l('https://hoxhunt.com/'), True),
+    (r'Cloudflare', 'kompani amerikane që mbron dhe shpejton faqet e internetit' + _l('https://www.cloudflare.com/'), True),
+    (r'Harris Poll', 'kompani amerikane sondazhesh' + _l('https://theharrispoll.com/'), True),
+    (r'Alloy', 'kompani amerikane që i ndihmon bankat të verifikojnë klientët dhe të ndalin mashtrimet' + _l('https://www.alloy.com/'), True),
+    (r'Deutsche Bank', 'banka më e madhe gjermane' + _l('https://www.db.com/'), True),
+    (r'Root Evidence', 'kompani amerikane e sigurisë kibernetike, e themeluar në 2025, që studion cilat dobësi janë përdorur në sulme të ndodhura' + _l('https://rootevidence.com/'), True),
+    (r'Bitdefender', 'kompani rumune antivirusi' + _l('https://www.bitdefender.com/'), True),
+    (r'Gen(?: Digital)?', 'kompania që zotëron antiviruset Norton dhe Avast' + _l('https://www.gendigital.com/'), True),
+    (r'WatchGuard', 'kompani amerikane e pajisjeve dhe programeve të sigurisë për bizneset' + _l('https://www.watchguard.com/'), True),
+    (r'FIDO Alliance', 'Fast IDentity Online: grup kompanish që zhvillon hyrjen pa fjalëkalim' + _l('https://fidoalliance.org/'), True),
+    (r'ESET', 'kompani sllovake e sigurisë kibernetike dhe antiviruseve' + _l('https://www.eset.com/'), True),
+    (r'Kaspersky', 'kompani antivirusi me origjinë ruse' + _l('https://www.kaspersky.com/'), True),
+    (r'ZeroBEC', 'kompani e sigurisë së email-it' + _l('https://zerobec.com/'), True),
+    (r'Meta', 'kompania që zotëron Facebook, Instagram dhe WhatsApp' + _l('https://about.meta.com/'), True),
+    (r'Adobe Sign', 'shërbimi i Adobe për nënshkrimin e dokumenteve online', True),
+    (r'Adobe', 'kompani amerikane e programeve për dokumente dhe foto' + _l('https://www.adobe.com/'), True),
+    (r'FireEye', 'kompani amerikane e sigurisë kibernetike', True),
+    (r'Bloomberg Businessweek', 'revistë ekonomike amerikane', True),
+    (r'MySpace', 'rrjeti social më i njohur para Facebook-ut', True),
+    (r'Outlook', 'programi i email-it i Microsoft-it', True),
+    (r'urlscan', 'shërbim online që kontrollon nëse një faqe interneti është e rrezikshme' + _l('https://urlscan.io/'), True),
+    (r'Help Net Security', 'faqe lajmesh për sigurinë kibernetike' + _l('https://www.helpnetsecurity.com/'), True),
+    (r'ARPANET', 'rrjeti ushtarak amerikan nga i cili lindi interneti', True),
+    (r'Konami', 'kompani japoneze e lojërave video' + _l('https://www.konami.com/'), True),
+    (r'Wizz Air', 'kompani ajrore me bileta të lira' + _l('https://wizzair.com/'), True),
+    (r'Ruhr University Bochum', 'universitet në Gjermani', True),
+    (r'Max Planck Institute', 'institut gjerman i kërkimeve shkencore', True),
+    (r'Digital Equipment Corporation', 'kompani amerikane kompjuterash, e njohur si DEC', True),
+    (r'DECSYSTEM-20', 'kompjuter i madh i kompanisë DEC', True),
+    (r'WOPR', 'kompjuteri ushtarak i filmit', True),
+    (r'NSDD-145', 'urdhër i presidentit amerikan për sigurinë e kompjuterëve', True),
+    (r'VirusBlokAda', 'kompani antivirusi nga Bjellorusia', True),
+    (r'Siemens', 'kompani gjermane që prodhon pajisje industriale' + _l('https://www.siemens.com/'), True),
+    (r'Sony', 'kompani japoneze elektronike, prodhuesi i PlayStation' + _l('https://www.sony.com/'), True),
+    (r'PlayStation Network', 'shërbimi online i lojërave të Sony-t', True),
+    (r'OpenSSL', 'program falas që kodon lidhjet e sigurta të shumë faqeve të internetit', True),
+    (r'Dyn', 'kompani amerikane që ndihmonte shfletuesit të gjenin adresat e faqeve', True),
+    (r'Target', 'zinxhir i madh dyqanesh në SHBA', True),
+    (r'Carnegie Mellon', 'universitet amerikan i njohur për informatikën', True),
+    # --- persona ---
+    (r'Grace Hopper', 'shkencëtare kompjuterike e Marinës amerikane', True),
+    (r'Nevil Maskelyne', 'magjistar dhe shpikës britanik', True),
+    (r'Gary Thuerk', 'punonjës marketingu i kompanisë DEC', True),
+    (r'Ronald Reagan', 'presidenti i SHBA-së në vitet 1981–1989', True),
+    (r'Robert Tappan Morris', 'student amerikan i informatikës, sot profesor në MIT', True),
+    (r'Sergey Ulasen', 'studiues bjellorus i antiviruseve', True),
+    (r'Brian Krebs', 'gazetar amerikan i sigurisë kibernetike' + _l('https://krebsonsecurity.com/'), True),
+    (r'Amjad Farooq Alvi', 'programues pakistanez që, bashkë me vëllanë Basit, krijoi virusin Brain', True),
+    (r'Jim Reid', 'drejtues i studimeve makroekonomike në Deutsche Bank', True),
+    (r'Samy Kamkar', 'programues amerikan, sot studiues i njohur i sigurisë', True),
+    (r'Guglielmo Marconi', 'shpikësi italian i radios', True),
+    (r'Peter Steiner', 'karikaturist amerikan', True),
+    (r'Yevgeniy Nikulin', 'hacker rus', True),
+    (r'Ray Tomlinson', 'inxhinieri amerikan që shpiku email-in', True),
+    (r'Bob Thomas', 'inxhinier amerikan i kompanisë BBN', True),
+]
+
+_SUFIKS = r'(?:-[a-zëç]+)?'  # p.sh. VPN-ja, Meta-s, PIN-in
+_REGEX = [(re.compile(r'(?<![\w\-«])(' + p + _SUFIKS + r')(?![\w])'), s, z) for p, s, z in FJALORI]
+_KAPERCE = {'a', 'h1', 'h2', 'h3', 'h4', 'title', 'script', 'style', 'button', 'label', 'code', 'kbd',
+            'figcaption', 'nav', 'header', 'footer', 'em', 'i', 'option', 'textarea', 'svg', 'time'}
+_SHPJEGUAR = re.compile(r'^(?:\s*</(?:strong|b)>)?\s*\(<em>')
+
+def _ne_tekst(tekst, pas, ne_strong=False):
+    """Shton shpjegimet në një copë teksti. `pas` është HTML-ja që vjen pas tekstit.
+    Kthen (teksti, shpjegimi_per_pas_strong)."""
+    pezull = ''
+    for rx, shp, zev in _REGEX:
+        rez, poz = [], 0
+        for m in rx.finditer(tekst):
+            fundi = m.end()
+            if _SHPJEGUAR.match(tekst[fundi:] + pas):
+                continue
+            rez.append(tekst[poz:fundi]); poz = fundi
+            if ne_strong and fundi == len(tekst):
+                if not _SHPJEGUAR.match(pas): pezull = f' (<em>{shp}</em>)'
+            else:
+                rez.append(f' (<em>{shp}</em>)')
+        rez.append(tekst[poz:]); tekst = ''.join(rez)
+    return tekst, pezull
+
+_BOSH = {'br', 'img', 'input', 'meta', 'link', 'hr', 'source', 'use', 'path', 'wbr'}
+
+_PERJASHTO = re.compile(r'id="kuizi"|class="[^"]*(?:meta|shtegu|burim|kredi|etiket|kod-etikete)[^"]*"')
+
+def shpjego(faqja, fillimi='<main', fundi='</main>'):
+    """Shton shpjegimet e fjalorit në tekstin brenda <main>, jashtë etiketave dhe elementeve të kapërcyera."""
+    i = faqja.find(fillimi); j = faqja.rfind(fundi)
+    if i < 0 or j < 0: return faqja
+    pjesa = faqja[i:j]
+    for p, _, zev in FJALORI:  # hiq shpjegimet e vjetra të termave që kanë formë të re të përbashkët
+        if zev:
+            pjesa = re.sub(r'(?<![\w\-«])(' + p + _SUFIKS + r')\s*\(<em>(?:(?!</em>).)*</em>\)', r'\1', pjesa, flags=re.S)
+    copat = re.split(r'(<[^>]+>)', pjesa)
+    stiva, dalja, pezull = [], [], ''
+    for k, c in enumerate(copat):
+        if c.startswith('<'):
+            m = re.match(r'<\s*(/?)\s*([a-zA-Z0-9]+)', c)
+            dalja.append(c)
+            if not m: continue
+            emri = m.group(2).lower()
+            if m.group(1):
+                if any(e == emri for e, _ in stiva):
+                    while stiva and stiva.pop()[0] != emri: pass
+                if emri in ('strong', 'b') and pezull:
+                    dalja.append(pezull); pezull = ''
+            elif not c.endswith('/>') and emri not in _BOSH:
+                stiva.append((emri, bool(_PERJASHTO.search(c))))
+        else:
+            if not c.strip() or any(e in _KAPERCE or x for e, x in stiva):
+                dalja.append(c); continue
+            pas = ''.join(copat[k+1:k+4])
+            ne_strong = bool(stiva) and stiva[-1][0] in ('strong', 'b')
+            t, pz = _ne_tekst(c, pas, ne_strong)
+            dalja.append(t); pezull = pz or pezull
+    return faqja[:i] + ''.join(dalja) + faqja[j:]
