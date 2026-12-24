@@ -28,6 +28,12 @@ FJALORI = [
     (r'iOS(?: \d+(?:\.\d+)*)?', 'sistemi operativ i iPhone-it', True),
     (r'Harvard Mark II', 'një nga kompjuterët e parë, i ndërtuar në Universitetin e Harvardit në SHBA', True),
     (r'IBM PC', 'IBM Personal Computer: kompjuteri personal i kompanisë amerikane IBM', True),
+    (r'[Kk]it(?:-i|-in|et)? (?:phishing|vishing)', 'paketë e gatshme me faqe false dhe mjete për të mashtruar njerëzit', True),
+    (r'[Vv]ishing', 'mashtrim me telefonatë: hacker-at ju telefonojnë dhe hiqen si bankë, polici ose kompani e njohur', True),
+    (r'[Ss]mishing', 'mashtrim me SMS: mesazh që ju çon te një faqe false', True),
+    (r'[Pp]hishing', 'mashtrim me mesazhe ose faqe false për t\'ju vjedhur fjalëkalimet dhe të dhënat', True),
+    (r'[Mm]alware', 'program i dëmshëm', True),
+    (r'[Ss]pam', 'mesazhe të padëshiruara', True),
     (r'[Pp]asskeys?', 'çelësat pa fjalëkalim: hyni me gjurmën e gishtit, me fytyrën ose me kodin e telefonit, pa shkruar fjalëkalim', True),
     (r'worm', 'krimb kompjuterik: program që përhapet vetë nga një kompjuter te tjetri. Emri vjen nga romani «The Shockwave Rider» i John Brunner (1975), ku një program i tillë quhej «krimb», sepse lëviz vetë nëpër rrjet si krimbi', True),
     # --- institucione ---
@@ -102,15 +108,16 @@ FJALORI = [
 
 _SUFIKS = r'(?:-[a-zëç]+)?'  # p.sh. VPN-ja, Meta-s, PIN-in
 _REGEX = [(re.compile(r'(?<![\w\-«])(' + p + _SUFIKS + r')(?![\w])'), s, z) for p, s, z in FJALORI]
-_KAPERCE = {'a', 'h1', 'h2', 'h3', 'h4', 'title', 'script', 'style', 'button', 'label', 'code', 'kbd',
-            'figcaption', 'nav', 'header', 'footer', 'em', 'i', 'option', 'textarea', 'svg', 'time'}
+_KAPERCE = {'h1', 'h2', 'h3', 'h4', 'title', 'script', 'style', 'button', 'label', 'code', 'kbd',
+            'figcaption', 'nav', 'footer', 'em', 'i', 'option', 'textarea', 'svg', 'time'}
 _SHPJEGUAR = re.compile(r'^(?:\s*</(?:strong|b)>)?\s*\(<em>')
 
-def _ne_tekst(tekst, pas, ne_strong=False):
+def _ne_tekst(tekst, pas, ne_strong=False, pa_link=False):
     """Shton shpjegimet në një copë teksti. `pas` është HTML-ja që vjen pas tekstit.
     Kthen (teksti, shpjegimi_per_pas_strong)."""
     pezull = ''
     for rx, shp, zev in _REGEX:
+        if pa_link: shp = re.sub(r' · <a .*?</a>', '', shp)  # brenda një lidhjeje nuk fusim lidhje tjetër
         rez, poz = [], 0
         for m in rx.finditer(tekst):
             fundi = m.end()
@@ -156,6 +163,6 @@ def shpjego(faqja, fillimi='<main', fundi='</main>'):
                 dalja.append(c); continue
             pas = ''.join(copat[k+1:k+4])
             ne_strong = bool(stiva) and stiva[-1][0] in ('strong', 'b')
-            t, pz = _ne_tekst(c, pas, ne_strong)
+            t, pz = _ne_tekst(c, pas, ne_strong, any(e == 'a' for e, _ in stiva))
             dalja.append(t); pezull = pz or pezull
     return faqja[:i] + ''.join(dalja) + faqja[j:]
