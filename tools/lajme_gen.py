@@ -6,6 +6,31 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='whatsapp-kodim-post-kuantik-bisedat', foto='whatsapp-post-kuantike.jpg', kredi=None,
+ shkurt=['WhatsApp ka nisur të shtojë mbrojtjen post-kuantike (<em>kodim që i reziston edhe kompjuterëve kuantikë të së ardhmes</em>) te bisedat një me një, në telefon dhe në web.','Ndryshimi bëhet automatikisht: nuk ka asnjë cilësim për të ndezur. Pjesë të tjera të shërbimit vijnë në gjysmën e parë të 2027-s.','Qëllimi: që mesazhet që dikush mund t\'i ruajë sot, të mos lexohen dot pas disa vitesh me kompjuterë më të fuqishëm.'], etiketa='WHATSAPP', shtegu='WhatsApp',
+ data_iso='2026-12-23', data_burimit='23 dhjetor 2026', publikuar='24 dhjetor 2026',
+ titulli='WhatsApp nis mbrojtjen post-kuantike për bisedat një me një',
+ titulli_kartes='WhatsApp forcon kodimin e bisedave për të ardhmen',
+ pershkrimi='Meta njoftoi se WhatsApp ka nisur të shtojë mbrojtje post-kuantike te kodimi end-to-end i bisedave një me një. Ja çfarë do të thotë për ju.',
+ hyrja='Meta njoftoi se <strong>WhatsApp</strong> ka nisur të shtojë <strong>mbrojtjen post-kuantike</strong> (<em>kodim që i reziston edhe kompjuterëve kuantikë të së ardhmes</em>) te end-to-end encryption (<em>kodimi nga skaji në skaj</em>) i bisedave një me një, në telefon dhe në web. Ky është një lajm i mirë: ju nuk keni nevojë të bëni asgjë.',
+ burimi=dict(emri='The Hacker News', titulli='WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats', autori='Swati Khandelwal', url='https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html',
+   tjeter=('Meta Engineering: migrimi drejt kriptografisë post-kuantike', 'https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Që nga prilli 2016, mesazhet në WhatsApp janë të koduara end-to-end (<em>nga skaji në skaj</em>): vetëm ju dhe personi me të cilin flisni mund t\'i lexoni. Tani Meta po i shton këtij kodimi një shtresë të dytë, «hibride», që është ndërtuar për t\'u rezistuar edhe kompjuterëve kuantikë.</p>
+<ul>
+<li><strong>Tani:</strong> bisedat një me një, në telefon dhe në web.</li>
+<li><strong>Më vonë:</strong> sipas Meta, pjesë të tjera të shërbimit dhe platforma të tjera vijnë në gjysmën e parë të 2027-s.</li>
+<li><strong>Për ju:</strong> nuk ka asnjë cilësim për të ndezur. Meta nuk ka thënë ende sa biseda e kanë marrë tashmë këtë mbrojtje, as si mund ta kontrolloni për një bisedë të caktuar.</li>
+</ul>
+
+<h2>Pse ka rëndësi</h2>
+<p>Ekspertët paralajmërojnë për rrezikun «harvest now, decrypt later» (<em>mblidh tani, zbërtheje më vonë</em>): dikush mund t\'i ruajë sot mesazhet e koduara dhe t\'i zbërthejë pas disa vitesh, kur kompjuterët kuantikë të jenë mjaft të fuqishëm. Mbrojtja e re synon që kjo të mos ndodhë. Meta thotë se do ta përfundojë kalimin në kriptografinë post-kuantike në të gjitha shërbimet e saj deri në fund të 2027-s.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> kodimi mbron mesazhet gjatë rrugës, por jo telefonin tuaj. Nëse dikush merr llogarinë tuaj me një kod verifikimi të vjedhur, ai i lexon mesazhet njësoj si ju.</p>
+''',
+ veprimi=['Mbani WhatsApp-in të përditësuar nga Google Play ose App Store.', 'Ndizni Two-step verification (<em>verifikimin me dy hapa</em>) te Settings (<em>Cilësimet</em>) › Account (<em>Llogaria</em>).', 'Mos ia jepni askujt kodin me gjashtë shifra që ju vjen me SMS nga WhatsApp, edhe nëse jua kërkon një «mik».', 'Vendosni një kod ose gjurmë gishti për të hapur telefonin.'],
+),
+dict(
  slug='demon-cookies-phishing-microsoft-365-mfa', foto='demon-cookies-microsoft365.jpg', kredi=None,
  shkurt=['Një kit i ri phishing (<em>mjet për vjedhje të dhënash me faqe false</em>), i quajtur Demon Cookies, merr llogaritë e Microsoft 365 edhe kur ato kanë MFA (<em>verifikim me shumë hapa</em>).','Mashtrimi nis me një email false «Adobe Sign» për një marrëveshje financimi dhe të çon te një faqe hyrjeje që duket si e Microsoft-it.','Për bizneset: kontrolloni gjithmonë adresën e faqes para se të vendosni fjalëkalimin, dhe kaloni te passkeys (<em>çelësat pa fjalëkalim</em>) aty ku mundeni.'], etiketa='PHISHING', shtegu='Bizneset',
  data_iso='2026-12-22', data_burimit='22 dhjetor 2026', publikuar='23 dhjetor 2026',

@@ -134,6 +134,17 @@ const SKENAT = {
     <g transform="translate(520,150)"><rect width="130" height="160" rx="12" fill="#0d1a36" stroke="#2b4677" stroke-width="3"/><rect x="18" y="22" width="94" height="14" rx="4" fill="#2b4677"/><rect x="18" y="50" width="94" height="14" rx="4" fill="#2b4677"/><text x="65" y="125" text-anchor="middle" font-family="Anton" font-size="40" fill="#ff3d5a">DOWN</text></g>
   </svg>
   <div class="anash"><p class="viti">2016</p><p class="tit">Mirai</p><p class="nen">kamera dhe router-a me fjalëkalimin e fabrikës</p></div>`,
+  '2005': `
+  <div class="msp">
+    <div class="prof"><p class="pn">MySpace · Profili im</p><p class="ph">«but most of all, samy is my hero»</p><p class="pf">+1 kërkesë miqësie nga Samy</p></div>
+    <div class="nr"><b>1 milion</b> profile në <b>20</b> orë</div>
+  </div>
+  <div class="anash"><p class="viti">2005</p><p class="tit">Samy</p><p class="nen">krimbi më i shpejtë në MySpace</p></div>`,
+  'lajme/whatsapp-post-kuantike': `
+  <div class="wpq">
+    <div class="wc"><p class="wh">🔒 Mesazhet janë të koduara end-to-end</p><div class="bub">Takohemi nesër në 10?</div><div class="bub b2">Po, dakord 👍</div><p class="wk">+ mbrojtje post-kuantike</p></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:100px">WhatsApp</p><p class="tit">kodim për epokën kuantike</p><p class="nen">bisedat 1-me-1 · automatikisht</p></div>`,
   '2008': `
   <div class="cfk">
     <div class="win"><p class="wt">Windows Update</p><p>MS08-067 · 23 tetor 2008</p><div class="btn">Instalo tani</div><p class="mv">«Më vonë…»</p></div>
@@ -326,6 +337,15 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .ad{background:#fff;color:#222}.ad .at{color:#d7262e;font-weight:700;font-size:26px}.ad .ab{margin-top:12px;background:#d7262e;color:#fff;border-radius:10px;padding:10px 16px;display:inline-block;font-weight:700}
 .arr{color:#00e85e;font-size:40px;font-weight:700}
 .ms{background:#081226;border:3px solid #ff3d5a;color:#dfe8ff}.ms .mt{font-weight:700;font-size:26px}.ms .mu{font-family:'JetBrains Mono';color:#ff9aaa;margin:6px 0}.ms .mk{color:#ffb020;font-weight:600}
+
+.msp{width:600px;display:flex;flex-direction:column;gap:22px}
+.prof{background:#eef3ff;border-radius:16px;padding:24px 28px;font-family:Montserrat;color:#1b2a44;font-size:24px;box-shadow:0 10px 30px #0006}
+.prof .pn{font-weight:700;color:#003399;font-size:26px}.prof .ph{font-style:italic;color:#c62b3c;font-weight:700;margin:12px 0}.prof .pf{color:#3a4a66}
+.wpq{width:600px;display:flex;justify-content:center}
+.wc{width:460px;background:#0b141a;border:3px solid #25d366;border-radius:20px;padding:24px;font-family:Montserrat}
+.wc .wh{color:#ffd279;font-size:18px;text-align:center;background:#182229;border-radius:10px;padding:8px;margin-bottom:16px}
+.bub{background:#202c33;color:#e9edef;border-radius:12px;padding:12px 16px;font-size:24px;width:fit-content;margin-bottom:10px}.bub.b2{background:#005c4b;margin-left:auto}
+.wc .wk{color:#25d366;font-weight:700;font-size:22px;text-align:center;margin-top:12px}
 `;
 
 (async () => {
