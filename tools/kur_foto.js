@@ -9,6 +9,19 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/darksword-faqe-lajmesh': `
+  <div class="ios">
+    <div class="tel3"><p class="ih">Safari · faqe lajmesh</p><p class="iu">Lajmet e ditës</p><div class="ikon">📰</div><p class="iv">iOS 18.7.2</p><p class="id">version i vjetër, i rrezikuar</p><div class="ib">Përditësoni</div></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:92px">DarkSword</p><p class="tit">9 faqe lajmesh të infektuara</p><p class="nen">iPhone pa përditësim</p></div>`,
+  '2020': `
+  <div class="twc">
+    <div class="twk"><div class="twa"></div><div><p class="twn">Llogari e famshme ✔</p><p class="twu">15 korrik 2020</p></div></div>
+    <p class="twt">Dërgoni <b>bitcoin</b> në këtë adresë dhe <b>ua kthejmë dyfish</b>!</p>
+    <p class="twad">bc1q…xyz</p>
+    <p class="tww">⚠️ mesazh i hacker-ave</p>
+  </div>
+  <div class="anash"><p class="viti">2020</p><p class="tit">Twitter</p><p class="nen">130 llogari të marra</p></div>`,
   '1947': `
   <div class="leter">
     <div class="rr"><b>1545</b> Relay #70 Panel F</div>
@@ -346,6 +359,11 @@ body{width:1200px;height:630px;overflow:hidden;background:linear-gradient(135deg
 .wc .wh{color:#ffd279;font-size:18px;text-align:center;background:#182229;border-radius:10px;padding:8px;margin-bottom:16px}
 .bub{background:#202c33;color:#e9edef;border-radius:12px;padding:12px 16px;font-size:24px;width:fit-content;margin-bottom:10px}.bub.b2{background:#005c4b;margin-left:auto}
 .wc .wk{color:#25d366;font-weight:700;font-size:22px;text-align:center;margin-top:12px}
+.twc{width:560px;background:#fff;color:#0f1419;border-radius:24px;padding:34px 36px;font-family:Montserrat;box-shadow:0 10px 30px #0007}
+.twk{display:flex;gap:16px;align-items:center}.twa{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#00a5af,#0076e9)}
+.twn{font-weight:700;font-size:24px;margin:0}.twu{color:#536471;font-size:18px;margin:4px 0 0}
+.twt{font-size:32px;line-height:1.35;margin:24px 0 14px}.twad{font-family:'JetBrains Mono';color:#1d9bf0;font-size:24px;margin:0}
+.tww{margin:22px 0 0;color:#d4183d;font-weight:700;font-size:22px}
 `;
 
 (async () => {

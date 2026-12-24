@@ -7,6 +7,34 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='darksword-faqe-lajmesh-iphone', foto='darksword-faqe-lajmesh.jpg', kredi=None,
+ shkurt=['Hacker-at fshehën kod të dëmshëm në nëntë faqe lajmesh në Emiratet e Bashkuara Arabe, Turqi, Argjentinë, Venezuelë, Nigeri dhe Gjeorgji, mes tyre Khaleej Times.','Mjaftonte të hapje faqen në Safari me një iPhone me iOS 18.7.2 ose më të vjetër: pa asnjë klikim, programi merrte fjalëkalimet, mesazhet, fotot e fshehura dhe portofolat kripto.','Apple i ka rregulluar këto dobësi. Përditësoni iPhone-in në versionin më të ri dhe ndizni përditësimet automatike.'], etiketa='IPHONE', shtegu='iPhone',
+ data_iso='2026-12-23', data_burimit='23 dhjetor 2026', publikuar='24 dhjetor 2026',
+ titulli='Faqe lajmesh të infektuara vidhnin fjalëkalimet dhe mesazhet e iPhone-ëve të papërditësuar',
+ titulli_kartes='Mjaftonte të lexoje lajmet: sulm ndaj iPhone-ëve të vjetër',
+ pershkrimi='Hacker-at fshehën kodin DarkSword në nëntë faqe lajmesh. Në iPhone-ët me iOS të vjetër, vetëm hapja e faqes mjaftonte për t\'u vjedhur fjalëkalimet, mesazhet dhe portofolat kripto. Ja si mbroheni.',
+ hyrja='Studiuesit e kompanisë <strong>iVerify</strong> zbuluan se hacker-at (<em>mashtruesit online</em>) kishin fshehur kod të dëmshëm në <strong>nëntë faqe lajmesh</strong> në gjashtë vende. Kush i hapte këto faqe me <strong>Safari në një iPhone me iOS 18.7.2 ose më të vjetër</strong>, mund të humbiste fjalëkalimet, mesazhet dhe portofolat kripto, <strong>pa klikuar asgjë</strong>. Apple i ka rregulluar dobësitë, ndaj mbrojtja është e thjeshtë: përditësimi.',
+ burimi=dict(emri='The Hacker News', titulli='Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html',
+   tjeter=('iVerify: raporti origjinal i studiuesve', 'https://www.iverify.com/blog/ios-exploit-kits-global-news-sites')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Hacker-at futën një dritare të padukshme në faqet e nëntë mediave në Emiratet e Bashkuara Arabe, Turqi, Argjentinë, Venezuelë, Nigeri dhe Gjeorgji. Te Khaleej Times, të gjithë 37 skedarët JavaScript (<em>kodi që i bën faqet interaktive</em>) të faqes e mbanin këtë dritare nga 28 nëntori deri më 10 dhjetor 2026. Te tetë faqet e tjera kodi u pa për herë të parë nga 2 deri më 7 dhjetor. Më 12 dhjetor ai ishte hequr nga të gjitha faqet.</p>
+<p>Dritarja kontrollonte versionin e iPhone-it të vizitorit. Telefonave me iOS 18.4 deri në 18.7.2 u dërgonte <strong>DarkSword</strong>, një exploit chain (<em>varg sulmesh që shfrytëzojnë disa dobësi njëra pas tjetrës</em>), që më parë ishte parë në sulme spiunazhi. Telefonave me iOS 13 deri në 17.2.1 u dërgonte një tjetër, të quajtur <strong>Coruna</strong>. iPhone-ët me iOS 26 ose më të ri nuk merrnin asgjë.</p>
+<p>Programi që instalohej merrte, ndër të tjera:</p>
+<ul>
+<li>fjalëkalimet e ruajtura në iCloud Keychain (<em>vendin ku iPhone ruan fjalëkalimet</em>) dhe fjalëkalimet e Wi-Fi;</li>
+<li>mesazhet e SMS, iMessage, WhatsApp dhe Telegram, email-et, shënimet, kontaktet dhe listën e telefonatave;</li>
+<li>vendndodhjet, historinë e Safari-t, skedarët në iCloud Drive dhe fotot e fshehura;</li>
+<li>të dhënat e portofolave të kriptomonedhave.</li>
+</ul>
+
+<h2>Kë prek</h2>
+<p>Rrezikohen vetëm iPhone-ët me versione të vjetra të iOS që i hapnin këto faqe me Safari. Sipas burimit, të gjitha infektimet e zbuluara deri tani kanë qenë në iOS 18.7.2 ose më të vjetër. Në Chrome dhe brenda aplikacioneve si Facebook e Instagram sulmi nuk mbaronte, por faqja i kërkonte vizitorit ta hapte në Safari. Faqet e përmendura nuk janë shqiptare, por e njëjta mënyrë mund të përdoret në çdo faqe.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> nëse një faqe ju shkruan «kjo faqe funksionon më mirë në Safari» dhe ju kërkon ta rihapni, mos e bëni. Faqet e zakonshme nuk kanë nevojë për këtë.</p>
+''',
+ veprimi=['Hapni Settings (<em>Cilësimet</em>) › General (<em>Të përgjithshme</em>) › Software Update (<em>Përditësimi i programit</em>) dhe instaloni versionin më të ri të iOS.', 'Ndizni Automatic Updates (<em>përditësimet automatike</em>), që telefoni të përditësohet vetë.', 'Nëse iPhone-i juaj nuk merr më përditësime, mos e përdorni për bankën, portofolat kripto ose email-in e punës.', 'Gazetarët, aktivistët dhe kushdo që mund të jetë objektiv i veçantë le të ndezin Lockdown Mode (<em>Modaliteti i bllokimit</em>) te Settings (<em>Cilësimet</em>) › Privacy &amp; Security (<em>Privatësia dhe siguria</em>).', 'Ndihmoni prindërit dhe të afërmit e moshuar të përditësojnë telefonin.'],
+),
+dict(
  slug='whatsapp-kodim-post-kuantik-bisedat', foto='whatsapp-post-kuantike.jpg', kredi=None,
  shkurt=['WhatsApp ka nisur të shtojë mbrojtjen post-kuantike (<em>kodim që i reziston edhe kompjuterëve kuantikë të së ardhmes</em>) te bisedat një me një, në telefon dhe në web.','Ndryshimi bëhet automatikisht: nuk ka asnjë cilësim për të ndezur. Pjesë të tjera të shërbimit vijnë në gjysmën e parë të 2027-s.','Qëllimi: që mesazhet që dikush mund t\'i ruajë sot, të mos lexohen dot pas disa vitesh me kompjuterë më të fuqishëm.'], etiketa='WHATSAPP', shtegu='WhatsApp',
  data_iso='2026-12-23', data_burimit='23 dhjetor 2026', publikuar='24 dhjetor 2026',
