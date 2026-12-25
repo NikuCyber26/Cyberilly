@@ -7,6 +7,34 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='kfc-japan-rrjedhje-te-dhenash', foto='kfc-japan-rrjedhje.jpg', kredi=None,
+ shkurt=['KFC Japan njofton se dikush hyri më 18 dhjetor në një shërbim të jashtëm që kompania përdor për analizën e të dhënave, dhe nxori të dhëna të klientëve.','Mund të jenë prekur deri në 17,45 milionë anëtarë të aplikacionit: emri, numri i telefonit, data e lindjes, për disa edhe email-i dhe numrat e kartave të parapaguara me PIN-in e tyre.','Pas rrjedhjeve të tilla vijnë telefonata, SMS dhe email-e false. Asnjë kompani nuk ju kërkon PIN-in, fjalëkalimin ose kartën me telefon a me mesazh.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ data_iso='2026-12-24', data_burimit='24 dhjetor 2026', publikuar='25 dhjetor 2026',
+ titulli='Rrjedhje te KFC Japan: mund të jenë prekur të dhënat e 17,45 milionë anëtarëve të aplikacionit',
+ titulli_kartes='KFC Japan: 17,45 milionë anëtarë nën hetim pas një rrjedhjeje',
+ pershkrimi='KFC Japan njofton se dikush hyri në një shërbim të jashtëm analize dhe nxori të dhëna klientësh. Ja çfarë mund të jetë marrë dhe si t\'i dalloni mashtrimet që vijnë pas.',
+ hyrja='<strong>KFC Japan</strong> njofton se më <strong>18 dhjetor 2026</strong> dikush hyri pa leje në një shërbim në cloud (<em>shërbim në internet, në serverët e një kompanie tjetër</em>) që një furnitor i saj përdor për analizën e të dhënave. Kompania po heton nëse janë prekur të dhënat e deri në <strong>17,45 milionë anëtarëve</strong> të aplikacionit. Ky lajm vjen nga Japonia, por mësimi vlen kudo: pas çdo rrjedhjeje vijnë mesazhet e rreme.',
+ burimi=dict(emri='Security Affairs', titulli='KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users', autori='Pierluigi Paganini', url='https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html',
+   tjeter=('KFC Japan: njoftimi zyrtar (japonisht)', 'https://japan.kfc.co.jp/news_release/8208')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Hyrja ndodhi më 18 dhjetor, te një shërbim analize i një furnitori të jashtëm, jo te sistemet e vetë KFC-së. Të nesërmen kompania zbuloi se ishin nxjerrë të dhëna klientësh. KFC Japan e mbylli rrugën e hyrjes bashkë me kompaninë e cloud-it, pezulloi disa funksione të kartave të saj të parapaguara për shkak të rrezikut të mashtrimit dhe njoftoi autoritetin japonez për mbrojtjen e të dhënave personale.</p>
+<p>Mund të jenë marrë:</p>
+<ul>
+<li>numri i anëtarësisë, emri, numri i telefonit dhe data e lindjes;</li>
+<li>për disa klientë, adresa e email-it;</li>
+<li>numrat e kartave të parapaguara të KFC-së dhe PIN-et e tyre;</li>
+<li>identifikuesit e llogarive të lidhura me shërbime të tjera, si Ponta dhe V Member.</li>
+</ul>
+<p>Sipas kompanisë, të dhënat e kartave bankare nuk janë prekur, sepse KFC nuk i ruan. Aplikacioni hyn me kod në email dhe nuk ruan fjalëkalime.</p>
+
+<h2>Kë prek</h2>
+<p>Deri në 17,45 milionë anëtarë të aplikacionit të KFC-së në Japoni. Ky është numri që po hetohet, jo numri i konfirmuar i të prekurve. Shqiptarët që jetojnë ose kanë qenë në Japoni dhe e kanë përdorur aplikacionin le të tregohen të kujdesshëm.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> me emrin, telefonin dhe datën e lindjes tuaj, një mesazh mashtrimi duket shumë më i besueshëm. Nëse dikush ju telefonon «nga KFC» ose nga çdo kompani tjetër dhe ju kërkon PIN-in, fjalëkalimin ose kartën, mbylleni.</p>
+''',
+ veprimi=['Mos jepni kurrë PIN-in, fjalëkalimin ose të dhënat e kartës me telefon, SMS ose email, kushdo qoftë ai që ju i kërkon.', 'Mos hapni lidhje dhe attachment-e (<em>bashkëngjitje</em>) në mesazhe që flasin për rrjedhjen ose për «rimbursim».', 'Nëse përdorni aplikacionin, kontrolloni kartën e parapaguar dhe llogaritë e lidhura për lëvizje që nuk i njihni.', 'Nëse shihni diçka të dyshimtë, kontaktoni kompaninë vetë, nga aplikacioni ose nga faqja zyrtare.'],
+),
+dict(
  slug='darksword-faqe-lajmesh-iphone', foto='darksword-faqe-lajmesh.jpg', kredi=None,
  shkurt=['Hacker-at fshehën kod të dëmshëm në nëntë faqe lajmesh në Emiratet e Bashkuara Arabe, Turqi, Argjentinë, Venezuelë, Nigeri dhe Gjeorgji, mes tyre Khaleej Times.','Mjaftonte të hapje faqen në Safari me një iPhone me iOS 18.7.2 ose më të vjetër: pa asnjë klikim, programi merrte fjalëkalimet, mesazhet, fotot e fshehura dhe portofolat kripto.','Apple i ka rregulluar këto dobësi. Përditësoni iPhone-in në versionin më të ri dhe ndizni përditësimet automatike.'], etiketa='IPHONE', shtegu='iPhone',
  data_iso='2026-12-23', data_burimit='23 dhjetor 2026', publikuar='24 dhjetor 2026',

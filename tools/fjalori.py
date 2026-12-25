@@ -97,6 +97,12 @@ FJALORI = [
     (r'Twitter', 'rrjeti social që sot quhet X', True),
     (r'[Bb]itcoin', 'kriptomonedha më e njohur: para digjitale pa bankë', True),
     (r'[Kk]redencial(?:et|eve|e)', 'emri i përdoruesit dhe fjalëkalimi për të hyrë në një sistem', True),
+    (r'KFC Japan', 'dega japoneze e zinxhirit të restoranteve KFC' + _l('https://japan.kfc.co.jp/'), True),
+    (r'Ponta', 'program japonez pikësh besnikërie për blerjet', True),
+    (r'V Member', 'program japonez anëtarësie dhe pikësh', True),
+    (r'Zimperium', 'kompani amerikane që mbron telefonat e bizneseve' + _l('https://www.zimperium.com/'), True),
+    (r'Colonial Pipeline', 'kompania amerikane që drejton tubacionin më të madh të karburantit në SHBA', True),
+    (r'Security Affairs', 'faqe lajmesh për sigurinë kibernetike', True),
     # --- persona ---
     (r'Barack Obam(?:a|ës|ën)', 'presidenti i SHBA-së në vitet 2009–2017', True),
     (r'Joe Biden', 'në atë kohë kandidat për president të SHBA-së, president në vitet 2021–2025', True),

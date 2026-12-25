@@ -9,6 +9,19 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/kfc-japan-rrjedhje': `
+  <div class="ios">
+    <div class="tel3"><p class="ih">SMS · i panjohur</p><p class="iu">«KFC: verifikoni llogarinë»</p><div class="ikon">📱</div><p class="iv">Dërgoni kodin PIN</p><p class="id">kompanitë nuk e kërkojnë kurrë</p><div class="ib" style="background:#d4183d">Mos u përgjigjni</div></div>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">17,45 mln</p><p class="tit">KFC Japan</p><p class="nen">anëtarë nën hetim</p></div>`,
+  '2021': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:110px;margin:0">⛽</p>
+    <p class="twt" style="margin:10px 0"><b>Nuk ka karburant</b></p>
+    <p class="twu" style="font-size:22px">VPN e vjetër · pa verifikim me dy hapa</p>
+    <p class="tww">75 bitcoin ≈ 4,4 milionë $</p>
+  </div>
+  <div class="anash"><p class="viti">2021</p><p class="tit">Colonial Pipeline</p><p class="nen">një fjalëkalim i vjetër</p></div>`,
   'lajme/darksword-faqe-lajmesh': `
   <div class="ios">
     <div class="tel3"><p class="ih">Safari · faqe lajmesh</p><p class="iu">Lajmet e ditës</p><div class="ikon">📰</div><p class="iv">iOS 18.7.2</p><p class="id">version i vjetër, i rrezikuar</p><div class="ib">Përditësoni</div></div>
