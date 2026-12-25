@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/ftesa-krishtlindjesh-screenconnect': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🎄✉️</p>
+    <p class="twt" style="margin:8px 0">Ju jeni të ftuar në<br><b>darkën e Krishtlindjeve!</b></p>
+    <p class="twad">ScreenConnect.ClientSetup.exe</p>
+    <p class="tww">⚠️ ftesë që kërkon instalim = mashtrim</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">Ftesa false</p><p class="tit">Krishtlindje</p><p class="nen">kontroll i kompjuterit nga larg</p></div>`,
+  '2015': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:110px;margin:0">🚙</p>
+    <p class="twt" style="margin:10px 0"><b>Frenat · timoni · gazi</b></p>
+    <p class="twu" style="font-size:22px">të kontrolluara nga larg, përmes internetit</p>
+    <p class="tww">Uconnect · 1,4 milionë makina</p>
+  </div>
+  <div class="anash"><p class="viti">2015</p><p class="tit">Jeep Cherokee</p><p class="nen">makina është kompjuter</p></div>`,
   'lajme/kfc-japan-rrjedhje': `
   <div class="ios">
     <div class="tel3"><p class="ih">SMS · i panjohur</p><p class="iu">«KFC: verifikoni llogarinë»</p><div class="ikon">📱</div><p class="iv">Dërgoni kodin PIN</p><p class="id">kompanitë nuk e kërkojnë kurrë</p><div class="ib" style="background:#d4183d">Mos u përgjigjni</div></div>

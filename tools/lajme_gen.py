@@ -7,6 +7,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='ftesa-krishtlindjesh-false-screenconnect', foto='ftesa-krishtlindjesh-screenconnect.jpg', kredi=None,
+ shkurt=['Email-e me ftesa për festa, darka Krishtlindjesh dhe takime me miq ju kërkojnë të «shihni kartolinën» ose të «konfirmoni pjesëmarrjen».','Butoni nuk hap asnjë ftesë: shkarkon ScreenConnect, që i lejon hacker-at të hyjnë në kompjuterin tuaj.','Asnjë ftesë apo kartolinë nuk kërkon të instaloni një program. Nëse ju kërkohet, mbylleni.'], etiketa='MASHTRIM', shtegu='Mashtrime',
+ data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='25 dhjetor 2026',
+ titulli='Ftesa false për Krishtlindje u japin hacker-ave kontrollin e kompjuterit tuaj',
+ titulli_kartes='Kujdes nga ftesat e festave që kërkojnë të instaloni diçka',
+ pershkrimi='Email-e me ftesa për festa dhe darka Krishtlindjesh instalojnë ScreenConnect, një program për ndihmë nga larg, që u jep hacker-ave qasje në kompjuter. Ja si i dalloni.',
+ hyrja='Studiuesit e kompanisë <strong>Sublime Security</strong> kanë gjetur email-e me <strong>ftesa false për festa kompanie, darka Krishtlindjesh dhe takime me miq</strong>. Ato duken si kartolina festive, me Santa Klausin dhe me një buton «shikoni kartolinën». Por butoni nuk hap asnjë ftesë: <strong>shkarkon një program që u jep hacker-ave (<em>mashtruesve online</em>) kontrollin e kompjuterit tuaj</strong>.',
+ burimi=dict(emri='Security Affairs', titulli='Fake Christmas invitations used to install remote control software ScreenConnect', autori='Pierluigi Paganini', url='https://securityaffairs.com/206082/security/fake-christmas-invitations-used-to-install-remote-control-software-screenconnect.html',
+   tjeter=('Sublime Security: raporti origjinal i studiuesve', 'https://sublime.security/blog/deck-the-halls-with-boughs-of-rmms-fake-holiday-invitations-deliver-remote-access/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Që nga fundi i nëntorit 2026, studiuesit kanë parë email-e që njoftojnë festa kompanie, darka Krishtlindjesh ose takime me miq. Disa imitojnë Paperless Post, deri edhe te teksti i sigurisë në fund të mesazhit. Shumë prej tyre vijnë nga kuti email-i të vërteta, disa nga adresa kompanish, ndaj studiuesit mendojnë se ato llogari janë marrë nga hacker-at.</p>
+<p>Kur klikoni për të parë kartolinën ose për të konfirmuar pjesëmarrjen, faqja thotë se kartolina hapet «vetëm në kompjuter me Windows» dhe shkarkon skedarin <strong>ScreenConnect.ClientSetup.exe</strong>. Programi vjen nga kompania ConnectWise dhe vetë nuk është i dëmshëm. Skedari ka nënshkrimin digjital të prodhuesit, prandaj antivirusi shpesh nuk e ndalon.</p>
+<p>Pasi e instaloni dhe e miratoni, programi lidhet me llogarinë e hacker-ave. Ata mund të hapin një seancë në kompjuterin tuaj, të shohin ekranin dhe të punojnë në të sikur të ishin ulur para tij.</p>
+
+<h2>Kë prek</h2>
+<p>Burimi nuk përmend vende apo sektorë të caktuar: ftesat i dërgohen kujtdo, duke përdorur festat si pretekst. Rrezikohen sidomos përdoruesit e Windows, si në shtëpi ashtu edhe në zyrë.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> një ftesë ose kartolinë që kërkon të shkarkoni dhe të instaloni një program nuk është ftesë. Edhe kur vjen nga adresa e një miku ose e një kolegu, telefonojeni dhe pyeteni.</p>
+''',
+ veprimi=['Mos instaloni kurrë programe për të parë një ftesë, kartolinë ose dokument.', 'Nëse ftesa vjen nga dikush që njihni, konfirmojeni me telefon ose me një mesazh të veçantë, jo duke iu përgjigjur email-it.', 'Nëse e keni instaluar tashmë, shkëputeni kompjuterin nga interneti, çinstaloni ScreenConnect dhe ndryshoni fjalëkalimet nga një pajisje tjetër.', 'Bizneset që nuk përdorin ScreenConnect le të kontrollojnë nëse është instaluar diku në kompjuterët e tyre.'],
+),
+dict(
  slug='kfc-japan-rrjedhje-te-dhenash', foto='kfc-japan-rrjedhje.jpg', kredi=None,
  shkurt=['KFC Japan njofton se dikush hyri më 18 dhjetor në një shërbim të jashtëm që kompania përdor për analizën e të dhënave, dhe nxori të dhëna të klientëve.','Mund të jenë prekur deri në 17,45 milionë anëtarë të aplikacionit: emri, numri i telefonit, data e lindjes, për disa edhe email-i dhe numrat e kartave të parapaguara me PIN-in e tyre.','Pas rrjedhjeve të tilla vijnë telefonata, SMS dhe email-e false. Asnjë kompani nuk ju kërkon PIN-in, fjalëkalimin ose kartën me telefon a me mesazh.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
  data_iso='2026-12-24', data_burimit='24 dhjetor 2026', publikuar='25 dhjetor 2026',

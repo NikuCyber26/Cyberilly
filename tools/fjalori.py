@@ -103,7 +103,18 @@ FJALORI = [
     (r'Zimperium', 'kompani amerikane që mbron telefonat e bizneseve' + _l('https://www.zimperium.com/'), True),
     (r'Colonial Pipeline', 'kompania amerikane që drejton tubacionin më të madh të karburantit në SHBA', True),
     (r'Security Affairs', 'faqe lajmesh për sigurinë kibernetike', True),
+    (r'Sublime Security', 'kompani amerikane që mbron email-in nga mashtrimet' + _l('https://sublime.security/'), True),
+    (r'ScreenConnect', 'program që teknikët e përdorin për të kontrolluar një kompjuter nga larg' + _l('https://www.screenconnect.com/'), True),
+    (r'ConnectWise', 'kompani amerikane e programeve për teknikët e informatikës' + _l('https://www.connectwise.com/'), True),
+    (r'Paperless Post', 'shërbim online për ftesa dhe kartolina' + _l('https://www.paperlesspost.com/'), True),
+    (r'Wired', 'revistë amerikane për teknologjinë' + _l('https://www.wired.com/'), True),
+    (r'Fiat Chrysler', 'grup prodhuesish makinash, pronar i markës Jeep, sot pjesë e Stellantis', True),
+    (r'Uconnect', 'sistemi i radios, hartës dhe internetit në makinat e Fiat Chrysler', True),
+    (r'Jeep Cherokee', 'model makine i markës amerikane Jeep', True),
     # --- persona ---
+    (r'Charlie Miller', 'studiues amerikan i sigurisë kibernetike', True),
+    (r'Chris Valasek', 'studiues amerikan i sigurisë kibernetike', True),
+    (r'Andy Greenberg', 'gazetar amerikan që shkruan për sigurinë kibernetike', True),
     (r'Barack Obam(?:a|ës|ën)', 'presidenti i SHBA-së në vitet 2009–2017', True),
     (r'Joe Biden', 'në atë kohë kandidat për president të SHBA-së, president në vitet 2021–2025', True),
     (r'Elon Musk', 'drejtuesi i kompanive Tesla dhe SpaceX', True),
@@ -126,7 +137,7 @@ FJALORI = [
 ]
 
 _SUFIKS = r'(?:-[a-zëç]+)?'  # p.sh. VPN-ja, Meta-s, PIN-in
-_REGEX = [(re.compile(r'(?<![\w\-«])(' + p + _SUFIKS + r')(?![\w])'), s, z) for p, s, z in FJALORI]
+_REGEX = [(re.compile(r'(?<![\w\-«])(' + p + _SUFIKS + r')(?![\w])(?!\.\w)'), s, z) for p, s, z in FJALORI]
 _KAPERCE = {'title', 'script', 'style', 'button', 'label', 'code', 'kbd',
             'figcaption', 'nav', 'footer', 'em', 'i', 'option', 'textarea', 'svg', 'time'}
 _SHPJEGUAR = re.compile(r'^(?:\s*</(?:strong|b)>)?\s*\(<em>')
