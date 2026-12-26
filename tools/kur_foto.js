@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/govee-drita-krishtlindjesh': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🎄💡</p>
+    <p class="twt" style="margin:8px 0"><b>«I See You»</b></p>
+    <p class="twu" style="font-size:22px">dritat, ibriku, ujitja: nga larg</p>
+    <p class="tww">✅ e rregulluar · përditësoni aplikacionin</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">14,7 mln</p><p class="tit">klientë Govee</p><p class="nen">dritat «smart» të festave</p></div>`,
+  '2001': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📧</p>
+    <p class="twt" style="margin:8px 0">«Here you have…»</p>
+    <p class="twad">AnnaKournikova.jpg<b style="color:#d6204d">.vbs</b></p>
+    <p class="tww">⚠️ dy prapashtesa = kujdes</p>
+  </div>
+  <div class="anash"><p class="viti">2001</p><p class="tit">«Foto» e rreme</p><p class="nen">krimbi Anna Kournikova</p></div>`,
   'lajme/papercut-serverat-printimit': `
   <div class="twc" style="text-align:center">
     <p style="font-size:100px;margin:0">🖨️</p>

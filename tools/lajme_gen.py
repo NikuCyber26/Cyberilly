@@ -7,6 +7,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='govee-drita-krishtlindjesh-dobesi-14-milione', foto='govee-drita-krishtlindjesh.jpg', kredi=None,
+ shkurt=['Një studiues gjeti në aplikacionin Govee Home një dobësi që lejonte kontrollin e çdo pajisjeje të lidhur: drita, ibrikë, ngrohëse, priza.','Sipas burimit, preken 14,7 milionë klientë dhe 37 milionë pajisje. Kompania e ka rregulluar dobësinë dhe thotë se nuk ka prova që hacker-at ta kenë përdorur.','Para se të ndizni dritat e festave, përditësoni aplikacionin dhe hiqni llogaritë e ndarjet që nuk i njihni.'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
+ data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='26 dhjetor 2026',
+ titulli='Dritat «smart» të Krishtlindjeve: një dobësi te Govee mund t\'u jepte hacker-ave kontrollin e shtëpisë',
+ titulli_kartes='Dritat Govee të festave: përditësoni aplikacionin dhe kontrolloni kush ka qasje',
+ pershkrimi='Një dobësi në aplikacionin Govee Home lejonte kontrollin e dritave, ibrikëve dhe pajisjeve të tjera të 14,7 milionë klientëve. U rregullua, por ja çfarë duhet të kontrolloni.',
+ hyrja='Studiuesi <strong>Sammy Azdoufal</strong> gjeti një dobësi në aplikacionin <strong>Govee Home</strong>, me të cilin miliona njerëz drejtojnë dritat e Krishtlindjeve dhe pajisje të tjera të shtëpisë. Me të, hacker-at (<em>mashtruesit online</em>) mund të <strong>kontrollonin çdo pajisje të lidhur me aplikacionin</strong> dhe të shihnin vendndodhjen e shtëpisë. Dobësia është rregulluar.',
+ burimi=dict(emri='Security Affairs', titulli='Christmas Smart Lights Could Have Exposed 14.7 Million Govee Users to Hackers', autori='Pierluigi Paganini', url='https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html',
+   tjeter=('Raporti i studiuesit Sammy Azdoufal', 'https://github.com/xn0tsa/make-yourself-at-home')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Studiuesi zbuloi se një çelës i vetëm qasjeje, i fshehur në aplikacionin për Android, mund të hapte <strong>çdo llogari të përdoruesve</strong>. Kështu mund të kontrolloheshin 629 lloje pajisjesh të markës: drita, ibrikë elektrikë, ngrohëse, pastrues ajri, priza «smart» dhe kohëmatës për ujitjen e kopshtit.</p>
+<p>Me lejen e një gazetareje, ai shkroi me dritat në oborrin e saj «I See You» (<em>Të shoh</em>), fiku dritat, ndezi ujitjen e kopshtit dhe ndezi një ibrik bosh. Gjeti edhe vendndodhjen e saktë të shtëpisë së saj, sepse aplikacioni e ruan për të llogaritur lindjen dhe perëndimin e diellit.</p>
+<p>Sipas studiuesit, kompania e rregulloi problemin kryesor më 5 nëntor dhe rregullimi u verifikua më 15 nëntor. Kompania thotë se nuk ka prova që hacker-at e kanë përdorur dobësinë para rregullimit.</p>
+
+<h2>Kë prek</h2>
+<p>Sipas burimit, ishin të rrezikuar <strong>14,7 milionë klientë dhe 37 milionë pajisje</strong> në të gjithë botën. Por studiuesi kujton se rregullimi nuk zhbën ndryshimet që dikush mund të ketë bërë më parë në llogarinë tuaj.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> një pajisje «smart» që ngroh, si ibriku ose ngrohësja, nuk duhet lënë në prizë dhe e lidhur me internetin kur nuk është askush në shtëpi.</p>
+''',
+ veprimi=['Përditësoni aplikacionin Govee Home.', 'Hapni cilësimet e ndarjes për çdo pajisje dhe hiqni llogaritë që nuk i njihni.', 'Fshini automatizimet dhe skenat që nuk i keni krijuar ju.', 'Shkëputni asistentët zanorë që nuk i përdorni më.', 'Studiuesi këshillon dhjetë minuta kontroll para se të lidhni dekorimet e festave.'],
+),
+dict(
  slug='papercut-dobesi-te-shfrytezuara-serverat-e-printimit', foto='papercut-serverat-printimit.jpg', kredi=None,
  shkurt=['PaperCut paralajmëron se hacker-at po përdorin disa dobësi ende pa rregullim në serverat e saj që shihen nga interneti.','Rregullimi vjen më 29 dhjetor, në orën 00:00 sipas orës së Shqipërisë, me versionet 26.0.8 dhe 25.0.15.','Deri atëherë, kompania këshillon që serverat të hiqen nga interneti dhe të kontrollohen për shenja ndërhyrjeje.'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
  data_iso='2026-12-24', data_burimit='24 dhjetor 2026', publikuar='26 dhjetor 2026',

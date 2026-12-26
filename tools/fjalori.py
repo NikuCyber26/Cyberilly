@@ -117,7 +117,11 @@ FJALORI = [
     (r'DDoS', 'Distributed Denial of Service: shumë kompjuterë njëkohësisht mbushin një faqe me kërkesa derisa ajo nuk hapet më', True),
     (r'reverse proxy', 'server ndërmjetës që merr kërkesat nga interneti dhe ia kalon serverit të brendshëm', True),
     (r'UTC', 'Coordinated Universal Time: ora botërore e referencës, një orë më pak se ora e Shqipërisë në dimër', True),
+    (r'Govee Home', 'aplikacioni i Govee për të drejtuar dritat dhe pajisjet e shtëpisë nga telefoni', True),
+    (r'Govee', 'kompani kineze që prodhon drita dhe pajisje «smart» për shtëpinë' + _l('https://www.govee.com/'), True),
     # --- persona ---
+    (r'Sammy Azdoufal', 'studiues i sigurisë që gjen dobësi në pajisjet «smart» të shtëpisë', True),
+    (r'Anna Kournikova', 'tenistja e njohur ruse', True),
     (r'Charlie Miller', 'studiues amerikan i sigurisë kibernetike', True),
     (r'Chris Valasek', 'studiues amerikan i sigurisë kibernetike', True),
     (r'Andy Greenberg', 'gazetar amerikan që shkruan për sigurinë kibernetike', True),
