@@ -111,6 +111,12 @@ FJALORI = [
     (r'Fiat Chrysler', 'grup prodhuesish makinash, pronar i markës Jeep, sot pjesë e Stellantis', True),
     (r'Uconnect', 'sistemi i radios, hartës dhe internetit në makinat e Fiat Chrysler', True),
     (r'Jeep Cherokee', 'model makine i markës amerikane Jeep', True),
+    (r'PaperCut NG/MF', 'programi i PaperCut për menaxhimin e printerëve në zyra, shkolla dhe institucione' + _l('https://www.papercut.com/'), True),
+    (r'PaperCut', 'kompani australiane e programeve për menaxhimin e printerëve në zyra dhe shkolla' + _l('https://www.papercut.com/'), True),
+    (r'Check Point Research', 'ekipi i studiuesve të kompanisë izraelite të sigurisë Check Point' + _l('https://research.checkpoint.com/'), True),
+    (r'DDoS', 'Distributed Denial of Service: shumë kompjuterë njëkohësisht mbushin një faqe me kërkesa derisa ajo nuk hapet më', True),
+    (r'reverse proxy', 'server ndërmjetës që merr kërkesat nga interneti dhe ia kalon serverit të brendshëm', True),
+    (r'UTC', 'Coordinated Universal Time: ora botërore e referencës, një orë më pak se ora e Shqipërisë në dimër', True),
     # --- persona ---
     (r'Charlie Miller', 'studiues amerikan i sigurisë kibernetike', True),
     (r'Chris Valasek', 'studiues amerikan i sigurisë kibernetike', True),

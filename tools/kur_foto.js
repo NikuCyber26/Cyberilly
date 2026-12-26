@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/papercut-serverat-printimit': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:100px;margin:0">🖨️</p>
+    <p class="twt" style="margin:8px 0"><b>PaperCut NG / MF</b></p>
+    <p class="twu" style="font-size:22px">rregullimi: 29 dhjetor, ora 00:00 (Shqipëri)</p>
+    <p class="tww">⚠️ hiqeni serverin nga interneti tani</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">PaperCut</p><p class="tit">sulme aktive</p><p class="nen">serverat e printimit</p></div>`,
+  '2007': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:100px;margin:0">🇪🇪</p>
+    <p class="twt" style="margin:8px 0"><b>Parlamenti · bankat · ministritë</b></p>
+    <p class="twu" style="font-size:22px">faqet nuk hapeshin më</p>
+    <p class="tww">sulm DDoS ndaj një vendi të tërë</p>
+  </div>
+  <div class="anash"><p class="viti">2007</p><p class="tit">Estonia</p><p class="nen">sulm ndaj një shteti</p></div>`,
   'lajme/ftesa-krishtlindjesh-screenconnect': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">🎄✉️</p>

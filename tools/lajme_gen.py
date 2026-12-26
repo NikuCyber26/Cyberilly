@@ -7,6 +7,27 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='papercut-dobesi-te-shfrytezuara-serverat-e-printimit', foto='papercut-serverat-printimit.jpg', kredi=None,
+ shkurt=['PaperCut paralajmëron se hacker-at po përdorin disa dobësi ende pa rregullim në serverat e saj që shihen nga interneti.','Rregullimi vjen më 29 dhjetor, në orën 00:00 sipas orës së Shqipërisë, me versionet 26.0.8 dhe 25.0.15.','Deri atëherë, kompania këshillon që serverat të hiqen nga interneti dhe të kontrollohen për shenja ndërhyrjeje.'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
+ data_iso='2026-12-24', data_burimit='24 dhjetor 2026', publikuar='26 dhjetor 2026',
+ titulli='PaperCut: hacker-at po sulmojnë serverat e printimit para se të dalë rregullimi',
+ titulli_kartes='Bizneset me PaperCut: hiqeni serverin nga interneti deri më 29 dhjetor',
+ pershkrimi='PaperCut paralajmëron për sulme aktive ndaj serverave PaperCut NG/MF që shihen nga interneti. Rregullimi del më 29 dhjetor, sipas orës së Shqipërisë. Ja çfarë duhet të bëjnë bizneset deri atëherë.',
+ hyrja='Kompania <strong>PaperCut</strong> paralajmëron se hacker-at (<em>mashtruesit online</em>) po shfrytëzojnë <strong>disa dobësi ende pa rregullim</strong> në programet e saj <strong>PaperCut NG/MF</strong>. Rrezikohen serverat që mund të arrihen nga interneti. Rregullimi del vetëm më 29 dhjetor, sipas orës së Shqipërisë.',
+ burimi=dict(emri='The Hacker News', titulli='PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html',
+   tjeter=('PaperCut: njoftimi zyrtar për përditësimin', 'https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Më 24 dhjetor, kompania njoftoi se di për <strong>sulme të synuara ndaj serverave që mund të arrihen nga interneti</strong>. Sipas kompanisë, sulmet janë ndërtuar me ndihmën e inteligjencës artificiale dhe kalojnë nëpër disa hapa. Kompania mendon se koha është zgjedhur qëllimisht, kur shumë punonjës janë me pushime për festat. Numrat e dobësive do të publikohen bashkë me përditësimin.</p>
+<p>Përditësimi me versionet <strong>26.0.8 dhe 25.0.15</strong> del më <strong>28 dhjetor 2026, në orën 23:00 UTC</strong>, pra më 29 dhjetor, ora 00:00 sipas orës së Shqipërisë. Versionet 26.0.7 dhe 25.0.14 nuk mjaftojnë. Për versionin 24 e më të vjetra nuk do të ketë rregullim të veçantë: duhet kaluar fillimisht te versioni 26.</p>
+
+<h2>Kë prek</h2>
+<p>Preken vetëm PaperCut NG/MF. Nuk preken shërbimet e tjera të kompanisë: Hive, Pocket, Mobility Print dhe Print Deploy. Sipas kompanisë, nuk mjafton të mos përdorni një funksion të caktuar, dhe as të fshehni adresën ose të ndryshoni portën e serverit.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> nëse biznesi juaj përdor PaperCut NG/MF dhe serveri mund të hapet nga interneti, mos prisni përditësimin. Bllokojeni qasjen nga interneti sot.</p>
+''',
+ veprimi=['Pyesni personin ose kompaninë që ju mirëmban kompjuterët nëse përdorni PaperCut NG/MF.', 'Nëse serveri mund të hapet nga interneti, bllokoni çdo qasje nga jashtë, edhe përmes reverse proxy, derisa të instaloni përditësimin.', 'Kontrolloni për llogari administratori që nuk i njihni, skedarë të panjohur ose rinisje të pashpjegueshme të shërbimit.', 'Më 29 dhjetor instaloni versionin 26.0.8 ose 25.0.15 sa më shpejt.'],
+),
+dict(
  slug='ftesa-krishtlindjesh-false-screenconnect', foto='ftesa-krishtlindjesh-screenconnect.jpg', kredi=None,
  shkurt=['Email-e me ftesa për festa, darka Krishtlindjesh dhe takime me miq ju kërkojnë të «shihni kartolinën» ose të «konfirmoni pjesëmarrjen».','Butoni nuk hap asnjë ftesë: shkarkon ScreenConnect, që i lejon hacker-at të hyjnë në kompjuterin tuaj.','Asnjë ftesë apo kartolinë nuk kërkon të instaloni një program. Nëse ju kërkohet, mbylleni.'], etiketa='MASHTRIM', shtegu='Mashtrime',
  data_iso='2026-12-21', data_burimit='21 dhjetor 2026', publikuar='25 dhjetor 2026',
