@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/lastpass-limolane': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🔑✉️</p>
+    <p class="twt" style="margin:8px 0"><b>Two-step verification turned off</b></p>
+    <p class="twad">my.lastpass.co.com</p>
+    <p class="tww">⚠️ askush nuk jua kërkon fjalëkalimin kryesor</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">LimoLane</p><p class="tit">email-e false</p><p class="nen">fjalëkalimi kryesor + kodet</p></div>`,
+  '2006': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🔍</p>
+    <p class="twt" style="margin:8px 0"><b>Përdoruesi nr. 4417749</b></p>
+    <p class="twu" style="font-size:22px">20 milionë kërkime · 650.000 përdorues</p>
+    <p class="tww">«pa emra», por jo anonim</p>
+  </div>
+  <div class="anash"><p class="viti">2006</p><p class="tit">AOL</p><p class="nen">kërkimet tuaja ju tregojnë</p></div>`,
   'lajme/britani-vale-rrjedhjesh': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">🇬🇧🛍️</p>

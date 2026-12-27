@@ -142,6 +142,10 @@ FJALORI = [
     (r'Marriott', 'zinxhir amerikan hotelesh, një nga më të mëdhenjtë në botë', True),
     (r'Starwood', 'zinxhir hotelesh që Marriott e bleu', True),
     (r'ICO', "Information Commissioner's Office: autoriteti britanik për mbrojtjen e të dhënave personale", True),
+    (r'LimoLane', 'emri që LastPass i dha kësaj fushate phishing', True),
+    (r'AOL', 'America Online: kompani amerikane interneti dhe email-i, shumë e njohur në vitet 1990–2000', True),
+    (r'The New York Times', 'gazetë e njohur amerikane', True),
+    (r'LastPass', 'aplikacion që ruan fjalëkalimet' + _l('https://www.lastpass.com/'), True),
     # --- persona ---
     (r'Sammy Azdoufal', 'studiues i sigurisë që gjen dobësi në pajisjet «smart» të shtëpisë', True),
     (r'Anna Kournikova', 'tenistja e njohur ruse', True),

@@ -7,6 +7,27 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='lastpass-limolane-phishing-fjalekalimi-kryesor', foto='lastpass-limolane.jpg', kredi=None,
+ shkurt=['Që nga 16 dhjetori, email-e false në emër të LastPass paralajmërojnë për «ndryshime» në llogari dhe ju kërkojnë të «rishikoni» diçka.','Faqja false ia kalon menjëherë faqes së vërtetë fjalëkalimin kryesor dhe kodin njëpërdorimësh, ndaj hacker-at hyjnë edhe kur keni verifikim me dy hapa.','Kompania nuk ju kërkon kurrë fjalëkalimin kryesor. Hapeni aplikacionin vetë, mos klikoni lidhjet.'], etiketa='PHISHING', shtegu='Mashtrime',
+ data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='27 dhjetor 2026',
+ titulli='LastPass paralajmëron: email-e false me «njoftime sigurie» vjedhin fjalëkalimin kryesor dhe kodet',
+ titulli_kartes='Email-e false të LastPass: nuk ju kërkojmë kurrë fjalëkalimin kryesor',
+ pershkrimi='Fushata LimoLane dërgon email-e false në emër të LastPass dhe vjedh fjalëkalimin kryesor dhe kodet e verifikimit. Ja si e dalloni dhe çfarë të bëni.',
+ hyrja='<strong>LastPass</strong> paralajmëron për një fushatë phishing që e ka quajtur <strong>LimoLane</strong>. Hacker-at (<em>mashtruesit online</em>) dërgojnë email-e që duken si njoftime sigurie të kompanisë dhe synojnë dy gjëra: <strong>fjalëkalimin kryesor</strong>, që hap të gjitha fjalëkalimet e tjera, dhe <strong>kodet e verifikimit me dy hapa</strong>.',
+ burimi=dict(emri='LastPass Blog', titulli='Spotted, Traced, Shut Down: Inside LastPass\'s Response to the LimoLane Phishing Campaign', autori='ekipi TIME i LastPass', url='https://blog.lastpass.com/posts/limolane-phishing-campaign', tjeter=None),
+ trupi='''
+<h2>Si duket mashtrimi</h2>
+<p>Fushata nisi rreth 16 dhjetorit. Email-et kanë tituj si «Your authenticator was disconnected» (<em>Aplikacioni i kodeve u shkëput</em>), «Two-step verification turned off» (<em>Verifikimi me dy hapa u çaktivizua</em>) ose «Emergency access request pending» (<em>Kërkesë për qasje emergjente në pritje</em>). Të gjitha kanë një buton të kuq që ju fton të «rishikoni ndryshimin». Dërgohen nga adresa email-i të vërteta, por që nuk kanë lidhje me kompaninë.</p>
+<p>Butoni ju kalon përmes një faqeje false «Verifying you are human» (<em>Po verifikojmë që jeni njeri</em>) dhe ju çon te një kopje e faqes së hyrjes, me adresën tuaj të shkruar tashmë. Sipas kompanisë, kjo faqe <strong>ia kalon menjëherë faqes së vërtetë fjalëkalimin dhe kodin</strong> që shkruani. Kështu hacker-at hyjnë në llogari brenda pak sekondash, edhe kur keni verifikim me dy hapa me kode.</p>
+<p>Kompania thotë se po i mbyll adresat e fushatës. Burimi nuk thotë nëse janë marrë llogari klientësh.</p>
+
+<h2>Pse ka rëndësi</h2>
+<p>Fjalëkalimi kryesor është çelësi i të gjitha fjalëkalimeve tuaja. Kush e merr atë dhe kodin, mund të hapë gjithë kasafortën.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> kompania shkruan qartë se askush prej saj nuk do t\'ju kërkojë kurrë fjalëkalimin kryesor. Çdo email që ju çon te një faqe ku duhet ta shkruani, trajtojeni si mashtrim.</p>
+''',
+ veprimi=['Mos klikoni lidhjen. Hapni vetë faqen zyrtare, duke shkruar adresën, ose aplikacionin zyrtar dhe kontrolloni aty cilësimet e sigurisë.', 'Nëse e keni shkruar fjalëkalimin kryesor ose një kod, ndryshojeni fjalëkalimin kryesor nga një pajisje tjetër, dilni nga të gjitha seancat dhe kontrolloni verifikimin me dy hapa.', 'Sipas kompanisë, passkeys ose çelësat fizikë të sigurisë janë mënyra e vetme që ky lloj mashtrimi nuk e kalon.', 'Email-et e dyshimta dërgojini te abuse@lastpass.com.'],
+),
+dict(
  slug='britani-vale-rrjedhjesh-krishtlindje-furnitore', foto='britani-vale-rrjedhjesh.jpg', kredi=None,
  shkurt=['Në Britani, të paktën 22 marka paralajmëruan klientët për incidente kibernetike brenda 10 ditëve para Krishtlindjeve.','Shumë prej tyre u prekën përmes të njëjtëve furnitorë teknologjie: Yotpo për marketingun, Apexx për pagesat dhe Runa për kartat e dhuratave.','Kur një kompani njofton rrjedhje, prisni email-e dhe telefonata false që përdorin të dhënat tuaja. Mos klikoni lidhje, hyni vetë te faqja zyrtare.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
  data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='27 dhjetor 2026',
