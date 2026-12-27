@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/britani-vale-rrjedhjesh': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🇬🇧🛍️</p>
+    <p class="twt" style="margin:8px 0"><b>22 marka · 10 ditë</b></p>
+    <p class="twu" style="font-size:22px">Yotpo · Apexx · Runa: furnitorët e përbashkët</p>
+    <p class="tww">⚠️ prisni email-e false pas rrjedhjeve</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">Britani</p><p class="tit">vala e rrjedhjeve</p><p class="nen">para Krishtlindjeve</p></div>`,
+  '2018': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:100px;margin:0">🏨</p>
+    <p class="twt" style="margin:8px 0"><b>Rezervimet e Starwood</b></p>
+    <p class="twu" style="font-size:22px">«më pak se 383 milionë» mysafirë</p>
+    <p class="tww">gjobë në Britani: 18 milionë paund</p>
+  </div>
+  <div class="anash"><p class="viti">2018</p><p class="tit">Marriott</p><p class="nen">rrjedhja e hoteleve</p></div>`,
   'lajme/govee-drita-krishtlindjesh': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">🎄💡</p>

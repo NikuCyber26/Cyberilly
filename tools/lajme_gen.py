@@ -7,6 +7,26 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='britani-vale-rrjedhjesh-krishtlindje-furnitore', foto='britani-vale-rrjedhjesh.jpg', kredi=None,
+ shkurt=['Në Britani, të paktën 22 marka paralajmëruan klientët për incidente kibernetike brenda 10 ditëve para Krishtlindjeve.','Shumë prej tyre u prekën përmes të njëjtëve furnitorë teknologjie: Yotpo për marketingun, Apexx për pagesat dhe Runa për kartat e dhuratave.','Kur një kompani njofton rrjedhje, prisni email-e dhe telefonata false që përdorin të dhënat tuaja. Mos klikoni lidhje, hyni vetë te faqja zyrtare.'], etiketa='RRJEDHJE', shtegu='Rrjedhje të dhënash',
+ data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='27 dhjetor 2026',
+ titulli='Vala e rrjedhjeve në Britani: 22 marka të prekura brenda 10 ditëve, shumë përmes të njëjtëve furnitorë',
+ titulli_kartes='22 marka britanike të prekura para Krishtlindjeve: rreziku vjen nga furnitorët',
+ pershkrimi='Ryanair, Tesco, Boots, Sainsbury\'s dhe të tjera paralajmëruan klientët për rrjedhje të dhënash. Shumë u prekën përmes të njëjtëve furnitorë. Ja çfarë duhet të bëni.',
+ hyrja='Brenda 10 ditëve para Krishtlindjeve, <strong>të paktën 22 marka që punojnë në Britani</strong> paralajmëruan klientët për incidente kibernetike. Shumë prej tyre nuk u sulmuan drejtpërdrejt: hacker-at (<em>mashtruesit online</em>) hynë te <strong>furnitorët e teknologjisë</strong> që këto marka i përdorin për marketing, pagesa ose karta dhuratash.',
+ burimi=dict(emri='The Record', titulli='More than 20 brands hit in 10 days as Britain\'s Christmas cyber breach wave spreads', autori='Alexander Martin', url='https://therecord.media/british-brands-report-wave-of-christmas-breaches', tjeter=None),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Disa nga rastet lidhen me të njëjtin furnitor. Përmes Yotpo u prekën TM Lewin, Liverpool FC, dyqani i turneut Wimbledon dhe Ann Summers. Kompania thotë se e zbuloi ndërhyrjen më 10 dhjetor dhe e ndali katër ditë më vonë. Përmes Apexx mund të jenë prekur të dhënat e rreth 575.000 pasagjerëve të Ryanair, Jet2 dhe Virgin Atlantic. Te Runa u fshinë bilancet e disa kartave të Sainsbury's, John Lewis dhe Marks & Spencer.</p>
+<p>Edhe Tesco, Boots, Sainsbury's, Travelodge, Gumtree, New Look dhe të tjera njoftuan incidente. Të dhënat që mund të jenë marrë ndryshojnë nga rasti në rast: emra, email-e, numra telefoni, adresa shtëpie dhe, te shërbimi mjekësor online i Boots, receta dhe rezultate konsultash. Burimi nuk thotë se janë prekur karta bankare ose fjalëkalime.</p>
+
+<h2>Pse ka rëndësi edhe për ju</h2>
+<p>Një dyqan mund të jetë i kujdesshëm, por të dhënat tuaja kalojnë edhe te kompanitë që punojnë për të. Pas çdo rrjedhjeje vijnë mesazhe false që përmendin blerjen, fluturimin ose porosinë tuaj të vërtetë, ndaj duken të besueshme.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> një email që përmend saktë emrin, adresën ose blerjen tuaj nuk është provë se vjen nga kompania. Hacker-at mund t'i kenë këto të dhëna nga rrjedhja.</p>
+''',
+ veprimi=['Nëse jeni klient i një kompanie që njofton rrjedhje, ndiqni udhëzimet e saj vetëm nga faqja zyrtare ose aplikacioni.', 'Përdorni fjalëkalim të fortë dhe të ndryshëm për çdo llogari.', 'Aktivizoni verifikimin me dy hapa ose passkeys kudo ku mundeni.', 'Kontrolloni bilancin e kartave të dhuratave dhe të pikëve të besnikërisë.'],
+),
+dict(
  slug='govee-drita-krishtlindjesh-dobesi-14-milione', foto='govee-drita-krishtlindjesh.jpg', kredi=None,
  shkurt=['Një studiues gjeti në aplikacionin Govee Home një dobësi që lejonte kontrollin e çdo pajisjeje të lidhur: drita, ibrikë, ngrohëse, priza.','Sipas burimit, preken 14,7 milionë klientë dhe 37 milionë pajisje. Kompania e ka rregulluar dobësinë dhe thotë se nuk ka prova që hacker-at ta kenë përdorur.','Para se të ndizni dritat e festave, përditësoni aplikacionin dhe hiqni llogaritë e ndarjet që nuk i njihni.'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
  data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='26 dhjetor 2026',
