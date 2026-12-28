@@ -7,6 +7,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='ivanti-itsm-cloud-sulm-kredenciale', foto='ivanti-itsm-cloud.jpg', kredi=None,
+ shkurt=['Ivanti mbylli platformën e saj në cloud për ndihmën teknike, pasi hacker-at hynë në bazën e të dhënave ku ruheshin kredencialet e klientëve.','Hacker-at i përdorën për t\'u futur në Microsoft 365 të disa kompanive kliente pa kaluar asnjë kontroll MFA.','Bizneset që e përdorin duhet t\'i ndryshojnë menjëherë fjalëkalimet dhe çelësat e lidhur me platformën, duke filluar nga email-i dhe sistemet e hyrjes.'], etiketa='BIZNES', shtegu='Biznesi',
+ data_iso='2026-12-23', data_burimit='23 dhjetor 2026', publikuar='28 dhjetor 2026',
+ titulli='Ivanti mbyll platformën e saj në cloud pas një sulmi të automatizuar me AI që vodhi kredencialet e klientëve',
+ titulli_kartes='Bizneset me Ivanti ITSM: ndryshoni kredencialet tani',
+ pershkrimi='Hacker-at vodhën kredencialet që platforma ITSM e Ivanti përdorte për t\'u lidhur me email-in dhe sistemet e kompanive kliente. Ja çfarë duhet të bëjnë bizneset.',
+ hyrja='Kompania <strong>Ivanti</strong> ka mbyllur të gjitha ambientet tregtare në cloud të platformës së saj <strong>ITSM</strong>. Hacker-at (<em>mashtruesit online</em>) hynë në <strong>bazën e të dhënave me kredencialet e klientëve</strong>, ato që platforma përdor për t\'u lidhur me email-in dhe sistemet e kompanive.',
+ burimi=dict(emri='Help Net Security', titulli='AI-driven attack forces Ivanti to shut down its cloud ITSM platform', autori='Sinisa Markovic', url='https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/',
+   tjeter=('Ivanti: njoftimi zyrtar për incidentin', 'https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Më 17 dhjetor, kompania vuri re aktivitet të dyshimtë në një nga ambientet e saj në cloud. Në ditët në vijim, aktiviteti u përhap në ambiente të tjera dhe më 21 dhjetor kompania i pezulloi ato. Më 22 dhjetor u tha të gjithë klientëve tregtarë t'i konsiderojnë të komprometuara të dhënat e hyrjes që kishin ndarë me platformën.</p>
+<p>Sipas kompanisë, sulmi ishte i automatizuar, me mjete të inteligjencës artificiale, dhe nuk përdori ndonjë dobësi të panjohur, por funksione të ligjshme. Sipas Microsoft-it, hacker-at hynë te llogaritë e disa kompanive përmes aplikacioneve që e lidhin platformën me to: kjo rrugë nuk kërkon hyrjen e një përdoruesi dhe nuk shfaq asnjë kërkesë MFA. Aty kërkuan në kutitë e email-it fjalë si «password», «secret» dhe «VPN».</p>
+<p>Kompania thotë se qindra klientë kanë raportuar përpjekje sulmi, dhe se të dhënat e vjedhura janë përdorur në ambientet e një numri të kufizuar klientësh. Më 23 dhjetor, 13 ambiente ishin ende jashtë funksionit, pa një datë rikthimi.</p>
+
+<h2>Kë prek</h2>
+<p>Bizneset që përdorin këtë platformë në cloud, sidomos ato që e kanë lidhur me email-in ose sistemet e hyrjes.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mos prisni rikthimin e platformës. Fjalëkalimet dhe çelësat e lidhur me të duhet të ndryshohen tani.</p>
+''',
+ veprimi=['Ndryshoni menjëherë fjalëkalimet dhe çelësat që platforma përdorte, duke filluar nga email-i dhe sistemet e hyrjes.', 'Bllokoni çdo trafik që duket se vjen nga platforma.', 'Nëse e keni lidhur me Microsoft 365, kontrolloni hyrjet e këtyre aplikacioneve nga 20 dhjetori e më herët.', 'Kontrolloni të gjitha aplikacionet aty për çelësa hyrjeje të shtuar pas 17 dhjetorit dhe hiqni ato që nuk i keni miratuar.'],
+),
+dict(
  slug='iphone-airdrop-dobesi-skedar-pa-prekje', foto='iphone-airdrop-dobesi.jpg', kredi=None,
  shkurt=['Një dobësi lejonte dikë pranë jush t\'i dërgonte iPhone-it një skedar me AirDrop që hapej vetë, pa e prekur ju, edhe me cilësimin «Contacts Only».','Apple e ka rregulluar në iOS 27.3.1 dhe në përditësimet e tjera të dhjetorit. Nuk ka raporte për sulme të vërteta.','Përditësoni çdo pajisje me të njëjtën llogari Apple. Ku nuk mundeni, mbyllni marrjen e skedarëve («Receiving Off»).'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
  data_iso='2026-12-25', data_burimit='25 dhjetor 2026', publikuar='28 dhjetor 2026',

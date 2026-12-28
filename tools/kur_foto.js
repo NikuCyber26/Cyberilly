@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/ivanti-itsm-cloud': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🛠️☁️</p>
+    <p class="twt" style="margin:8px 0"><b>Ivanti ITSM · 13 ambiente jashtë funksionit</b></p>
+    <p class="twu" style="font-size:22px">kredencialet e klientëve të vjedhura</p>
+    <p class="tww">⚠️ ndryshoni kredencialet tani</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">Ivanti</p><p class="tit">sulm me AI</p><p class="nen">për bizneset</p></div>`,
+  '2022': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📲</p>
+    <p class="twt" style="margin:8px 0"><b>Miratoni hyrjen? (pa pushim)</b></p>
+    <p class="twu" style="font-size:22px">derisa dikush, i lodhur, shtyp «Prano»</p>
+    <p class="tww">⚠️ kërkesë që s'e keni bërë = refuzojeni</p>
+  </div>
+  <div class="anash"><p class="viti">2022</p><p class="tit">Uber</p><p class="nen">MFA fatigue</p></div>`,
   'lajme/iphone-airdrop-dobesi': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📱📄</p>
