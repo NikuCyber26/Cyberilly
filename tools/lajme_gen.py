@@ -7,6 +7,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='iphone-airdrop-dobesi-skedar-pa-prekje', foto='iphone-airdrop-dobesi.jpg', kredi=None,
+ shkurt=['Një dobësi lejonte dikë pranë jush t\'i dërgonte iPhone-it një skedar me AirDrop që hapej vetë, pa e prekur ju, edhe me cilësimin «Contacts Only».','Apple e ka rregulluar në iOS 27.3.1 dhe në përditësimet e tjera të dhjetorit. Nuk ka raporte për sulme të vërteta.','Përditësoni çdo pajisje me të njëjtën llogari Apple. Ku nuk mundeni, mbyllni marrjen e skedarëve («Receiving Off»).'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
+ data_iso='2026-12-25', data_burimit='25 dhjetor 2026', publikuar='28 dhjetor 2026',
+ titulli='iPhone: një dobësi te AirDrop lejonte hapjen e skedarëve pa asnjë prekje. Përditësoni në iOS 27.3.1',
+ titulli_kartes='AirDrop: përditësoni iPhone-in dhe mbylleni marrjen kur nuk ju duhet',
+ pershkrimi='Studiuesit e Calif treguan si dikush pranë jush mund t\'i dërgonte iPhone-it një PDF që hapej vetë përmes AirDrop. Apple e ka rregulluar. Ja çfarë duhet të bëni.',
+ hyrja='Studiuesit e kompanisë <strong>Calif</strong> treguan se një dobësi në iPhone lejonte dikë që ndodhej pranë jush të <strong>hiqej si një pajisje juaja</strong> dhe t\'i dërgonte telefonit, përmes AirDrop, një skedar që <strong>hapej vetë, pa e prekur ju</strong>. Apple e ka rregulluar në <strong>iOS 27.3.1</strong>.',
+ burimi=dict(emri='The Hacker News', titulli='iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap', autori='Swati Khandelwal', url='https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html',
+   tjeter=('Apple: njoftimi i sigurisë për përditësimin', 'https://support.apple.com/en-us/150281')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Kur dikush ju dërgon diçka në këtë mënyrë, iPhone-i kontrollon kush është dërguesi. Skedarët nga pajisjet tuaja, me të njëjtën llogari Apple, pranohen automatikisht, ndërsa ato nga kontaktet kërkojnë miratimin tuaj. Sipas studiuesve, ky kontroll mund të mashtrohej: një pajisje e huaj mund të hiqej si pajisja juaj dhe skedari pranohej e hapej menjëherë.</p>
+<p>Në provën e tyre, një laptop i dërgoi një iPhone-i me iOS 27.3 një PDF, edhe pse marrja ishte vendosur te «Contacts Only» (<em>Vetëm kontaktet</em>), dhe telefoni e hapi vetë. Studiuesit thonë se, me dobësi të tjera që nuk i kanë publikuar, arritën të merrnin kontrollin e telefonit, por kjo nuk është verifikuar nga të tjerë.</p>
+<p>Dobësia ka kodin <strong>CVE-2026-114015</strong>. Rregullimi vjen në iOS 27.3.1, si dhe në iOS 18.7.13 për iPhone XS dhe XR, dhe në përditësimet e iPad, Mac dhe pajisjeve të tjera të Apple. Deri në publikimin e artikullit nuk kishte raporte për sulme të vërteta.</p>
+
+<h2>Çfarë mbetet</h2>
+<p>Sipas studiuesve, përditësimi nuk i mbyll të gjitha rrugët: kush ka marrë tashmë kontrollin e një pajisjeje tjetër me të njëjtën llogari Apple, mund të vazhdojë të dërgojë skedarë që hapen vetë. Ata thonë gjithashtu se kanë gjetur një problem tjetër, ende pa rregullim, që po ia raportojnë Apple-it.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mos pranoni skedarë që nuk i prisni, edhe kur emri i dërguesit ju duket i njohur.</p>
+''',
+ veprimi=['Përditësoni iPhone-in te Cilësimet › Të përgjithshme › Përditësimi i softuerit.', 'Përditësoni çdo pajisje tjetër me të njëjtën llogari Apple: iPad, Mac, orë.', 'Te pajisjet që nuk përditësohen dot, vendoseni marrjen te «Receiving Off» (<em>Marrja e çaktivizuar</em>).', 'Lockdown Mode e ndaloi pranimin automatik gjatë provave dhe shfaqi një pyetje.'],
+),
+dict(
  slug='lastpass-limolane-phishing-fjalekalimi-kryesor', foto='lastpass-limolane.jpg', kredi=None,
  shkurt=['Që nga 16 dhjetori, email-e false në emër të LastPass paralajmërojnë për «ndryshime» në llogari dhe ju kërkojnë të «rishikoni» diçka.','Faqja false ia kalon menjëherë faqes së vërtetë fjalëkalimin kryesor dhe kodin njëpërdorimësh, ndaj hacker-at hyjnë edhe kur keni verifikim me dy hapa.','Kompania nuk ju kërkon kurrë fjalëkalimin kryesor. Hapeni aplikacionin vetë, mos klikoni lidhjet.'], etiketa='PHISHING', shtegu='Mashtrime',
  data_iso='2026-12-18', data_burimit='18 dhjetor 2026', publikuar='27 dhjetor 2026',

@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/iphone-airdrop-dobesi': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📱📄</p>
+    <p class="twt" style="margin:8px 0"><b>AirDrop · pa asnjë prekje</b></p>
+    <p class="twu" style="font-size:22px">edhe me «Contacts Only»</p>
+    <p class="tww">✅ rregulluar në iOS 27.3.1 · përditësoni</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">AirDrop</p><p class="tit">dobësi te iPhone</p><p class="nen">CVE-2026-114015</p></div>`,
+  '2009': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🌌</p>
+    <p class="twt" style="margin:8px 0"><b>Google · Adobe · dhjetëra kompani</b></p>
+    <p class="twu" style="font-size:22px">dobësi e panjohur te Internet Explorer</p>
+    <p class="tww">«përdorni një shfletues tjetër»</p>
+  </div>
+  <div class="anash"><p class="viti">2009</p><p class="tit">Operation Aurora</p><p class="nen">u sulmua edhe Google</p></div>`,
   'lajme/lastpass-limolane': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">🔑✉️</p>
