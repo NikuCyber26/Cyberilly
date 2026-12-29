@@ -42,3 +42,15 @@ BleepingComputer, The Hacker News, Security Affairs, The Record, Krebs on Securi
 ## Nëse nuk ka lajm të mirë
 
 Më mirë asnjë lajm sesa një lajm i dobët ose i pakonfirmuar. Në atë rast shto vetëm kuriozitetin.
+
+## Rrjetet sociale (kërkesë e pronarit, 29 dhjetor 2026)
+
+Çdo lajm, trend dhe kuriozitet që publikohet në faqe postohet gjithmonë edhe në Instagram (@cyberilly.al) dhe, kur lejon kufiri, në YouTube (@Cyberilly) si Short. Mjetet janë te `tools/rrjete/`:
+
+1. `python3 tools/rrjete/nga_faqja.py <dosja> lajm:<slug> kur:<viti> trend:<id>` shkruan `postimet.json` dhe përshkrimet `<celes>.txt` (shpjegimet e fjalorit në kllapa të thjeshta). Për trend të ri shto më parë `mesimi` dhe `shifra` te `tools/rrjete/trendet_mesimi.json`.
+2. `python3 tools/rrjete/postimi_gen.py <dosja>/postimet.json <dosja>` dhe `node tools/rrjete/xhiro.js <dosja> <celesat...>` bëjnë fotot 1080×1350. Shiko fotot para se t'i postosh.
+3. `MUZIKA=... bash tools/rrjete/short.sh <foto.jpg> <dalja.mp4>` bën Short-in 1080×1920 (muzikë e sintetizuar, pa të drejta autori).
+4. Fotot ngarkohen me vidiq_upload_image (lidhje + PUT + transferId), videot me vidiq_video_upload localFile dhe `bash tools/rrjete/ngarko_video.sh <mp4> '<url>'`.
+5. Një draft për çdo element: Instagram me foton, YouTube (public, categoryId 28, titull + «#shorts») me videon, e njëjta kohë. Pastaj vidiq_social_post_publish.
+
+Kufijtë: përshkrimi i Instagram-it deri në 2 200 shenja; YouTube përmes vidIQ falas lejon vetëm 3 ngarkime në ditë (rifillon në mesnatë sipas orës së Paqësorit), prandaj përparësi kanë lajmet. Elementet e reja postohen menjëherë pas publikimit në faqe; elementet e vjetra presin te `tools/rrjete/radha.txt` dhe dalin rreth 4 në ditë në Instagram (09:00, 12:30, 15:30, 20:30 me orën e Tiranës), duke hequr rreshtin pasi postohen.

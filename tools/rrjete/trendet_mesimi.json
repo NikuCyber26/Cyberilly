@@ -1,0 +1,58 @@
+{
+ "sophos-spitalet-ransomware-2026": {
+  "mesimi": "Shumica e sulmeve nisin nga një fjalëkalim. Verifikimi me dy hapa e mbyll këtë derë.",
+  "shifra": "$1,5M"
+ },
+ "mcafee-mashtrime-festash-2026": {
+  "mesimi": "Blini vetëm nga faqet zyrtare dhe mos paguani përmes lidhjeve që ju vijnë me mesazh.",
+  "shifra": "42%"
+ },
+ "check-point-microsoft-imitim-2026": {
+  "mesimi": "Një email «nga Microsoft» që kërkon fjalëkalimin? Hyni vetë në llogari, jo nga lidhja.",
+  "shifra": "33%"
+ },
+ "zimperium-phishing-telefon-2026": {
+  "mesimi": "Edhe në telefon, mos hapni lidhje nga SMS-të e papritura. Përditësoni telefonin.",
+  "shifra": "+380%"
+ },
+ "cloudflare-sulmet-ai-dhjetor-2026": {
+  "mesimi": "Për bizneset: mbani listën e të gjitha faqeve tuaja dhe mbrojini edhe faqet e provës.",
+  "shifra": "+3000%"
+ },
+ "mesazhet-zanore-telefononi-2026": {
+  "mesimi": "Mos telefononi kurrë numrin që ju jepet në mesazh. Gjeni vetë numrin zyrtar.",
+  "shifra": "+168%"
+ },
+ "marrja-llogarive-bankat-2026": {
+  "mesimi": "Ndizni verifikimin me dy hapa te banka dhe mos ia jepni askujt kodet që ju vijnë.",
+  "shifra": "≈50%"
+ },
+ "investitoret-sulmet-2027": {
+  "mesimi": "Edhe tregjet e shohin: siguria kibernetike nuk është më vetëm punë e IT-së.",
+  "shifra": "55%"
+ },
+ "kpmg-gatishmeria-2027": {
+  "mesimi": "Për bizneset: shkruani që sot si do të punoni nëse kompjuterët bien për disa ditë.",
+  "shifra": "14%"
+ },
+ "dobesite-dyfishuar-2026": {
+  "mesimi": "Përditësoni para së gjithash VPN-në, firewall-in dhe pajisjet që shihen nga interneti.",
+  "shifra": "625"
+ },
+ "mashtrimet-krishtlindje-2026": {
+  "mesimi": "Ofertat e festave kontrollojini vetëm në faqen zyrtare të dyqanit.",
+  "shifra": "61%"
+ },
+ "ai-mashtrimet-2027": {
+  "mesimi": "Përditësime automatike, passkeys dhe asnjë numër «ndihme» pa e verifikuar vetë.",
+  "shifra": "30 sek"
+ },
+ "agjentet-ai-2027": {
+  "mesimi": "Për bizneset: jepini çdo mjeti AI vetëm lejet që i duhen, jo më shumë.",
+  "shifra": "2027"
+ },
+ "passkeys-perdorim": {
+  "mesimi": "Nëse llogaria juaj e ofron hyrjen pa fjalëkalim, aktivizojeni sot.",
+  "shifra": "93%"
+ }
+}

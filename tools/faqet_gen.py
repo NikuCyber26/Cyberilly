@@ -482,9 +482,6 @@ faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 
 # Foto: një foto falas nga Unsplash, e prerë 1200×630 te assets/img/trendet/<id>.jpg, kredia = ('Fotografi', 'lidhja e fotos').
 # Nëse nuk gjendet foto e përshtatshme: node tools/trend_foto.js <id> "<shifra>" "<titulli i shkurtër>" "<burimi · data>" dhe kredia = None.
 TRENDET = [
- ('cloudflare-react-3000-perqind-2026', '23 dhjetor 2026', 'Thirrjet për ndihmë pas sulmeve te Cloudflare u rritën me 3.000% në dhjetor',
-  'Sipas Cloudflare, që nga 1 dhjetori thirrjet drejt ekipit të saj që ndihmon kompanitë pas sulmeve u rritën me 3.000%. Kompania e lidh rritjen me sulmet e automatizuara me inteligjencë artificiale, që shpesh nisin nga faqet e provës dhe të zhvillimit, të cilat kanë më pak mbrojtje se faqet kryesore. Numrat absolutë nuk u bënë publikë.',
-  'TechCrunch', 'https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/', None),
  ('sophos-spitalet-ransomware-2026', '14 dhjetor 2026', 'Spitalet paguajnë mesatarisht 1,5 milionë dollarë për ransomware',
   'Sipas raportit të Sophos për ransomware në shëndetësi, pagesa mesatare (mediana) e spitaleve dhe klinikave që paguan arriti në 1,5 milionë dollarë. Në 77% të rasteve sulmi nisi nga identiteti: phishing, fjalëkalime të vjedhura ose të gjetura me provë. Shëndetësia kishte edhe rikuperimin më të gjatë nga të gjithë sektorët: mesatarisht 3,87 javë.',
   'Help Net Security', 'https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/', None),

@@ -1,0 +1,24 @@
+
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:#071330;color:#eef4ff;font-family:Montserrat,sans-serif;position:relative}
+.sf{position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 80% 20%,rgba(255,61,120,.18),transparent 70%),radial-gradient(ellipse 80% 50% at 10% 90%,rgba(0,118,233,.22),transparent 70%)}
+.rr{position:absolute;inset:0;background-image:linear-gradient(rgba(0,232,94,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,118,233,.06) 1px,transparent 1px);background-size:54px 54px;-webkit-mask-image:linear-gradient(#000,transparent 70%)}
+.koka{position:absolute;top:60px;left:70px;right:70px;display:flex;align-items:center;gap:18px}
+.koka img{width:70px}
+.koka .em{font-family:'Chakra Petch';font-weight:700;font-size:34px;letter-spacing:5px;background:linear-gradient(90deg,#00e85e,#00a5af 55%,#0076e9);-webkit-background-clip:text;color:transparent}
+.koka .etk{margin-left:auto;font-family:'JetBrains Mono';font-weight:700;font-size:24px;color:#ffb020;border:2px solid rgba(255,176,32,.6);border-radius:10px;padding:8px 16px;letter-spacing:2px}
+.p{position:absolute;left:70px;right:70px;top:190px}
+.viti{font-family:'Anton';font-size:210px;line-height:.9;color:transparent;-webkit-text-stroke:3px rgba(255,255,255,.22)}
+.data{font-family:'JetBrains Mono';font-size:28px;color:#ff6b8a;margin-top:6px}
+h1{font-family:'Chakra Petch';font-weight:700;font-size:76px;line-height:1.05;margin:22px 0 30px}
+h1 em{font-style:normal;color:#ff4d7d}
+.email{background:#f4f6fb;color:#1b2333;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);margin-bottom:34px}
+.email .hd{background:#e3e8f2;padding:18px 26px;font-size:24px;line-height:1.45}
+.email .bd{padding:20px 26px;font-size:25px;display:flex;align-items:center;gap:14px}
+.email .bd span{background:#fff;border:2px solid #c8d0de;border-radius:10px;padding:8px 14px;font-family:'JetBrains Mono';font-size:22px}
+.tx{font-size:33px;line-height:1.45;color:#c9d8ee;font-weight:500}
+.tx strong{color:#fff}
+.mesimi{position:absolute;left:70px;right:70px;bottom:120px;background:rgba(0,232,94,.08);border-left:8px solid #00e85e;border-radius:12px;padding:24px 30px;font-size:32px;font-weight:700;line-height:1.35}
+.mesimi small{display:block;font-family:'JetBrains Mono';font-size:22px;color:#00e85e;letter-spacing:2px;margin-bottom:8px;font-weight:700}
+.fund{position:absolute;left:70px;right:70px;bottom:50px;display:flex;justify-content:space-between;font-family:'JetBrains Mono';font-size:21px;color:#7f93b3}
