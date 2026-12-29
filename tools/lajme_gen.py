@@ -7,6 +7,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='citrix-endpoint-management-cloud-rrjedhje', foto='citrix-endpoint-management-cloud.jpg', kredi=None,
+ shkurt=['Një hacker vodhi të dhëna klientësh nga shërbimi në cloud Citrix Endpoint Management.','Mund të jenë marrë emra, email-e, numra telefoni, vendndodhje të pajisjeve dhe fjalëkalimet e çelësat që kompanitë kishin vendosur në shërbim.','Bizneset që e përdorin duhet të ndryshojnë fjalëkalimet e Wi-Fi-t, të VPN-së dhe të llogarive që kalojnë përmes shërbimit, dhe të paralajmërojnë punonjësit për mesazhe mashtruese.'], etiketa='BIZNES', shtegu='Biznesi',
+ data_iso='2026-12-29', data_burimit='29 dhjetor 2026', publikuar='29 dhjetor 2026',
+ titulli='Citrix: hacker-at vodhën të dhëna nga shërbimi në cloud për menaxhimin e telefonave dhe laptopëve të punës',
+ titulli_kartes='Bizneset me Citrix Endpoint Management: ndryshoni fjalëkalimet dhe çelësat',
+ pershkrimi='Një hacker vodhi të dhëna klientësh nga shërbimi në cloud Citrix Endpoint Management. Ja çfarë duhet të bëjnë bizneset që e përdorin.',
+ hyrja='<strong>Citrix</strong> njoftoi se një hacker vodhi të dhëna klientësh nga shërbimi në cloud <strong>Citrix Endpoint Management</strong>. Kompania i konsideron të ekspozuar <strong>të gjitha fjalëkalimet, çelësat dhe certifikatat</strong> që klientët e prekur kishin vendosur në shërbim. Hacker-at (<em>mashtruesit online</em>) mund t\'i përdorin të dhënat e vjedhura edhe për mesazhe mashtruese drejt punonjësve.',
+ burimi=dict(emri='The Hacker News', titulli='Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation', autori='Swati Khandelwal', url='https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html',
+   tjeter=('Citrix: njoftimi zyrtar për incidentin', 'https://community.citrix.com/techzone-blogs/110_security-updates/notice-of-security-incident-citrix-endpoint-management-cloud-service-r1675/')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Sipas The Hacker News, hacker-i shfrytëzoi një dobësi në një pjesë të vjetër programi që shërbimi përdorte, mori kontrollin e një serveri dhe prej andej arriti te bazat e të dhënave të klientëve. Të dhënat u kopjuan rreth 24 dhjetorit, dhe kompania i njoftoi klientët më 28 dhjetor.</p>
+<p>Në varësi të klientit, mund të jenë marrë emrat, email-et dhe numrat e telefonit të punonjësve, të dhëna për pajisjet, përfshirë historinë e vendndodhjes, si edhe fjalëkalimet, çelësat dhe certifikatat e vendosura në shërbim, për shembull fjalëkalimet e Wi-Fi-t dhe të VPN-së. Kompania nuk ka thënë sa klientë janë prekur.</p>
+<p>Citrix thotë se e ka mbyllur hyrjen e hacker-it, e ka rindërtuar shërbimin dhe ka rregulluar dobësinë. Fjalëkalimet dhe çelësat që i kanë vendosur vetë klientët duhet t\'i ndryshojnë klientët.</p>
+
+<h2>Kë prek</h2>
+<p>Bizneset që përdorin Citrix Endpoint Management në cloud. Këshillat vlejnë për të gjithë klientët, edhe për ata që nuk janë kontaktuar. Kush përdor XenMobile Server duhet të instalojë menjëherë rregullimin e ri, sepse dobësia po shfrytëzohet edhe aty.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> punonjësit mund të marrin email-e, SMS ose telefonata mashtruese që përmendin emrin, email-in ose numrin e tyre. Kjo nuk është provë që mesazhi vjen nga kompania.</p>
+''',
+ veprimi=['Ndryshoni fjalëkalimet e Wi-Fi-t, të VPN-së dhe të llogarive të punës që kalojnë përmes shërbimit.', 'Ndërroni çelësat, token-at dhe certifikatat e lidhura me shërbimin, përfshirë ato të Apple.', 'Kontrolloni pajisjet dhe llogaritë e regjistruara përmes shërbimit për veprime të panjohura që nga 24 dhjetori.', 'Paralajmëroni punonjësit për mesazhe mashtruese që përdorin të dhënat e tyre.'],
+),
+dict(
  slug='papercut-perditesimet-dolen-7-dobesi', foto='papercut-perditesimet-dolen.jpg', kredi=None,
  shkurt=['PaperCut publikoi më 29 dhjetor versionet 26.0.8 dhe 25.0.15, që rregullojnë 7 dobësi, dy prej tyre kritike.','Hacker-at kishin lidhur deri në 4 nga këto dobësi për të marrë kontrollin e serverave të ekspozuar në internet.','Përditësoni sot. Përditësimi nuk e pastron një server që është sulmuar tashmë: kontrolloni për shenja ndërhyrjeje.'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
  data_iso='2026-12-29', data_burimit='29 dhjetor 2026', publikuar='29 dhjetor 2026',

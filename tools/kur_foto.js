@@ -17,6 +17,22 @@ const SKENAT = {
     <p class="tww">⚠️ përditësoni sot · kontrolloni për ndërhyrje</p>
   </div>
   <div class="anash"><p class="viti" style="font-size:96px">PaperCut</p><p class="tit">rregullimi doli</p><p class="nen">për bizneset</p></div>`,
+  'lajme/citrix-endpoint-management-cloud': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📱💻☁️</p>
+    <p class="twt" style="margin:8px 0"><b>Citrix Endpoint Management</b></p>
+    <p class="twu" style="font-size:22px">fjalëkalime Wi-Fi, VPN dhe llogarish të ekspozuara</p>
+    <p class="tww">⚠️ ndryshojini tani</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">Citrix</p><p class="tit">rrjedhje në cloud</p><p class="nen">për bizneset</p></div>`,
+  '2024': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🐢🔍</p>
+    <p class="twt" style="margin:8px 0"><b>SSH pak më i ngadaltë se zakonisht</b></p>
+    <p class="twu" style="font-size:22px">dhe një derë e pasme e fshehur 2 vjet</p>
+    <p class="tww">XZ Utils 5.6.0 dhe 5.6.1</p>
+  </div>
+  <div class="anash"><p class="viti">2024</p><p class="tit">XZ Utils</p><p class="nen">dera e pasme</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>
