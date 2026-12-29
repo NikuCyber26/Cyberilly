@@ -54,3 +54,5 @@ Më mirë asnjë lajm sesa një lajm i dobët ose i pakonfirmuar. Në atë rast 
 5. Një draft për çdo element: Instagram me foton, YouTube (public, categoryId 28, titull + «#shorts») me videon, e njëjta kohë. Pastaj vidiq_social_post_publish.
 
 Kufijtë: përshkrimi i Instagram-it deri në 2 200 shenja; YouTube përmes vidIQ falas lejon vetëm 3 ngarkime në ditë (rifillon në mesnatë sipas orës së Paqësorit), prandaj përparësi kanë lajmet. Elementet e reja postohen menjëherë pas publikimit në faqe; elementet e vjetra presin te `tools/rrjete/radha.txt` dhe dalin rreth 4 në ditë në Instagram (09:00, 12:30, 15:30, 20:30 me orën e Tiranës), duke hequr rreshtin pasi postohen.
+
+Kur kufiri i YouTube-it është plot, Short-i i një elementi të ri shkon te `tools/rrjete/radha_youtube.txt` dhe publikohet me përparësi në ekzekutimin e radhës, para elementeve të vjetra. Nëse vidIQ sugjeron orë tjetër (`pacing`), përdor orën e sugjeruar: postimet në Instagram duhet të jenë të paktën rreth 45 minuta larg njëri-tjetrit.
