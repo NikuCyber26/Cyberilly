@@ -9,6 +9,22 @@ const path = require('path'), fs = require('fs');
 const REPO = path.resolve(__dirname, '..');
 
 const SKENAT = {
+  'lajme/papercut-perditesimet-dolen': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🖨️✅</p>
+    <p class="twt" style="margin:8px 0"><b>26.0.8 · 25.0.15</b></p>
+    <p class="twu" style="font-size:22px">7 dobësi të rregulluara, 2 kritike</p>
+    <p class="tww">⚠️ përditësoni sot · kontrolloni për ndërhyrje</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">PaperCut</p><p class="tit">rregullimi doli</p><p class="nen">për bizneset</p></div>`,
+  '2023': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📂➡️</p>
+    <p class="twt" style="margin:8px 0"><b>2.700 organizata</b></p>
+    <p class="twu" style="font-size:22px">rreth 93,3 milionë njerëz</p>
+    <p class="tww">dobësi e panjohur te MOVEit</p>
+  </div>
+  <div class="anash"><p class="viti">2023</p><p class="tit">MOVEit</p><p class="nen">vjedhje skedarësh në masë</p></div>`,
   'lajme/ivanti-itsm-cloud': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">🛠️☁️</p>

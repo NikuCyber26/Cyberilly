@@ -161,6 +161,12 @@ FJALORI = [
     (r'Uber', 'aplikacion amerikan për taksi dhe dërgesa', True),
     (r'Nvidia', 'kompani amerikane që prodhon procesorë grafikë', True),
     (r'Samsung', 'kompani koreano-jugore e telefonave dhe elektronikës', True),
+    (r'MOVEit', 'program që kompanitë e përdorin për të dërguar skedarë të mëdhenj në mënyrë të sigurt', True),
+    (r'Clop', 'grup ransomware i njohur për vjedhjen e të dhënave në masë', True),
+    (r'Progress Software', 'kompani amerikane e programeve, prodhuesja e MOVEit', True),
+    (r'TechCrunch', 'faqe e njohur amerikane lajmesh për teknologjinë', True),
+    (r'macOS', 'sistemi operativ i kompjuterëve Mac', True),
+    (r'Linux', 'sistem operativ falas, i përdorur shumë në serverë', True),
     # --- persona ---
     (r'Sammy Azdoufal', 'studiues i sigurisë që gjen dobësi në pajisjet «smart» të shtëpisë', True),
     (r'Anna Kournikova', 'tenistja e njohur ruse', True),

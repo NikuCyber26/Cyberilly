@@ -7,6 +7,27 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='papercut-perditesimet-dolen-7-dobesi', foto='papercut-perditesimet-dolen.jpg', kredi=None,
+ shkurt=['PaperCut publikoi më 29 dhjetor versionet 26.0.8 dhe 25.0.15, që rregullojnë 7 dobësi, dy prej tyre kritike.','Hacker-at kishin lidhur deri në 4 nga këto dobësi për të marrë kontrollin e serverave të ekspozuar në internet.','Përditësoni sot. Përditësimi nuk e pastron një server që është sulmuar tashmë: kontrolloni për shenja ndërhyrjeje.'], etiketa='DOBËSI', shtegu='Dobësi dhe përditësime',
+ data_iso='2026-12-29', data_burimit='29 dhjetor 2026', publikuar='29 dhjetor 2026',
+ titulli='PaperCut publikoi rregullimet: 7 dobësi, dy kritike. Bizneset duhet të përditësojnë sot',
+ titulli_kartes='PaperCut: rregullimi doli. Përditësoni në 26.0.8 ose 25.0.15',
+ pershkrimi='PaperCut publikoi versionet 26.0.8 dhe 25.0.15 për PaperCut NG/MF, që rregullojnë 7 dobësi të shfrytëzuara në sulme. Ja çfarë duhet të bëjnë bizneset.',
+ hyrja='Siç kishte njoftuar, <strong>PaperCut</strong> publikoi më 29 dhjetor rregullimet për programin <strong>PaperCut NG/MF</strong>. Versionet <strong>26.0.8 dhe 25.0.15</strong> mbyllin <strong>7 dobësi, dy prej tyre kritike</strong>. Hacker-at (<em>mashtruesit online</em>) kishin lidhur deri në katër prej tyre për të marrë kontrollin e serverave që shiheshin nga interneti.',
+ burimi=dict(emri='The Hacker News', titulli='PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution', autori='Swati Khandelwal', url='https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html',
+   tjeter=('PaperCut: buletini zyrtar i sigurisë, 29 dhjetor 2026', 'https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/')),
+ trupi='''
+<h2>Çfarë u rregullua</h2>
+<p>Dy dobësitë kritike, me pikë 9,2 nga 10, lejojnë që dikush pa llogari të ekzekutojë kod në server, ose që një përdorues i thjeshtë të marrë të drejtat e administratorit, duke regjistruar një emër që sistemi e ngatërron me emrin e një administratori. Pesë dobësitë e tjera lejojnë, ndër të tjera, ndryshimin e cilësimeve të sigurisë dhe parjen ose devijimin e dokumenteve që presin për t\'u printuar.</p>
+<p>Kompania thotë se di për një numër të vogël sulmesh të synuara dhe se ende nuk e ka përcaktuar cilin kombinim dobësish përdorën hacker-at. Disa nga dobësitë u gjetën gjatë hetimit, jo në sulme.</p>
+
+<h2>Çfarë duhet të bëni</h2>
+<p>Versionet 26.0.7 dhe 25.0.14 nuk mjaftojnë. Kush ka versionin 24 ose më të vjetër duhet të kalojë drejtpërdrejt te 26.0.8. Në Linux dhe macOS rekomandohet 26.0.8.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> përditësimi nuk e pastron një server që është sulmuar tashmë. Nëse gjeni shenja ndërhyrjeje, kompania këshillon ta fshini plotësisht serverin, ta rindërtoni dhe të riktheni një kopje rezervë nga para se të nisnin problemet.</p>
+''',
+ veprimi=['Përditësoni sot në versionin 26.0.8 ose 25.0.15.', 'Nëse nuk mund ta përditësoni menjëherë, mbajeni serverin të bllokuar nga interneti, edhe përmes reverse proxy.', 'Kontrolloni për llogari të panjohura, llogari me emra që ngjajnë me administratorët, skedarë .jar të panjohur dhe rinisje të pashpjegueshme.', 'Ruani kopjet rezervë në një vend të sigurt para çdo ndryshimi.'],
+),
+dict(
  slug='ivanti-itsm-cloud-sulm-kredenciale', foto='ivanti-itsm-cloud.jpg', kredi=None,
  shkurt=['Ivanti mbylli platformën e saj në cloud për ndihmën teknike, pasi hacker-at hynë në bazën e të dhënave ku ruheshin kredencialet e klientëve.','Hacker-at i përdorën për t\'u futur në Microsoft 365 të disa kompanive kliente pa kaluar asnjë kontroll MFA.','Bizneset që e përdorin duhet t\'i ndryshojnë menjëherë fjalëkalimet dhe çelësat e lidhur me platformën, duke filluar nga email-i dhe sistemet e hyrjes.'], etiketa='BIZNES', shtegu='Biznesi',
  data_iso='2026-12-23', data_burimit='23 dhjetor 2026', publikuar='28 dhjetor 2026',
