@@ -49,6 +49,22 @@ const SKENAT = {
     <p class="tww">Apple II · disketa me lojëra</p>
   </div>
   <div class="anash"><p class="viti">1982</p><p class="tit">Elk Cloner</p><p class="nen">shaka shkolle</p></div>`,
+  'lajme/iphone-p7-faqe-video-false': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📱🎬</p>
+    <p class="twt" style="margin:8px 0"><b>«Shiko serialin falas»</b></p>
+    <p class="twu" style="font-size:22px">107 faqe false · iPhone të papërditësuar</p>
+    <p class="tww">✅ iOS 27.3.1 ose 18.7.13</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:110px">P7</p><p class="tit">vjedh nga iPhone</p><p class="nen">përditësoni sot</p></div>`,
+  '1994': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🏦☎️</p>
+    <p class="twt" style="margin:8px 0"><b>$10.700.000</b></p>
+    <p class="twu" style="font-size:22px">transferta përmes lidhjes telefonike</p>
+    <p class="tww">pas kësaj: verifikim me pajisje fizike</p>
+  </div>
+  <div class="anash"><p class="viti">1994</p><p class="tit">Citibank</p><p class="nen">vjedhja nga larg</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>

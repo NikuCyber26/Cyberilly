@@ -7,6 +7,27 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='iphone-p7-faqe-video-false-vjedhje', foto='iphone-p7-faqe-video-false.jpg', kredi=None,
+ shkurt=['Mijëra iPhone të papërditësuar u infektuan me P7, një program që vjedh fjalëkalimet, shënimet, fotot dhe portofolat kripto.','Kurthi janë faqe false me seriale të shkurtra, video dhe libra: mjafton të hapet faqja në një iPhone me sistem të vjetër.','Mbrojtja është e thjeshtë: përditësoni iOS në versionin 27.3.1, ose 18.7.13 për telefonat që nuk marrin versionin 27.'], etiketa='IPHONE', shtegu='iPhone',
+ data_iso='2026-12-30', data_burimit='30 dhjetor 2026', publikuar='30 dhjetor 2026',
+ titulli='Faqe false me seriale dhe video infektojnë iPhone-ët e papërditësuar me një program që vjedh fjalëkalimet',
+ titulli_kartes='P7 vjedh nga iPhone-ët e vjetër: përditësoni sot',
+ pershkrimi='Studiuesit gjetën mijëra iPhone të infektuar me P7, që vjedh fjalëkalimet, shënimet dhe portofolat kripto përmes faqeve false me video. Ja si mbroheni.',
+ hyrja='Studiuesit e kompanisë <strong>iVerify</strong> zbuluan se mijëra iPhone në shumë vende janë infektuar me <strong>P7</strong>, një program që vjedh të dhëna. Kurthi janë <strong>faqe false me seriale të shkurtra, video dhe libra</strong>: kur hapen në një iPhone me sistem të vjetër, programi hyn vetë, pa asnjë shkarkim. Hacker-at (<em>mashtruesit online</em>) përdorin të njëjtën familje mjetesh si <a href="darksword-faqe-lajmesh-iphone.html">sulmi me faqet e lajmeve</a> që shkruam më 24 dhjetor.',
+ burimi=dict(emri='The Hacker News', titulli='Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html',
+   tjeter=('iVerify: raporti origjinal i studiuesve', 'https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos')),
+ trupi='''
+<h2>Çfarë vjedh</h2>
+<p>Sipas studiuesve, P7 merr fjalëkalimet e ruajtura në iCloud Keychain, shënimet e Apple Notes, fotot dhe imazhet nga WhatsApp dhe Telegram, listën e aplikacioneve dhe të dhënat e portofolave kripto. Një version i ri lexon edhe çfarë shkruani në aplikacionet e portofolave, pesë herë në sekondë.</p>
+<p>Deri më 22 dhjetor, studiuesit gjetën të paktën 107 faqe aktive që e përhapnin, kryesisht faqe false me seriale të shkurtra dhe libra. Sipas raportimeve, kurthi është shfaqur edhe përmes reklamave.</p>
+
+<h2>Kë prek</h2>
+<p>iPhone-ët që nuk janë përditësuar. Në telefonat shumë të vjetër, me versione nga 13.7 deri në 17.2.1, të njëjtat faqe përdorin një program tjetër vjedhës. iPhone-ët e përditësuar nuk preken nga ky sulm.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> faqet që ofrojnë seriale, filma ose libra falas, sidomos kur ju vijnë përmes reklamave ose mesazheve, janë kurthi më i zakonshëm. Edhe pa shkarkuar asgjë, një telefon i papërditësuar mund të infektohet.</p>
+''',
+ veprimi=['Përditësoni iPhone-in te Cilësimet › Të përgjithshme › Përditësimi i softuerit: versioni 27.3.1 i iOS, ose 18.7.13 për telefonat që nuk marrin versionin 27.', 'Ndizni përditësimet automatike, që telefoni të mos mbetet pas.', 'Mos hapni faqe me seriale, filma ose libra falas që ju vijnë nga reklama ose mesazhe të panjohura.', 'Nëse telefoni juaj ka qenë i vjetër dhe keni hapur faqe të tilla, ndryshoni fjalëkalimet e rëndësishme nga një pajisje tjetër dhe kontrolloni portofolat kripto.'],
+),
+dict(
  slug='ccc-email-te-rreme-paralajmerime-konference', foto='ccc-email-te-rreme.jpg', kredi=None,
  shkurt=['Një hacker përdori sistemin e email-it të organizatorëve të një konference të madhe në Hamburg për të dërguar paralajmërime të rreme sigurie në emër të tyre.','Brenda 18 minutave, email-et arritën në 5.144 adresa, përfshirë njerëz që kishin shkruar vite më parë dhe nuk kishin lidhje me konferencën.','Një email që vjen nga adresa e vërtetë e një organizate mund të jetë prapë i rremë: kontrolloni gjithmonë te faqja zyrtare.'], etiketa='MASHTRIM', shtegu='Mashtrime',
  data_iso='2026-12-30', data_burimit='28 dhjetor 2026', publikuar='30 dhjetor 2026',
