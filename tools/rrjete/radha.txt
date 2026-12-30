@@ -1,7 +1,4 @@
 # Radha e postimeve që presin për rrjetet sociale (më i pari del i pari). Hiq rreshtin pasi postohet.
-lajm:lastpass-limolane-phishing-fjalekalimi-kryesor  # draft vidIQ gati: 0e63901f-44cc-40a9-9bab-22fa70f39084
-kur:2022  # draft vidIQ gati: fa738529-e586-4f8c-9b08-212c3a7a7159
-trend:cloudflare-sulmet-ai-dhjetor-2026  # draft vidIQ gati: 447cc596-e693-4be6-bb57-5ec13abf135f
 lajm:britani-vale-rrjedhjesh-krishtlindje-furnitore
 kur:2021
 lajm:govee-drita-krishtlindjesh-dobesi-14-milione
