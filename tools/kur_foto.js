@@ -33,6 +33,22 @@ const SKENAT = {
     <p class="tww">XZ Utils 5.6.0 dhe 5.6.1</p>
   </div>
   <div class="anash"><p class="viti">2024</p><p class="tit">XZ Utils</p><p class="nen">dera e pasme</p></div>`,
+  'lajme/ccc-email-te-rreme': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📧⚠️</p>
+    <p class="twt" style="margin:8px 0"><b>«Mos udhëtoni! Largohuni menjëherë!»</b></p>
+    <p class="twu" style="font-size:22px">nga adresa e vërtetë · 5.144 adresa në 18 minuta</p>
+    <p class="tww">✅ kontrolloni te faqja zyrtare</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:90px">Email</p><p class="tit">alarm i rremë</p><p class="nen">nga adresa e vërtetë</p></div>`,
+  '1982': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">💾🎮</p>
+    <p class="twt" style="margin:8px 0"><b>ELK CLONER: THE PROGRAM WITH A PERSONALITY</b></p>
+    <p class="twu" style="font-size:22px">poezia që shfaqej çdo herë të 50-të</p>
+    <p class="tww">Apple II · disketa me lojëra</p>
+  </div>
+  <div class="anash"><p class="viti">1982</p><p class="tit">Elk Cloner</p><p class="nen">shaka shkolle</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>

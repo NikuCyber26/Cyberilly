@@ -7,6 +7,29 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='ccc-email-te-rreme-paralajmerime-konference', foto='ccc-email-te-rreme.jpg', kredi=None,
+ shkurt=['Një hacker përdori sistemin e email-it të organizatorëve të një konference të madhe në Hamburg për të dërguar paralajmërime të rreme sigurie në emër të tyre.','Brenda 18 minutave, email-et arritën në 5.144 adresa, përfshirë njerëz që kishin shkruar vite më parë dhe nuk kishin lidhje me konferencën.','Një email që vjen nga adresa e vërtetë e një organizate mund të jetë prapë i rremë: kontrolloni gjithmonë te faqja zyrtare.'], etiketa='MASHTRIM', shtegu='Mashtrime',
+ data_iso='2026-12-30', data_burimit='28 dhjetor 2026', publikuar='30 dhjetor 2026',
+ titulli='Email-e alarmi nga adresa e vërtetë, por të rreme: si u përdor sistemi i një konference për të përhapur panik',
+ titulli_kartes='Email nga adresa e vërtetë, por i rremë: kontrolloni te faqja zyrtare',
+ pershkrimi='Hacker-at dërguan paralajmërime të rreme sigurie nga sistemi i vërtetë i organizatorëve të një konference në Hamburg. Ja çfarë mëson kjo për çdo email alarmi.',
+ hyrja='Më 25 dhjetor, hacker-at (<em>mashtruesit online</em>) gjetën një hyrje të pambrojtur në sistemin që organizatorët e <strong>Chaos Communication Congress</strong> në Hamburg përdorin për t\'u shkruar folësve dhe pjesëmarrësve. Përmes tij dërguan email-e që thoshin se konferenca ishte e rrezikshme dhe se njerëzit duhej të mos udhëtonin ose të largoheshin menjëherë nga qyteti. <strong>Email-et vinin nga adresa e vërtetë e organizatorëve, por paralajmërimet ishin të rreme.</strong>',
+ burimi=dict(emri='The Record', titulli='Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees', autori='Daryna Antoniuk', url='https://therecord.media/cyberattack-targets-hamburg-hacker-conference',
+   tjeter=('CCC: deklarata zyrtare për incidentin', 'https://www.ccc.de/en/disclosure/2026-12-25-request-tracker-incident')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Organizatorët e konferencës përdorin Request Tracker për t\'u shkruar folësve, ekipeve dhe njerëzve që kërkojnë ndihmë. Sipas deklaratës së tyre, një pikë hyrjeje e sistemit nuk kërkonte fjalëkalim. Hacker-at e përdorën për 18 minuta e 7 sekonda dhe email-et arritën në 5.144 adresa. Organizatorët ndaluan edhe 82.849 email-e të tjera para se të niseshin.</p>
+<p>Disa nga marrësit nuk kishin lidhje me konferencën e këtij viti: biseda të vjetra që duhej të ishin fshirë kishin mbetur në sistem, në lista të çaktivizuara. Organizatorët thonë se hacker-at mund të dërgonin email-e, por nuk mund të lexonin bisedat e vjetra apo të merrnin adresat. Ata u dërguan të gjithëve një sqarim dhe një kërkesë për ndjesë të njëjtën mbrëmje.</p>
+<p>Ndihmuan edhe vetë marrësit: disa prej tyre nuk e besuan menjëherë email-in dhe njoftuan organizatorët.</p>
+
+<h2>Pse ka rëndësi për ju</h2>
+<p>Zakonisht ju këshillojmë të kontrolloni adresën e dërguesit. Ky rast tregon se nuk mjafton: kur hacker-at hyjnë në sistemin e një organizate, email-i mashtrues vjen nga adresa e saj e vërtetë.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> një email që ju tremb ose ju kërkon të veproni menjëherë duhet kontrolluar te faqja zyrtare ose me një telefonatë, edhe kur adresa e dërguesit duket e saktë.</p>
+<p>Për bizneset, mësimi është i dyfishtë: mbroni me fjalëkalim çdo hyrje të sistemeve që dërgojnë email-e në emrin tuaj dhe fshini rregullisht të dhënat e vjetra që nuk ju duhen më.</p>
+''',
+ veprimi=['Para se të veproni sipas një email-i alarmi, hapni vetë faqen zyrtare të organizatës dhe kontrolloni nëse ka njoftim.', 'Nëse keni dyshime, telefononi organizatën në numrin që gjeni vetë, jo në atë të email-it.', 'Mos klikoni lidhje dhe mos hapni attachment (<em>bashkëngjitje</em>) në email-e që ju bëjnë presion.', 'Nëse keni biznes, kontrolloni që çdo sistem që dërgon email-e në emrin tuaj kërkon fjalëkalim dhe fshini bisedat e vjetra që nuk ju duhen.'],
+),
+dict(
  slug='citrix-endpoint-management-cloud-rrjedhje', foto='citrix-endpoint-management-cloud.jpg', kredi=None,
  shkurt=['Një hacker vodhi të dhëna klientësh nga shërbimi në cloud Citrix Endpoint Management.','Mund të jenë marrë emra, email-e, numra telefoni, vendndodhje të pajisjeve dhe fjalëkalimet e çelësat që kompanitë kishin vendosur në shërbim.','Bizneset që e përdorin duhet të ndryshojnë fjalëkalimet e Wi-Fi-t, të VPN-së dhe të llogarive që kalojnë përmes shërbimit, dhe të paralajmërojnë punonjësit për mesazhe mashtruese.'], etiketa='BIZNES', shtegu='Biznesi',
  data_iso='2026-12-29', data_burimit='29 dhjetor 2026', publikuar='29 dhjetor 2026',

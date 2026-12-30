@@ -1,4 +1,8 @@
 {
+ "phishing-sherbime-falas-2026": {
+  "mesimi": "Një adresë që mbaron me emrin e një kompanie të njohur nuk është provë që faqja është e sigurt. Hyni vetë te faqja zyrtare.",
+  "shifra": "≈1/3"
+ },
  "sophos-spitalet-ransomware-2026": {
   "mesimi": "Shumica e sulmeve nisin nga një fjalëkalim. Verifikimi me dy hapa e mbyll këtë derë.",
   "shifra": "$1,5M"
