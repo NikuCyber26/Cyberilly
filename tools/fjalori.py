@@ -184,7 +184,10 @@ FJALORI = [
     (r'iCloud Keychain', 'vendi ku iPhone ruan fjalëkalimet tuaja, i sinkronizuar me llogarinë Apple', True),
     (r'Apple Notes', 'aplikacioni i shënimeve në iPhone', True),
     (r'Citibank', 'bankë e madhe amerikane' + _l('https://www.citi.com/'), True),
+    (r'Jamf', 'kompani amerikane që menaxhon dhe mbron pajisjet Apple' + _l('https://www.jamf.com/'), True),
+    (r'NCC Group', 'kompani britanike e sigurisë kibernetike' + _l('https://www.nccgroup.com/'), True),
     # --- persona ---
+    (r'Kevin Mitnick', 'hacker amerikan, 1963–2023', True),
     (r'Vladimir Levin', 'programues rus i dënuar në SHBA për një vjedhje bankare në internet', True),
     (r'Rich Skrenta', 'programues amerikan', True),
     (r'Andres Freund', 'inxhinier softueri që punonte në Microsoft', True),

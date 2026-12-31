@@ -65,6 +65,22 @@ const SKENAT = {
     <p class="tww">pas kësaj: verifikim me pajisje fizike</p>
   </div>
   <div class="anash"><p class="viti">1994</p><p class="tit">Citibank</p><p class="nen">vjedhja nga larg</p></div>`,
+  'lajme/mac-chrome-fals': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">💻⚠️</p>
+    <p class="twt" style="margin:8px 0"><b>«Google Chrome needs a security update»</b></p>
+    <p class="twu" style="font-size:22px">Fjalëkalimi i Mac-ut: ••••••••</p>
+    <p class="tww">❌ Chrome nuk ju kërkon kurrë këtë</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:90px">Mac</p><p class="tit">përditësim i rremë</p><p class="nen">RPG Stealer</p></div>`,
+  '1995': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📞🕵️</p>
+    <p class="twt" style="margin:8px 0"><b>2,5 vjet në arrati</b></p>
+    <p class="twu" style="font-size:22px">telefona të klonuar · dhjetëra rrjete</p>
+    <p class="tww">15 shkurt 1995: arrestimi</p>
+  </div>
+  <div class="anash"><p class="viti">1995</p><p class="tit">Kevin Mitnick</p><p class="nen">hacker-i më i kërkuar</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>

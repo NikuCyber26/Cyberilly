@@ -7,6 +7,27 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='mac-perditesim-chrome-fals-vjedh-fjalekalime', foto='mac-chrome-fals.jpg', kredi=None,
+ shkurt=['Në kompjuterët Mac po përhapet RPG Stealer, një program që shtiret si përditësim i Google Chrome dhe vjedh fjalëkalimet, mesazhet dhe portofolat kripto.','Kurthi nis kur përdoruesi mashtrohet të ngjitë një komandë në aplikacionin Terminal; pastaj dritaret false i kërkojnë fjalëkalimin e Mac-ut.','Chrome nuk ju kërkon kurrë fjalëkalimin e kompjuterit dhe nuk përditësohet përmes komandave që ngjitni vetë.'], etiketa='MAC', shtegu='Mac',
+ data_iso='2026-12-30', data_burimit='30 dhjetor 2026', publikuar='31 dhjetor 2026',
+ titulli='Një «përditësim» i rremë i Chrome në Mac vjedh fjalëkalimet, mesazhet dhe portofolat kripto',
+ titulli_kartes='Kujdes në Mac: «përditësimi i Chrome» që vjedh fjalëkalimet',
+ pershkrimi='RPG Stealer shtiret si përditësim i Chrome në Mac dhe kërkon fjalëkalimin e kompjuterit për të vjedhur fjalëkalime, mesazhe dhe portofola kripto. Ja si ta njihni.',
+ hyrja='Studiuesit e kompanisë <strong>Jamf</strong> zbuluan <strong>RPG Stealer</strong>, një program i ri për Mac që shtiret si <strong>përditësim i Google Chrome</strong>. Hacker-at (<em>mashtruesit online</em>) e nisin me një truk të thjeshtë: e bindin përdoruesin të ngjitë një komandë në aplikacionin <strong>Terminal</strong> (<em>vendi ku Mac-u merr komanda me shkrim</em>). Pas kësaj, programi shfaq dritare që duken si të Chrome dhe kërkon fjalëkalimin e Mac-ut.',
+ burimi=dict(emri='The Hacker News', titulli='New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html',
+   tjeter=('Jamf: raporti origjinal i studiuesve', 'https://www.jamf.com/blog/rpg-stealer-signed-macos-stealer/')),
+ trupi='''
+<h2>Si ju mashtron</h2>
+<p>Programi hap një dritare me ikonën e Chrome dhe titullin «Google Chrome needs a security update» (<em>Google Chrome ka nevojë për një përditësim sigurie</em>) dhe kërkon leje të plotë mbi skedarët. Kur hapni vetë Chrome, del një dritare tjetër që ju kërkon fjalëkalimin e Mac-ut për ta «përditësuar». Programi kërkon edhe frazat e rikuperimit të portofolave fizike kripto Ledger dhe Trezor.</p>
+<p>Programi ishte i nënshkruar me një certifikatë të vlefshme zhvilluesi të Apple, prandaj në fillim dukej i besueshëm. Sipas artikullit, Apple e ka anuluar certifikatën pasi u njoftua nga studiuesit.</p>
+
+<h2>Çfarë vjedh</h2>
+<p>Fjalëkalimet dhe cookies e shfletuesve, fjalëkalimet e ruajtura në Mac, të dhëna nga aplikacionet e fjalëkalimeve si 1Password, Bitwarden dhe KeePassXC, bisedat nga Telegram, Signal, WhatsApp dhe iMessage, shënimet, kodet rezervë të verifikimit me dy hapa dhe skedarë nga dosjet Desktop, Documents dhe Downloads. Me cookies e vjedhura, hacker-at mund të hyjnë në llogaritë tuaja pa e ditur fjalëkalimin.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> asnjë faqe e vërtetë nuk ju kërkon të kopjoni dhe të ngjitni një komandë në Terminal për të «rregulluar» ose «përditësuar» diçka. Nëse një faqe ju kërkon këtë, mbylleni menjëherë.</p>
+''',
+ veprimi=['Mos ngjitni kurrë në Terminal komanda që ju jep një faqe interneti, një reklamë ose një mesazh.', 'Përditësoni Chrome vetëm nga brenda tij: menyja › Ndihma › Rreth Google Chrome.', 'Mos e shkruani fjalëkalimin e Mac-ut në dritare që dalin papritur për një «përditësim».', 'Mos shkruani kurrë frazën e rikuperimit të portofolit kripto në asnjë dritare ose faqe.', 'Nëse e keni ngjitur një komandë të tillë, ndryshoni fjalëkalimet e rëndësishme nga një pajisje tjetër, dilni nga të gjitha seancat dhe kërkoni ndihmë nga një specialist.'],
+),
+dict(
  slug='iphone-p7-faqe-video-false-vjedhje', foto='iphone-p7-faqe-video-false.jpg', kredi=None,
  shkurt=['Mijëra iPhone të papërditësuar u infektuan me P7, një program që vjedh fjalëkalimet, shënimet, fotot dhe portofolat kripto.','Kurthi janë faqe false me seriale të shkurtra, video dhe libra: mjafton të hapet faqja në një iPhone me sistem të vjetër.','Mbrojtja është e thjeshtë: përditësoni iOS në versionin 27.3.1, ose 18.7.13 për telefonat që nuk marrin versionin 27.'], etiketa='IPHONE', shtegu='iPhone',
  data_iso='2026-12-30', data_burimit='30 dhjetor 2026', publikuar='30 dhjetor 2026',
