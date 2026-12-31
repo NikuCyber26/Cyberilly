@@ -7,6 +7,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='zoho-hacker-te-dhena-klientesh-faturat', foto='zoho-te-dhena-klientesh.jpg', kredi=None,
+ shkurt=['Zoho konfirmoi se hacker-at morën kontrollin e llogarive të punës së dy punonjësve dhe kopjuan të dhëna nga sistemi ku ruhen të dhënat e klientëve.','Mund të jenë marrë emra, email-e, numra telefoni, adresa, si dhe detaje të abonimeve, faturave, pagesave dhe kontratave.','Rreziku kryesor për bizneset janë faturat dhe kërkesat e rreme për pagesë në një llogari tjetër bankare.'], etiketa='BIZNES', shtegu='Biznese',
+ data_iso='2026-12-31', data_burimit='31 dhjetor 2026', publikuar='31 dhjetor 2026',
+ titulli='Zoho: hacker-at morën të dhënat e klientëve dhe të faturave. Kujdes nga kërkesat e rreme për pagesë',
+ titulli_kartes='Bizneset me Zoho: kujdes nga faturat e rreme',
+ pershkrimi='Zoho konfirmoi se hacker-at kopjuan të dhëna klientësh, abonimesh dhe faturash pasi morën dy llogari punonjësish. Ja si ta mbroni biznesin nga pagesat e rreme.',
+ hyrja='Kompania indiane <a href="https://www.zoho.com/" target="_blank" rel="noopener"><strong>Zoho</strong></a>, që ofron email, kontabilitet dhe programe të tjera për biznese, konfirmoi se hacker-at (<em>mashtruesit online</em>) morën kontrollin e <strong>llogarive të punës së dy punonjësve</strong> përmes manipulimit të njerëzve. Me njërën prej tyre, kopjuan informacion nga sistemi ku kompania ruan të dhënat e klientëve. Zoho thotë se <strong>fjalëkalimet, kartat bankare dhe të dhënat që klientët mbajnë në aplikacionet e saj nuk janë prekur</strong>.',
+ burimi=dict(emri='The Hacker News', titulli='Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts', autori='Swati Khandelwal', url='https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html',
+   tjeter=('Zoho: njoftimi zyrtar i sigurisë', 'https://www.zoho.com/blog/general/security-notice.html')),
+ trupi='''
+<h2>Çfarë mund të jetë marrë</h2>
+<p>Sipas njoftimit të kompanisë, mund të jenë marrë emrat, pozicionet e punës, adresat e email-it, numrat e telefonit, emrat dhe adresat e kompanive, si dhe detaje të abonimeve, rinovimeve, faturave, pagesave dhe kontratave. Mund të jenë marrë edhe shënimet e bisedave të klientëve me ekipet e shitjes dhe të ndihmës.</p>
+<p>Zoho nuk ka thënë sa klientë janë prekur, as kur hynë hacker-at. Kompania thotë se i ka mbyllur hyrjet, i ka siguruar dy llogaritë dhe po i kontakton drejtpërdrejt klientët e prekur.</p>
+
+<h2>Pse ka rëndësi për bizneset e vogla</h2>
+<p>Kur hacker-at dinë kë paguani, sa paguani dhe kur ju skadon abonimi, mund të dërgojnë një faturë ose një email që duket krejt i vërtetë dhe t\'ju kërkojnë ta bëni pagesën në një llogari tjetër bankare.</p>
+<p>Zoho thotë se nuk do t\'ju kërkojë kurrë fjalëkalime ose kode verifikimi me telefon a email, as të miratoni një hyrje që nuk e keni nisur ju, as pagesë në llogari personale, me karta dhuratë ose në kriptomonedha.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> çdo mesazh ose telefonatë që ju kërkon të paguani në një llogari të re bankare duhet verifikuar përpara pagesës, duke telefonuar furnitorin në numrin që e keni vetë, jo në atë që ju jep mesazhi.</p>
+''',
+ veprimi=['Mos paguani asnjë faturë në një llogari bankare të re pa e verifikuar me telefon te furnitori, në numrin që e keni vetë.', 'Paralajmëroni personin që merret me pagesat dhe financat në biznesin tuaj.', 'Mos jepni kurrë fjalëkalime ose kode verifikimi me telefon ose email, edhe kur thonë se janë nga Zoho.', 'Mos miratoni në telefon një hyrje në llogari që nuk e keni nisur vetë.', 'Ndizni verifikimin me dy hapa në llogarinë tuaj Zoho, nëse nuk e keni ndezur.'],
+),
+dict(
  slug='mac-perditesim-chrome-fals-vjedh-fjalekalime', foto='mac-chrome-fals.jpg', kredi=None,
  shkurt=['Në kompjuterët Mac po përhapet RPG Stealer, një program që shtiret si përditësim i Google Chrome dhe vjedh fjalëkalimet, mesazhet dhe portofolat kripto.','Kurthi nis kur përdoruesi mashtrohet të ngjitë një komandë në aplikacionin Terminal; pastaj dritaret false i kërkojnë fjalëkalimin e Mac-ut.','Chrome nuk ju kërkon kurrë fjalëkalimin e kompjuterit dhe nuk përditësohet përmes komandave që ngjitni vetë.'], etiketa='MAC', shtegu='Mac',
  data_iso='2026-12-30', data_burimit='30 dhjetor 2026', publikuar='31 dhjetor 2026',

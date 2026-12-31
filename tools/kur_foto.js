@@ -81,6 +81,22 @@ const SKENAT = {
     <p class="tww">15 shkurt 1995: arrestimi</p>
   </div>
   <div class="anash"><p class="viti">1995</p><p class="tit">Kevin Mitnick</p><p class="nen">hacker-i më i kërkuar</p></div>`,
+  '1992': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">💾🎨</p>
+    <p class="twt" style="margin:8px 0"><b>6 mars 1992</b></p>
+    <p class="twu" style="font-size:22px">qindra të infektuar · frikë për miliona</p>
+    <p class="tww">mbrojtja: kopje rezervë</p>
+  </div>
+  <div class="anash"><p class="viti">1992</p><p class="tit">Michelangelo</p><p class="nen">paniku i virusit</p></div>`,
+  'lajme/zoho-te-dhena-klientesh': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🧾⚠️</p>
+    <p class="twt" style="margin:8px 0"><b>«Ju lutem paguani në llogarinë tonë të re»</b></p>
+    <p class="twu" style="font-size:22px">emra · email-e · fatura · kontrata</p>
+    <p class="tww">✅ verifikoni me telefon para pagesës</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">Zoho</p><p class="tit">të dhëna klientësh</p><p class="nen">për bizneset</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>
