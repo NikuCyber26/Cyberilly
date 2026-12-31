@@ -486,7 +486,7 @@ faqe('kanali', 'Videot e Cyberilly: siguria me shembuj nga jeta e përditshme', 
 # Foto: një foto falas nga Unsplash, e prerë 1200×630 te assets/img/trendet/<id>.jpg, kredia = ('Fotografi', 'lidhja e fotos').
 # Nëse nuk gjendet foto e përshtatshme: node tools/trend_foto.js <id> "<shifra>" "<titulli i shkurtër>" "<burimi · data>" dhe kredia = None.
 TRENDET = [
- ('ncc-ransomware-rekord-nentor-2026', '31 dhjetor 2026', 'Nëntori 2026: rekord i sulmeve që mbajnë skedarët peng, 1.319 në një muaj',
+ ('ncc-ransomware-rekord-nentor-2026', '17 dhjetor 2026', 'Nëntori 2026: rekord i sulmeve që mbajnë skedarët peng, 1.319 në një muaj',
   'Sipas NCC Group, në nëntor 2026 u regjistruan 1.319 sulme ransomware (<em>skedarët peng për pagesë</em>) në botë, 15% më shumë se në tetor dhe 88% më shumë se në nëntor 2025. Është shifra më e lartë mujore që kompania ka regjistruar ndonjëherë. Amerika e Veriut kishte 55% të sulmeve dhe Evropa 19%, ndërsa për herë të parë këtë vit sektori më i goditur ishin bizneset që shesin produkte dhe shërbime për konsumatorët.',
   'NCC Group', 'https://www.nccgroup.com/newsroom/global-ransomware-attacks-hit-all-time-high-in-november-2026-according-to-ncc-group/', None),
  ('phishing-sherbime-falas-2026', '30 dhjetor 2026', 'Pothuajse një e treta e faqeve të phishing-ut ngrihen në shërbime falas të kompanive të njohura',
