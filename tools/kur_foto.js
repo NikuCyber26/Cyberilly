@@ -97,6 +97,22 @@ const SKENAT = {
     <p class="tww">✅ verifikoni me telefon para pagesës</p>
   </div>
   <div class="anash"><p class="viti" style="font-size:96px">Zoho</p><p class="tit">të dhëna klientësh</p><p class="nen">për bizneset</p></div>`,
+  '1998': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">🏛️🎤</p>
+    <p class="twt" style="margin:8px 0"><b>«30 minuta»</b></p>
+    <p class="twu" style="font-size:22px">7 hacker-a para Senatit amerikan</p>
+    <p class="tww">19 maj 1998</p>
+  </div>
+  <div class="anash"><p class="viti">1998</p><p class="tit">L0pht</p><p class="nen">paralajmërimi i hershëm</p></div>`,
+  'lajme/android-post-kuantik': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📱🔐</p>
+    <p class="twt" style="margin:8px 0"><b>Android 12 e më i ri</b></p>
+    <p class="twu" style="font-size:22px">lidhje të koduara për epokën kuantike</p>
+    <p class="tww">✅ automatike, pa asnjë veprim nga ju</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:90px">Android</p><p class="tit">mbrojtje post-kuantike</p><p class="nen">Google</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>

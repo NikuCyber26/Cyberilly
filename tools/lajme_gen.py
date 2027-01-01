@@ -7,6 +7,27 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='android-mbrojtje-post-kuantike-lidhjet', foto='android-post-kuantik.jpg', kredi=None,
+ shkurt=['Google nisi të shtojë mbrojtjen post-kuantike te lidhjet e koduara të telefonave Android 12 e më të rinj që e mbështesin.','Qëllimi: që të dhënat që kalojnë sot në internet të mos mund të lexohen vite më vonë, kur të ekzistojnë kompjuterë kuantikë.','Për përdoruesit nuk duhet bërë asgjë; ndryshimet i bëjnë Google dhe zhvilluesit e aplikacioneve.'], etiketa='ANDROID', shtegu='Android',
+ data_iso='2026-12-31', data_burimit='31 dhjetor 2026', publikuar='1 janar 2027',
+ titulli='Android merr mbrojtje post-kuantike për lidhjet e koduara: një lajm i mirë që nuk kërkon asgjë nga ju',
+ titulli_kartes='Lajm i mirë për Android: lidhje të koduara për epokën kuantike',
+ pershkrimi='Google po shton mbrojtjen post-kuantike te lidhjet e koduara të Android 12 e më të rinj. Ja çfarë do të thotë për ju dhe pse nuk keni nevojë të bëni asgjë.',
+ hyrja='Google njoftoi se telefonat <strong>Android 12 e më të rinj</strong> që e mbështesin po marrin <strong>mbrojtjen post-kuantike</strong> (<em>kodim që i reziston edhe kompjuterëve kuantikë të së ardhmes</em>) për lidhjet e koduara me faqet dhe shërbimet në internet. Ky është një lajm i mirë: <strong>ju nuk keni nevojë të bëni asgjë</strong>.',
+ burimi=dict(emri='The Hacker News', titulli='Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices', autori='Ravie Lakshmanan', url='https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html',
+   tjeter=('Android Developers: njoftimi zyrtar', 'https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era')),
+ trupi='''
+<h2>Pse ka rëndësi</h2>
+<p>Sot, kur telefoni juaj lidhet me një faqe ose aplikacion, të dhënat kodohen që askush të mos i lexojë gjatë rrugës. Ekspertët paralajmërojnë se hacker-at (<em>mashtruesit online</em>) mund t\'i ruajnë sot të dhënat e koduara dhe t\'i zbërthejnë vite më vonë, kur të ekzistojnë kompjuterë kuantikë mjaftueshëm të fuqishëm. Mbrojtja e re e bën këtë shumë më të vështirë.</p>
+<p>Sipas Google, telefonat Android që e mbështesin do ta përdorin mbrojtjen e re si zgjedhjen e parë gjatë janarit 2027. Kur faqja ose shërbimi në anën tjetër nuk e mbështet, lidhja mbetet e koduar me mënyrat e deritanishme.</p>
+
+<h2>Kë prek</h2>
+<p>Telefonat me Android 12 e më të rinj që e mbështesin. Punën kryesore e bëjnë Google dhe zhvilluesit e aplikacioneve, të cilëve Google u ka dhënë udhëzime si të përgatiten.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> mbrojtja e lidhjeve nuk ju mbron nga mashtrimet. Nëse hapni një faqe false ose instaloni një aplikacion të rremë, të dhënat shkojnë prapë te hacker-at. Instaloni aplikacione vetëm nga Google Play.</p>
+''',
+ veprimi=['Nuk keni nevojë të ndryshoni asnjë cilësim: mbrojtja vjen vetë.', 'Mbani telefonin të përditësuar te Cilësimet › Sistemi › Përditësimi i softuerit.', 'Përditësoni aplikacionet nga Google Play, sepse ndryshimet arrijnë edhe përmes tyre.', 'Nëse telefoni juaj ka Android më të vjetër se versioni 12, kontrolloni nëse merr ende përditësime; nëse jo, mendoni për një telefon më të ri.'],
+),
+dict(
  slug='zoho-hacker-te-dhena-klientesh-faturat', foto='zoho-te-dhena-klientesh.jpg', kredi=None,
  shkurt=['Zoho konfirmoi se hacker-at morën kontrollin e llogarive të punës së dy punonjësve dhe kopjuan të dhëna nga sistemi ku ruhen të dhënat e klientëve.','Mund të jenë marrë emra, email-e, numra telefoni, adresa, si dhe detaje të abonimeve, faturave, pagesave dhe kontratave.','Rreziku kryesor për bizneset janë faturat dhe kërkesat e rreme për pagesë në një llogari tjetër bankare.'], etiketa='BIZNES', shtegu='Biznese',
  data_iso='2026-12-31', data_burimit='31 dhjetor 2026', publikuar='31 dhjetor 2026',
