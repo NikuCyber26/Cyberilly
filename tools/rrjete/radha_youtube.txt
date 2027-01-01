@@ -4,3 +4,5 @@ kur-1992
 lajm-android-mbrojtje-post-kuantike-lidhjet
 trend-ai-skedare-llogari-personale-2026
 kur-1998
+lajm-zapier-rrjedhje-kredenciale-automatizimet
+kur-2002
