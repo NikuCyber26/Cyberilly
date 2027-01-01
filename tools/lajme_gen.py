@@ -7,6 +7,29 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='zapier-rrjedhje-kredenciale-automatizimet', foto='zapier-kredenciale.jpg', kredi=None,
+ shkurt=['Zapier njoftoi se hacker-at përdorën llogarinë e një punonjësi dhe panë të dhëna klientësh dhe cilësimet e automatizimeve, nga 30 marsi deri më 27 korrik 2026.','Fjalëkalimet dhe kodet e hyrjes që janë shkruar drejtpërdrejt brenda automatizimeve duhen konsideruar të zbuluara.','Lidhjet e zakonshme me aplikacionet e tjera nuk duket të jenë prekur; ndryshoni kodet e shkruara me dorë dhe ndizni verifikimin me dy hapa.'], etiketa='BIZNES', shtegu='Biznese',
+ data_iso='2027-01-01', data_burimit='31 dhjetor 2026', publikuar='1 janar 2027',
+ titulli='Zapier: hacker-at panë cilësimet e automatizimeve. Ndryshoni kodet që keni shkruar brenda tyre',
+ titulli_kartes='Bizneset me Zapier: ndryshoni kodet e shkruara në automatizime',
+ pershkrimi='Zapier njoftoi se hacker-at panë të dhëna klientësh dhe cilësimet e automatizimeve për katër muaj. Ja çfarë duhet të bëjë biznesi juaj tani.',
+ hyrja='Kompania amerikane <a href="https://zapier.com/" target="_blank" rel="noopener"><strong>Zapier</strong></a>, që lidh aplikacionet e punës me njëri-tjetrin që detyrat të kryhen vetë (p.sh. çdo email i ri të ruhet automatikisht në një tabelë), njoftoi se hacker-at (<em>mashtruesit online</em>) përdorën <strong>llogarinë e një punonjësi</strong> për të parë të dhëna klientësh dhe cilësimet e automatizimeve, <strong>nga 30 marsi deri më 27 korrik 2026</strong>.',
+ burimi=dict(emri='The Hacker News', titulli='Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens', autori='Ravie Lakshmanan', url='https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html',
+   tjeter=('Zapier: njoftimi zyrtar i sigurisë', 'https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool')),
+ trupi='''
+<h2>Çfarë mund të jetë parë</h2>
+<p>Sipas njoftimit zyrtar, hacker-at hynë në një mjet të brendshëm analizash të kompanisë dhe panë emra klientësh, adresa email-i, fjalëkalime në formë të koduar (jo të lexueshme) dhe një pjesë të mesazheve me ekipin e ndihmës. Panë edhe cilësimet e Zap-eve (<em>automatizimet që krijoni në Zapier</em>), përfshirë ato të ndalura ose të fshira.</p>
+<p>Rreziku më i madh: kodet e hyrjes dhe fjalëkalimet që dikush i ka shkruar <strong>drejtpërdrejt brenda hapave të një automatizimi</strong>, në vend që të lidhte aplikacionin në mënyrën e zakonshme. Zapier thotë që këto duhen konsideruar të zbuluara. Për lidhjet e zakonshme me aplikacionet e tjera, kompania thotë se nuk ka prova që janë prekur.</p>
+<p>Zapier nuk ka thënë sa klientë janë prekur, as si u mor llogaria e punonjësit. Kompania thotë se e ka mbyllur hyrjen dhe do t\'i kontaktojë drejtpërdrejt klientët që duhet të bëjnë diçka.</p>
+
+<h2>Pse ka rëndësi për bizneset e vogla</h2>
+<p>Shumë biznese të vogla përdorin Zapier për të lidhur email-in, tabelat, dyqanin online ose programin e faturave. Nëse dikush ka shkruar aty një fjalëkalim ose kod hyrjeje, hacker-at mund ta përdorin për të hyrë në ato shërbime.</p>
+<p>Sipas Zapier, nuk mjafton të ndalni ose të fshini automatizimin: kodi duhet ndryshuar te shërbimi ku përdoret.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> Zapier thotë se nuk ju kërkon kurrë fjalëkalime ose kode hyrjeje me email, telefon ose chat. Pas një njoftimi të tillë, hacker-at shpesh dërgojnë mesazhe të rreme «nga ekipi i sigurisë».</p>
+''',
+ veprimi=['Kontrolloni nëse në automatizimet tuaja ka fjalëkalime ose kode hyrjeje të shkruara me dorë; Zapier ka nxjerrë një mjet pastrimi për t\'i gjetur.', 'Ndryshoni ato fjalëkalime dhe kode te shërbimi ku përdoren, edhe nëse automatizimi është ndalur ose fshirë.', 'Lidhini aplikacionet përmes lidhjeve të zakonshme të Zapier, jo duke shkruar kodet brenda hapave.', 'Ndizni verifikimin me dy hapa në llogarinë tuaj Zapier.', 'Mos jepni kurrë fjalëkalime ose kode me email, telefon ose chat, edhe kur thonë se janë nga Zapier.'],
+),
+dict(
  slug='android-mbrojtje-post-kuantike-lidhjet', foto='android-post-kuantik.jpg', kredi=None,
  shkurt=['Google nisi të shtojë mbrojtjen post-kuantike te lidhjet e koduara të telefonave Android 12 e më të rinj që e mbështesin.','Qëllimi: që të dhënat që kalojnë sot në internet të mos mund të lexohen vite më vonë, kur të ekzistojnë kompjuterë kuantikë.','Për përdoruesit nuk duhet bërë asgjë; ndryshimet i bëjnë Google dhe zhvilluesit e aplikacioneve.'], etiketa='ANDROID', shtegu='Android',
  data_iso='2026-12-31', data_burimit='31 dhjetor 2026', publikuar='1 janar 2027',

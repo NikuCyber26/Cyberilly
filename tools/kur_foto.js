@@ -113,6 +113,22 @@ const SKENAT = {
     <p class="tww">✅ automatike, pa asnjë veprim nga ju</p>
   </div>
   <div class="anash"><p class="viti" style="font-size:90px">Android</p><p class="tit">mbrojtje post-kuantike</p><p class="nen">Google</p></div>`,
+  '2002': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📧🛡️</p>
+    <p class="twt" style="margin:8px 0"><b>«Trustworthy Computing»</b></p>
+    <p class="twu" style="font-size:22px">siguria · privatësia · besueshmëria</p>
+    <p class="tww">15 janar 2002</p>
+  </div>
+  <div class="anash"><p class="viti">2002</p><p class="tit">Microsoft</p><p class="nen">siguria që në fillim</p></div>`,
+  'lajme/zapier-kredenciale': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">⚙️🔑</p>
+    <p class="twt" style="margin:8px 0"><b>Kode të shkruara brenda automatizimeve</b></p>
+    <p class="twu" style="font-size:22px">30 mars – 27 korrik 2026</p>
+    <p class="tww">✅ ndryshojini dhe ndizni verifikimin me dy hapa</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:96px">Zapier</p><p class="tit">kode në rrezik</p><p class="nen">për bizneset</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>
