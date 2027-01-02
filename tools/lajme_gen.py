@@ -7,6 +7,28 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='whatsapp-business-kode-te-vjedhura-mesazhe-bizneseve',
+ foto='whatsapp-business-kode.jpg', kredi=None,
+ shkurt=['Hacker-at mblodhën të paktën 23.926 kode hyrjeje për WhatsApp Business, me të cilat mund të dërgojnë mesazhe në emër të bizneseve të vërteta.','Mesazhi i rremë shfaqet te biseda që keni tashmë me bankën ose dyqanin, me emrin e tij dhe ndonjëherë me shenjën e verifikimit.','Asnjë kompani serioze nuk ju kërkon kodin personal të kartës, kodin e verifikimit ose numrin e kartës në chat.'], etiketa='WHATSAPP', shtegu='WhatsApp',
+ data_iso='2027-01-02', data_burimit='2 janar 2027', publikuar='2 janar 2027',
+ titulli='WhatsApp Business: hacker-at mund të shkruajnë në emër të bankave dhe dyqaneve',
+ titulli_kartes='Mesazh nga «banka» në WhatsApp? Verifikojeni para se të veproni',
+ pershkrimi='Hacker-at vodhën kode hyrjeje për WhatsApp Business dhe mund të shkruajnë në emër të bizneseve të vërteta. Ja si e dalloni mashtrimin.',
+ hyrja='Kompania e sigurisë <a href="https://www.cloudsek.com/" target="_blank" rel="noopener"><strong>CloudSEK</strong></a> zbuloi se hacker-at (<em>mashtruesit online</em>) kanë mbledhur <strong>të paktën 23.926 token</strong> të Meta-s për WhatsApp Business, pra kodet me të cilat bizneset dërgojnë mesazhe automatike te klientët. Kush ka një kod të vlefshëm mund të shkruajë <strong>në emër të një banke, dyqani ose institucioni të vërtetë</strong>, pa fjalëkalim dhe pa telefonin e tyre.',
+ burimi=dict(emri='The Hacker News', titulli='Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses', autori='Swati Khandelwal', url='https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html',
+   tjeter=('CloudSEK: raporti i studiuesve', 'https://www.cloudsek.com/blog/large-scale-ai-attack-on-whatsapp-business-partners-16-000-organisations-exposed')),
+ trupi='''
+<h2>Çfarë ndodhi</h2>
+<p>Sipas CloudSEK, kodet u morën kryesisht duke sulmuar kompanitë që u ofrojnë bizneseve shërbimin e mesazheve në WhatsApp: të paktën 90 të tilla u synuan dhe 55 mund të jenë komprometuar. Kode të tjera u gjetën në programe të publikuara gabimisht në internet ose te të dhënat e vjedhura nga kompjuterë të infektuar. Studiuesit thonë se mund të preken të paktën 16.000 organizata dhe se sulmi vazhdon.</p>
+<p>WhatsApp nuk është hakuar dhe llogaritë personale nuk preken. Por një mesazh i dërguar me një kod të vjedhur shfaqet <strong>te biseda që keni tashmë me atë biznes</strong>, me emrin e tij dhe, te llogaritë e verifikuara, me shenjën e verifikimit. Studiuesit treguan një mesazh prove nga llogaria e verifikuar e një banke të madhe, pa e përmendur emrin. Deri tani nuk raportohet asnjë klient i mashtruar.</p>
+
+<h2>Pse është e rrezikshme</h2>
+<p>Jemi mësuar t\'u besojmë bisedave të vjetra me bankën, dyqanin ose postën. Kjo e bën mesazhin e rremë shumë më bindës se një mesazh nga një numër i panjohur.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> edhe nëse mesazhi vjen nga llogaria e vërtetë e biznesit, me shenjën e verifikimit, mos jepni kurrë PIN-in, kodin që ju vjen me SMS ose numrin e kartës në chat, dhe mos instaloni aplikacione sepse jua kërkon mesazhi.</p>
+''',
+ veprimi=['Për çdo kërkesë për pagesë, instalim aplikacioni ose konfirmim identiteti, verifikojeni te aplikacioni zyrtar i kompanisë ose duke telefonuar numrin e saj zyrtar.', 'Mos klikoni lidhje në mesazhe që ju nxitojnë, edhe kur vijnë nga një bisedë e vjetër me një biznes.', 'Tregojuani këtë prindërve dhe të afërmve që përdorin WhatsApp për bankën ose blerjet.', 'Për bizneset që përdorin WhatsApp Business: pyesni ofruesin tuaj nëse është prekur, ndërroni kodet e hyrjes (sidomos ato që nuk skadojnë kurrë) dhe kontrolloni mesazhet dhe ndryshimet e fundit në llogari.'],
+),
+dict(
  slug='iphone-d0wnp0ur-faqe-te-hakuara-perditesoni', foto='iphone-d0wnp0ur.jpg', kredi=None,
  shkurt=['Studiuesit gjetën d0wnp0ur, një grup mjetesh sulmi që synon iPhone dhe iPad me versione të vjetra përmes faqeve të hakuara, pa klikuar asgjë.','Prek iPhone-ët me versionet 27.0 deri në 27.2.1; Apple i ka mbyllur dobësitë me përditësimet e dhjetorit.','Mjafton të përditësoni telefonin: te Cilësimet › Të përgjithshme › Përditësimi i softuerit.'], etiketa='IPHONE', shtegu='iPhone',
  data_iso='2027-01-02', data_burimit='2 janar 2027', publikuar='2 janar 2027',

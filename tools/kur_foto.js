@@ -145,6 +145,22 @@ const SKENAT = {
     <p class="tww">✅ përditësoni në versionin më të ri</p>
   </div>
   <div class="anash"><p class="viti" style="font-size:90px">iPhone</p><p class="tit">d0wnp0ur</p><p class="nen">përditësoni tani</p></div>`,
+  '1990': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">👑📬</p>
+    <p class="twt" style="margin:8px 0"><b>Prestel, 1984–1985</b></p>
+    <p class="twu" style="font-size:22px">kutia e mesazheve e Princit Philip</p>
+    <p class="tww">1990: hyrja pa leje bëhet krim</p>
+  </div>
+  <div class="anash"><p class="viti">1990</p><p class="tit">ligji i ri</p><p class="nen">hyrja pa leje = krim</p></div>`,
+  'lajme/whatsapp-business-kode': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">💬🔑</p>
+    <p class="twt" style="margin:8px 0"><b>23.926 kode WhatsApp Business</b></p>
+    <p class="twu" style="font-size:22px">mesazhe në emër të bizneseve të vërteta</p>
+    <p class="tww">❌ mos jepni PIN ose kode në chat</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:80px">WhatsApp</p><p class="tit">Business</p><p class="nen">verifikoni para se të veproni</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>
