@@ -129,6 +129,22 @@ const SKENAT = {
     <p class="tww">✅ ndryshojini dhe ndizni verifikimin me dy hapa</p>
   </div>
   <div class="anash"><p class="viti" style="font-size:96px">Zapier</p><p class="tit">kode në rrezik</p><p class="nen">për bizneset</p></div>`,
+  '1991': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">✉️🔒</p>
+    <p class="twt" style="margin:8px 0"><b>PGP: «Pretty Good Privacy»</b></p>
+    <p class="twu" style="font-size:22px">kodim falas për email-et e të gjithëve</p>
+    <p class="tww">1993: hetim për «eksport municionesh»</p>
+  </div>
+  <div class="anash"><p class="viti">1991</p><p class="tit">PGP</p><p class="nen">kodimi si «armë»</p></div>`,
+  'lajme/iphone-d0wnp0ur': `
+  <div class="twc" style="text-align:center">
+    <p style="font-size:90px;margin:0">📱🕸️</p>
+    <p class="twt" style="margin:8px 0"><b>iPhone me versionet 27.0 – 27.2.1</b></p>
+    <p class="twu" style="font-size:22px">faqe të hakuara, pa klikuar asgjë</p>
+    <p class="tww">✅ përditësoni në versionin më të ri</p>
+  </div>
+  <div class="anash"><p class="viti" style="font-size:90px">iPhone</p><p class="tit">d0wnp0ur</p><p class="nen">përditësoni tani</p></div>`,
   '2023': `
   <div class="twc" style="text-align:center">
     <p style="font-size:90px;margin:0">📂➡️</p>

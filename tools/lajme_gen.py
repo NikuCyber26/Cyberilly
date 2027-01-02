@@ -7,6 +7,27 @@ PUBLIKUAR = '15 dhjetor 2026'
 
 LAJMET = [
 dict(
+ slug='iphone-d0wnp0ur-faqe-te-hakuara-perditesoni', foto='iphone-d0wnp0ur.jpg', kredi=None,
+ shkurt=['Studiuesit gjetën d0wnp0ur, një grup mjetesh sulmi që synon iPhone dhe iPad me versione të vjetra përmes faqeve të hakuara, pa klikuar asgjë.','Prek iPhone-ët me versionet 27.0 deri në 27.2.1; Apple i ka mbyllur dobësitë me përditësimet e dhjetorit.','Mjafton të përditësoni telefonin: te Cilësimet › Të përgjithshme › Përditësimi i softuerit.'], etiketa='IPHONE', shtegu='iPhone',
+ data_iso='2027-01-02', data_burimit='2 janar 2027', publikuar='2 janar 2027',
+ titulli='iPhone: faqe të hakuara përpiqen të vjedhin të dhëna nga telefonat e papërditësuar',
+ titulli_kartes='iPhone i papërditësuar? Faqe të hakuara po e provojnë',
+ pershkrimi='Studiuesit gjetën d0wnp0ur, mjete sulmi që synojnë iPhone-ët e papërditësuar përmes faqeve të hakuara. Ja si mbroheni.',
+ hyrja='Studiuesit e kompanive të sigurisë <a href="https://www.iverify.com/" target="_blank" rel="noopener"><strong>iVerify</strong></a> dhe <a href="https://report-uri.com/" target="_blank" rel="noopener"><strong>Report URI</strong></a> (shërbim që mbledh sinjalizimet e sigurisë nga shfletuesit për faqet e internetit) gjetën <strong>d0wnp0ur</strong>, një grup mjetesh sulmi që hacker-at (<em>mashtruesit online</em>) e kanë vendosur në faqe interneti të hakuara. Synon <strong>iPhone dhe iPad me versione të vjetra</strong> që hapin këto faqe në Safari, <strong>pa pasur nevojë të klikoni ose të shkarkoni asgjë</strong>.',
+ burimi=dict(emri='The Hacker News', titulli='New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction', autori='Ravie Lakshmanan', url='https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html',
+   tjeter=('iVerify: raporti i studiuesve', 'https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit')),
+ trupi='''
+<h2>Kë prek</h2>
+<p>Sipas studiuesve, mjetet synojnë iPhone-ët me versionet 27.0, 27.0.1, 27.2 dhe 27.2.1. Dobësitë që përdorin janë mbyllur nga Apple me përditësimet e tetorit dhe të dhjetorit 2026. Versioni më i ri sot është iOS 27.3.1, i 21 dhjetorit.</p>
+<p>Hacker-at e përshtatën sulmin rreth 14 orë pasi një nga dobësitë u bë publike dhe e ndryshuan të paktën 449 herë në dy ditët pasuese. Sulmi u gjet në disa faqe në gjuhën turke dhe arabe, disa prej të cilave dyshohet se janë hakuar.</p>
+
+<h2>Çfarë kërkon të vjedhë</h2>
+<p>Sipas studiuesve, qëllimi është të lexojë historikun dhe cookies (<em>«biskotat» që ju mbajnë të futur në faqe</em>) e Safari-t, fjalëkalimet e ruajtura, tekstin e kopjuar, dhe të regjistrojë ekranin ose të shohë mesazhet, kontaktet, email-et dhe shënimet. Për momentin sulmi nuk funksionon mirë dhe shpesh dështon, por mund të përmirësohet shpejt.</p>
+<p><strong class="bk-kujdes">⚠️ BËNI KUJDES:</strong> me këtë lloj sulmi nuk ka asnjë shenjë paralajmëruese: faqja duket normale. Mbrojtja e vetme është një telefon i përditësuar.</p>
+''',
+ veprimi=['Përditësoni iPhone-in dhe iPad-in te Cilësimet › Të përgjithshme › Përditësimi i softuerit.', 'Ndizni përditësimet automatike te i njëjti ekran, që të mos mbeteni pas.', 'Nëse keni në familje një iPhone ose iPad të vjetër, kontrolloni edhe atë: shpesh harrohen.', 'Për bizneset: kontrolloni që telefonat e punës të jenë të përditësuar dhe mos i lejoni në rrjetin e punës pa përditësim.'],
+),
+dict(
  slug='zapier-rrjedhje-kredenciale-automatizimet', foto='zapier-kredenciale.jpg', kredi=None,
  shkurt=['Zapier njoftoi se hacker-at përdorën llogarinë e një punonjësi dhe panë të dhëna klientësh dhe cilësimet e automatizimeve, nga 30 marsi deri më 27 korrik 2026.','Fjalëkalimet dhe kodet e hyrjes që janë shkruar drejtpërdrejt brenda automatizimeve duhen konsideruar të zbuluara.','Lidhjet e zakonshme me aplikacionet e tjera nuk duket të jenë prekur; ndryshoni kodet e shkruara me dorë dhe ndizni verifikimin me dy hapa.'], etiketa='BIZNES', shtegu='Biznese',
  data_iso='2027-01-01', data_burimit='31 dhjetor 2026', publikuar='1 janar 2027',
