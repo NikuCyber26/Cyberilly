@@ -1,0 +1,72 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{position:relative;background:#050b1c;font-family:Montserrat,sans-serif;color:#eef4ff}
+.sfond{position:absolute;inset:0;background:radial-gradient(ellipse 90% 50% at 50% 42%,rgba(0,90,200,.20),transparent 70%)}
+.alarm{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 260px 40px rgba(255,30,60,.0);animation:alarm 1.6s ease-in-out infinite}
+@keyframes alarm{0%,100%{box-shadow:inset 0 0 220px 30px rgba(255,30,60,.10)}50%{box-shadow:inset 0 0 300px 70px rgba(255,30,60,.34)}}
+.rrjeta{position:absolute;inset:-60px;background-image:linear-gradient(rgba(0,232,94,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,118,233,.06) 1px,transparent 1px);background-size:60px 60px;animation:rrjeta 40s linear both;mask-image:radial-gradient(ellipse at 50% 45%,#000 25%,transparent 80%)}
+@keyframes rrjeta{to{transform:translateY(120px)}}
+.vija-skanimi{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px);pointer-events:none}
+.koka{position:absolute;top:70px;left:70px;right:70px;display:flex;align-items:center;gap:22px;z-index:3}
+.koka img{width:92px}
+.koka .em{font-family:'Chakra Petch';font-weight:700;font-size:44px;letter-spacing:6px;background:linear-gradient(90deg,#00e85e,#00a5af 55%,#0076e9);-webkit-background-clip:text;color:transparent}
+.koka .etk{margin-left:auto;font-family:'JetBrains Mono';font-weight:700;font-size:30px;color:#fff;background:#e8213f;border-radius:10px;padding:10px 18px;animation:pulsoE 1s ease-in-out infinite}
+@keyframes pulsoE{50%{background:#ff4d63;box-shadow:0 0 40px rgba(255,40,70,.7)}}
+.progres{position:absolute;bottom:0;left:0;height:10px;width:100%;transform-origin:left;background:linear-gradient(90deg,#ff3355,#ffb020);animation:progres var(--kz) linear both}
+@keyframes progres{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.sk{position:absolute;left:70px;right:70px;top:220px;bottom:130px;display:flex;flex-direction:column;justify-content:center;opacity:0}
+.mono{font-family:'JetBrains Mono';font-weight:700;color:#ff5a70;font-size:34px;letter-spacing:1px}
+.mono.gj{color:#00e85e}
+h1{font-family:'Anton','Chakra Petch';font-weight:400;font-size:150px;line-height:1.0;text-transform:uppercase;margin:24px 0;letter-spacing:1px}
+h1 em,h2 em{font-style:normal;color:#ff3d5a}
+h1 b,h2 b{color:#00e85e;font-weight:inherit}
+h2{font-family:'Chakra Petch';font-weight:700;font-size:84px;line-height:1.06;margin-bottom:48px}
+.nen{font-size:48px;font-weight:600;line-height:1.35;color:#c9d8ee}
+.nen strong{color:#fff}
+.e{opacity:0}
+.glitch{position:relative}
+.kartela{background:#0d1a36;border:3px solid #2b4677;border-radius:34px;padding:40px 44px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.kartela .k{font-family:'JetBrains Mono';font-size:30px;color:#7f97ba;margin-bottom:10px}
+.kartela .v{font-size:50px;font-weight:700;line-height:1.25}
+.rresht{display:flex;align-items:center;gap:30px;margin-bottom:34px}
+.ik{flex:none;width:128px;height:128px;border-radius:32px;display:flex;align-items:center;justify-content:center;font-size:66px;background:rgba(255,61,90,.1);border:3px solid rgba(255,61,90,.5)}
+.ik.gj{background:rgba(0,232,94,.1);border-color:rgba(0,232,94,.5)}
+.tx{font-size:52px;font-weight:700;line-height:1.22}
+.tx small{display:block;font-size:36px;font-weight:500;color:#a9bfdc;margin-top:8px}
+.vula{position:absolute;right:20px;top:40%;font-family:'Anton';font-size:110px;color:#ff3d5a;border:10px solid #ff3d5a;border-radius:20px;padding:0 30px;transform:rotate(-14deg);background:rgba(20,0,8,.55);letter-spacing:4px}
+.email{background:#f4f6fb;color:#1b2333;border-radius:30px;overflow:hidden;box-shadow:0 30px 90px rgba(0,0,0,.5);position:relative}
+.email .hd{background:#e3e8f2;padding:28px 36px;font-size:30px;line-height:1.45}
+.email .hd b{color:#000}
+.email .bd{padding:36px;font-size:36px;line-height:1.45}
+.email .bt{display:inline-block;margin-top:26px;background:#c6007e;color:#fff;font-weight:800;padding:20px 36px;border-radius:14px}
+.hap{display:flex;align-items:center;gap:30px;font-size:50px;font-weight:700;line-height:1.2;background:#0d1d3b;border:3px solid #2a4a7c;border-radius:28px;padding:30px 36px;margin-bottom:26px}
+.hap .n{flex:none;width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#00e85e,#0076e9);color:#06122b;font-family:'Chakra Petch';font-size:48px;display:flex;align-items:center;justify-content:center}
+.hap small{display:block;font-size:34px;font-weight:500;color:#9fb5d6;margin-top:6px}
+.kuti{margin-top:30px;font-size:40px;line-height:1.4;font-weight:600;color:#ffd37a;background:rgba(255,190,60,.08);border-left:8px solid #ffbe3c;padding:26px 32px;border-radius:12px}
+.fund-sk{align-items:center;text-align:center}
+.fund-sk img{width:600px;filter:drop-shadow(0 0 40px rgba(0,200,170,.3))}
+.fund-sk .em2{font-family:'Chakra Petch';font-weight:700;font-size:120px;letter-spacing:12px;margin-top:20px;background:linear-gradient(90deg,#00e85e,#00a5af 55%,#0076e9);-webkit-background-clip:text;color:transparent}
+.fund-sk .moto{font-size:46px;font-weight:600;margin-top:10px}
+.fund-sk .adr{margin-top:46px;font-family:'JetBrains Mono';font-weight:700;font-size:36px;color:#00e85e;padding:20px 34px;border:2px solid rgba(0,232,94,.45);border-radius:16px;background:rgba(0,232,94,.07)}
+.fund-sk .burim{margin-top:50px;font-family:'JetBrains Mono';font-size:26px;line-height:1.5;color:#7f93b3}
+@keyframes hyn{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
+@keyframes hynZ{from{opacity:0;transform:scale(1.25);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes hynM{from{opacity:0;transform:translateX(-70px)}to{opacity:1;transform:none}}
+@keyframes vula{0%{opacity:0;transform:rotate(-14deg) scale(2.4)}70%{opacity:1;transform:rotate(-14deg) scale(.92)}100%{opacity:1;transform:rotate(-14deg) scale(1)}}
+@keyframes glitch{0%{opacity:0;transform:translateX(-30px) skewX(-12deg);text-shadow:8px 0 #ff2d55,-8px 0 #00e5ff}
+ 15%{opacity:1;transform:translateX(18px) skewX(8deg)}30%{transform:translateX(-10px);clip-path:inset(20% 0 30% 0)}
+ 45%{transform:translateX(6px);clip-path:inset(0 0 0 0);text-shadow:4px 0 #ff2d55,-4px 0 #00e5ff}
+ 70%{transform:none;text-shadow:2px 0 #ff2d55,-2px 0 #00e5ff}100%{opacity:1;transform:none;text-shadow:none}}
+@keyframes del{from{opacity:1}to{opacity:0;transform:translateY(-40px)}}
+@keyframes dridhje{0%,100%{transform:none}20%{transform:translate(-8px,4px)}40%{transform:translate(7px,-5px)}60%{transform:translate(-5px,-3px)}80%{transform:translate(4px,5px)}}
+.goditje{animation:dridhje .35s linear}
+.sms{background:#1c2638;border-radius:36px;padding:34px 38px;box-shadow:0 30px 90px rgba(0,0,0,.5);position:relative;border:2px solid #34466a}
+.sms .nga{font-family:'JetBrains Mono';font-size:32px;color:#8fa6c8;margin-bottom:18px}
+.sms .flluska{background:#2c3a55;border-radius:30px 30px 30px 8px;padding:30px 34px;font-size:44px;line-height:1.4;font-weight:500}
+.sms .flluska u{color:#6fb2ff}
+.numri{font-family:'Anton';font-size:300px;text-align:center;color:#ffb020;line-height:1;text-shadow:0 0 60px rgba(255,176,32,.5)}
+.kod{font-family:'JetBrains Mono';font-weight:700;font-size:54px;background:#0d1d3b;border:3px solid #2a4a7c;border-radius:22px;padding:22px 30px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center}
+.kod span{font-family:Montserrat;font-size:34px;font-weight:700;color:#ff5a70}
+.qete .alarm{animation:none;box-shadow:inset 0 0 220px 30px rgba(0,180,120,.10)}
+.qete .etk{background:#00a86b;animation:none}
+.qete .progres{background:linear-gradient(90deg,#00e85e,#0076e9)}

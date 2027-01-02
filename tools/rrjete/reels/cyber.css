@@ -1,0 +1,49 @@
+/* Stili i Cyberilly mbi strukturën e paster.css */
+body{background:#050b1c;color:#eef4ff}
+.sfond{position:absolute;inset:0;background:radial-gradient(ellipse 90% 50% at 50% 42%,rgba(0,90,200,.22),transparent 70%)}
+.rrjeta{position:absolute;inset:-60px;background-image:linear-gradient(rgba(0,232,94,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,118,233,.06) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse at 50% 45%,#000 25%,transparent 80%)}
+.err{background:radial-gradient(ellipse 80% 45% at 50% 40%,rgba(0,118,233,.18),rgba(5,11,28,.0) 75%)}
+.handle{display:none}
+.koka{position:absolute;top:70px;left:80px;right:80px;display:flex;align-items:center;gap:22px;z-index:3}
+.koka img{width:92px}
+.koka .em{font-family:'Chakra Petch';font-weight:700;font-size:44px;letter-spacing:6px;background:linear-gradient(90deg,#00e85e,#00a5af 55%,#0076e9);-webkit-background-clip:text;color:transparent}
+.koka .etk{margin-left:auto;font-family:'JetBrains Mono';font-weight:700;font-size:28px;color:#04101f;background:linear-gradient(90deg,#00e85e,#0076e9);border-radius:10px;padding:10px 18px}
+.sk{top:220px}
+h1,h2{font-family:'Chakra Petch';font-weight:700;letter-spacing:0}
+h1{font-size:112px;line-height:1.02}
+h2{font-size:80px}
+em,.drite em{color:#00e85e}
+em.r{color:#ff3d5a}
+.mono{color:#00e85e}
+.lek{font-family:Anton;color:#00e85e;text-shadow:0 0 60px rgba(0,232,94,.35)}
+.yje{color:#00e85e}
+.yje small{color:#a9bfdc}
+.dore,.drite .dore,.dore.drite{color:rgba(169,191,220,.6)}
+.dritare.erret{background:#0d1a36;border:3px solid #2b4677}
+.erret .shiriti{background:#081227;color:#7f97ba}
+.repo p{color:#c9d8ee}
+.etiketat span{border-color:#2b4677;color:#c9d8ee}
+.kuti{border-color:#00e85e}
+.hap{background:#0d1a36;color:#eef4ff;border:3px solid #2b4677;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.hap i{background:linear-gradient(135deg,#00e85e,#0076e9);color:#04101f;font-weight:800}
+.hap.kujdes{background:rgba(255,176,32,.08);border-color:#ffb020}
+.hap.kujdes i{background:#ffb020}
+.karta3 .k{background:#0d1a36;border:3px solid #2b4677;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+.karta3 .t small{color:#a9bfdc}
+.sh{color:#c9d8ee}
+.sh .bar{background:rgba(255,255,255,.08)}
+.sh .bar div{background:#00e85e}
+@keyframes mbush{from{width:28%;background:#00e85e}to{width:88%;background:#ff3d5a}}
+.sh .gj{color:#00e85e}
+@keyframes behet{to{color:#ff3d5a}}
+.popup,.kodet{background:#0d1a36;border:3px solid #2b4677;color:#eef4ff;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.popup .tit{color:#ff6b6b}
+.numra{color:#a9bfdc}.numra b{color:#fff}
+.fuqia{background:linear-gradient(135deg,#00a5af,#0076e9);box-shadow:0 0 0 18px rgba(0,118,233,.18),0 0 60px rgba(0,232,94,.25)}
+.kodet .kk{background:linear-gradient(90deg,#00a5af,#0076e9);color:#fff}
+.kod{border-bottom-color:#1b2c4f}
+.kod .n{color:#a9bfdc}.kod .n b{color:#fff}
+.unaze{background:conic-gradient(#00e85e 0 var(--p),#1b2c4f var(--p) 100%)}
+.vula{color:#ffb020;border-color:#ffb020;background:rgba(20,12,0,.5)}
+.pilula span{background:#0d1a36;color:#eef4ff;border:3px solid #2b4677}
+.progres{background:linear-gradient(90deg,#00e85e,#0076e9)}
